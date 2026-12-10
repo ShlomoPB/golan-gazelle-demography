@@ -1,0 +1,6 @@
+index,candidate,AIC,source,delta_AIC,retained
+hour_jackal,A,11276.8336315447,Verified archived fit,2.15187701396462,FALSE
+hour_jackal,B,11274.6817545307,Verified archived fit,0,TRUE
+hour_jackal,C,11277.4237906338,Fresh fit,2.74203610309269,FALSE
+hour_jackal,D,11275.268541952,Fresh fit,0.586787421321787,FALSE
+hour_jackal,E,11276.2752657416,Fresh fit,1.5935112108491,FALSE

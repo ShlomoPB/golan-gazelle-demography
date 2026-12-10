@@ -1,0 +1,1447 @@
+index,component,contrast,Time,estimate,lower,upper,global_sup_P
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0,-1.31525064390384,-2.78873804201959,0.158236754211909,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.1,-1.29847264229066,-2.77972684244523,0.182781557863911,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.2,-1.28012796169862,-2.76388734186699,0.203631418469736,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.3,-1.26024093496914,-2.7418515766563,0.221369706718021,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.4,-1.23883589494362,-2.71438980136258,0.236718011475347,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.5,-1.21593717446345,-2.68235115069385,0.250476801766947,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.6,-1.19156910637006,-2.6466127643681,0.263474551627984,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.7,-1.16575602350483,-2.60803395165687,0.276521904647201,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.8,-1.13852225870919,-2.56741368890482,0.290369171486438,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,0.9,-1.10989214482453,-2.525451241501,0.30566695185194,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1,-1.07989001469226,-2.48271097523881,0.322930945854293,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.1,-1.04854020115378,-2.43959337003522,0.342512967727652,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.2,-1.01586703705051,-2.39631472287685,0.364580648775832,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.3,-0.981894855223837,-2.35289791488684,0.389108204439162,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.4,-0.946647988515177,-2.30917593702563,0.415879959995271,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.5,-0.910150769765933,-2.26480881687835,0.444507277346486,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.6,-0.872427531817511,-2.2193135104365,0.474458446801475,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.7,-0.833502607511315,-2.17210560524356,0.50510039022093,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.8,-0.793400758488696,-2.12255489054043,0.53575337356304,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,1.9,-0.752188609970718,-2.07037183062627,0.565994610684833,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2,-0.710009192975877,-2.01597357126477,0.595955185313017,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.1,-0.667013669840125,-1.95997986646846,0.625952526788212,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.2,-0.62335320289941,-1.9031083461223,0.65640194032348,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.3,-0.579178954489684,-1.84613116934882,0.687773260369454,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.4,-0.534642086946898,-1.78983230025146,0.720548126357667,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.5,-0.489893762607002,-1.73496497129502,0.755177446081016,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.6,-0.445085143805946,-1.68221003007343,0.792039742461542,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.7,-0.400367392879682,-1.63213700886009,0.831402223100722,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.8,-0.355891672164161,-1.58517063059455,0.873387286266229,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,2.9,-0.311809143995332,-1.54156576189158,0.917947473900915,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3,-0.268270970709147,-1.5013933405199,0.964851399101604,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.1,-0.225428314641556,-1.46453857725395,1.01368194797084,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.2,-0.18343233812851,-1.43071107547852,1.0638463992215,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.3,-0.14243420350596,-1.39946491691361,1.11459650990169,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.4,-0.102585073109855,-1.37022568734262,1.16505554112291,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.5,-0.0640361092761482,-1.34232110312919,1.21424888457689,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.6,-0.0269384743407885,-1.31501230985561,1.26113536117403,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.7,0.00855666936027248,-1.28752382144247,1.30463716016302,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.8,0.0422981594910849,-1.25907116120094,1.34366748018311,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,3.9,0.074134833715698,-1.22888633641732,1.37715600384872,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4,0.10391552969816,-1.19624223643799,1.40407329583431,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.1,0.131497618454758,-1.16049633521487,1.42349157212439,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.2,0.156898431849932,-1.12145264764972,1.43524951134958,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.3,0.180277366260345,-1.07936261235632,1.43991734487701,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.4,0.201798756345202,-1.03461752562001,1.43821503831042,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.5,0.221626936763707,-0.987713456131064,1.43096732965848,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.6,0.239926242175067,-0.939232103856188,1.41908458820632,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.7,0.256861007238486,-0.889824645364904,1.40354665984188,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.8,0.27259556661317,-0.840196197623929,1.38538733085027,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,4.9,0.287294254958323,-0.791088590132574,1.36567710004922,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5,0.301121406933151,-0.743259154050553,1.34550196791686,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.1,0.31424135719686,-0.697453414259032,1.32593612865275,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.2,0.326818440408653,-0.65437017565666,1.30800705647397,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.3,0.339016991227738,-0.614618814623132,1.29265279707861,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.4,0.351001344313317,-0.578670767012937,1.28067345563957,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.5,0.362935834324598,-0.546810005635255,1.27268167428445,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.6,0.374984795920785,-0.519089901001148,1.26905949284272,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.7,0.387312563761083,-0.495304979322501,1.26993010684467,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.8,0.400083472504697,-0.474984623803511,1.2751515688129,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,5.9,0.413461856810833,-0.457411655839179,1.28433536946084,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6,0.427612051338696,-0.441663385681805,1.2968874883592,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.1,0.442698390747491,-0.42666835822984,1.31206513972482,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.2,0.458885209696423,-0.411270352965459,1.3290407723583,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.3,0.476336842844697,-0.394292507526203,1.3469661932156,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.4,0.495186912617857,-0.374686606763261,1.36506043199897,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.5,0.515354856261833,-0.352141282116402,1.38285099464007,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.6,0.536668901165384,-0.326792189837351,1.40012999216812,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.7,0.558956937683153,-0.298932168755107,1.41684604412141,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.8,0.582046856169786,-0.268970705408704,1.43306441774828,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,6.9,0.605766546979927,-0.237400127502509,1.44893322146236,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7,0.629943900468219,-0.204765744870024,1.46465354580646,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.1,0.654406806989309,-0.171638429766612,1.48045204374523,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.2,0.678983156897839,-0.138588636560232,1.49655495035591,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.3,0.703500840548454,-0.106161476947345,1.51316315804425,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.4,0.727787748295798,-0.0748531305315963,1.53042862712319,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.5,0.751671770494517,-0.0450894941019995,1.54843303509103,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.6,0.774980797499253,-0.0172084330490575,1.56717002804756,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.7,0.797542719664653,0.00855283558138631,1.58653260374792,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.8,0.819185427345359,0.032063909384949,1.60630694530577,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,7.9,0.839736810896016,0.0533001623988679,1.62617345939316,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8,0.859024760671269,0.0723345228025331,1.64571499854001,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.1,0.876877167025763,0.0893228411828696,1.66443149286866,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.2,0.893121920314141,0.104484131177904,1.68175970945038,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.3,0.907586910891047,0.118077082926377,1.69709673885572,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.4,0.920100029111127,0.130373960453337,1.70982609776892,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.5,0.930489165329024,0.141632375748734,1.71934595490931,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.6,0.938582245008181,0.152064586451142,1.72509990356522,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.7,0.944267721182525,0.161774234526469,1.72676120783858,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.8,0.947618754280576,0.170665486973841,1.72457202158731,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,8.9,0.948743613530441,0.17852061196339,1.71896661509749,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9,0.947750568160226,0.185045785311518,1.71045535100893,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.1,0.944747887398036,0.189899086818527,1.69959668797754,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.2,0.939843840471975,0.192717451744483,1.68697022919947,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.3,0.933146696610152,0.193143644093633,1.67314974912667,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.4,0.92476472504067,0.190853496201918,1.65867595387942,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.5,0.914806194991636,0.185582730512153,1.64402965947112,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.6,0.903379375691154,0.177151785279255,1.62960696610305,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.7,0.890592536367331,0.165486434258951,1.61569863847571,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.8,0.876553946248271,0.15063186623686,1.60247602625968,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,9.9,0.861371874562082,0.132758410281804,1.58998533884236,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10,0.845154590536868,0.112158172672841,1.57815100840089,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.1,0.828010363400734,0.0892331748634102,1.56678755193806,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.2,0.810047462381788,0.0644767228774681,1.55561820188611,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.3,0.791374156708133,0.0384503548290343,1.54429795858723,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.4,0.772098715607876,0.0117586848173008,1.53243874639845,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.5,0.752329408309121,-0.014976102509932,1.51963491912817,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.6,0.732174504039975,-0.0411392176995374,1.50548822577949,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.7,0.711742272028545,-0.0661477412311083,1.4896322852882,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.8,0.691140981502933,-0.0894755257271075,1.47175748873297,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,10.9,0.670478757217267,-0.11068438213681,1.45164189657135,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11,0.649856683076557,-0.129650702002368,1.42936406815548,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.1,0.629365774955332,-0.146651930801961,1.40538348071263,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.2,0.60909627443789,-0.16206826981698,1.38026081869276,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.3,0.589138423108524,-0.176331117285409,1.35460796350246,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.4,0.569582462551531,-0.189895695905091,1.32906062100815,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.5,0.550518634351206,-0.203213775570013,1.30425104427242,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.6,0.532037180091844,-0.216705810742728,1.28078017092642,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.7,0.514228341357741,-0.230732869869729,1.25918955258521,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.8,0.497182359733191,-0.2455697885061,1.23993450797248,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,11.9,0.480989476802492,-0.261381814856415,1.2233607684614,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12,0.465739934149938,-0.278207360849069,1.20968722914895,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.1,0.451523973359823,-0.295949118680412,1.19899706540006,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.2,0.438431836016444,-0.314374763975326,1.19123843600821,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.3,0.426553763704097,-0.333127029005053,1.18623455641325,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.4,0.415979998007075,-0.351741556294452,1.1837015523086,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.5,0.406800780509676,-0.369670064599853,1.1832716256192,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.6,0.399106352796193,-0.386306184312571,1.18451888990496,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.7,0.392986956450923,-0.401011784408262,1.18698569731011,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.8,0.388532833058161,-0.413142476048518,1.19020814216484,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,12.9,0.385834224202202,-0.422071968642467,1.19374041704687,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13,0.384981371467342,-0.427215887323135,1.19717863025782,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.1,0.386064516437876,-0.428056472988691,1.20018550586444,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.2,0.389158937794452,-0.424210925904817,1.20252880149372,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.3,0.394145352846663,-0.415943040024985,1.20423374571831,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.4,0.400768416815242,-0.40398996788701,1.2055268015175,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.5,0.408769993008875,-0.389168361961676,1.20670834797943,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.6,0.417891944736244,-0.372338630549043,1.20812252002153,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.7,0.427876135306032,-0.354377631757039,1.2101299023691,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.8,0.438464428026922,-0.336150560445004,1.21307941649885,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,13.9,0.449398686207598,-0.318481470596736,1.21727884301193,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14,0.460420773156743,-0.302123083121489,1.22296462943497,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.1,0.47127255218304,-0.287727759690831,1.23027286405691,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.2,0.481695886595173,-0.275822500814042,1.23921427400439,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.3,0.491432639701824,-0.266791192557353,1.249656471961,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.4,0.500224674811677,-0.260866819574866,1.26131616919822,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.5,0.507813855233415,-0.258135013677273,1.2737627241441,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.6,0.513942044275722,-0.258548509720732,1.28643259827218,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.7,0.51835110524728,-0.261950441374322,1.29865265186888,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.8,0.520782901456774,-0.268103460047445,1.30966926296099,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,14.9,0.520979296212885,-0.27672161810122,1.31868021052699,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15,0.518682152824297,-0.287502686588581,1.32486699223718,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.1,0.513633334599695,-0.30015973788141,1.3274264070808,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.2,0.50557470484776,-0.314452071271533,1.32560148096705,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.3,0.494248126877176,-0.330216677616963,1.31871293137131,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.4,0.479395463996627,-0.347402354243642,1.3061932822369,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.5,0.460836812569834,-0.366093403014929,1.2877670281546,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.6,0.438803853063084,-0.386456900598915,1.26406460672508,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.7,0.413663139729548,-0.408743080468988,1.23606935992809,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.8,0.385781305055457,-0.433262385331,1.20482499544191,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,15.9,0.355524981527036,-0.460342661772615,1.17139262482669,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16,0.323260801630514,-0.490286554068185,1.13680815732921,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.1,0.28935539785212,-0.523329048422816,1.10203984412706,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.2,0.254175402678082,-0.559597009713749,1.06794781506991,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.3,0.218087448594626,-0.599074076044116,1.03524897323337,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.4,0.181458168087981,-0.641574920837896,1.00449125701386,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.5,0.144654193644378,-0.686732292051942,0.976040679340697,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.6,0.108042157750041,-0.733998451054198,0.950082766554279,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.7,0.0719886928912004,-0.782660234837468,0.926637620619869,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.8,0.0368604315540829,-0.831864814005248,0.905585677113413,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,16.9,0.00302400622491705,-0.880652028925677,0.886700041375511,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17,-0.0291539506100675,-0.927989199898794,0.869681298678659,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.1,-0.0593068064646453,-0.972805280066093,0.854191667136803,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.2,-0.0870679288525861,-1.01402266276024,0.83988680505507,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.3,-0.112070685287664,-1.05058641794877,0.826445047373446,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.4,-0.13394844328365,-1.08149196619827,0.813595079630973,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.5,-0.152334570354314,-1.10581316733326,0.801144026624631,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.6,-0.166862434013431,-1.12273361007794,0.789008742051078,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.7,-0.177166220064776,-1.13158631954331,0.777253879413755,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.8,-0.183101564044662,-1.13233303066136,0.766129902572034,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,17.9,-0.185044124787421,-1.12614366680408,0.75605541722924,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18,-0.183444127804068,-1.11446251156673,0.747574255958592,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.1,-0.178751798605617,-1.0988249416356,0.741321344424364,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.2,-0.171417362703084,-1.08081964697943,0.737984921573265,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.3,-0.161891045607483,-1.06204253526411,0.738260444049143,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.4,-0.15062307282983,-1.04404012712786,0.742793981468196,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.5,-0.138063669881139,-1.02824378873536,0.752116448973078,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.6,-0.124663062272425,-1.01590071100793,0.766574586463083,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.7,-0.110871475514704,-1.00801177708146,0.786268826052049,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.8,-0.0971391351189889,-1.00528820496669,0.81100993472871,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,18.9,-0.0839162665962959,-1.00813640299098,0.840303869798383,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19,-0.0716530954576399,-1.01667411283626,0.873367921920982,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.1,-0.0607998472140352,-1.03077326281746,0.909173568389388,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.2,-0.0518067473764974,-1.05011943064379,0.946505935890794,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.3,-0.0451240214560413,-1.0742764015513,0.984028358639222,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.4,-0.0412018949636813,-1.10274659700246,1.0203428070751,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.5,-0.0404905934104325,-1.13502221000117,1.0540410231803,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.6,-0.0434403423073102,-1.17062578180194,1.08374509718732,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.7,-0.0505013671653285,-1.20914165839219,1.10813892406153,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.8,-0.0621238934955028,-1.25024115357268,1.12599336658168,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,19.9,-0.0787581468088488,-1.29370468632136,1.13618839270366,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20,-0.100840341707874,-1.33944243696506,1.13776175354931,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.1,-0.128403626979221,-1.38745849352384,1.13065123956539,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.2,-0.161027310061236,-1.437787755906,1.11573313578353,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.3,-0.198266487542365,-1.49048887426229,1.09395589917756,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.4,-0.239676256011064,-1.54561402550836,1.06626151348623,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.5,-0.284811712055778,-1.60318201193995,1.03355858782839,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.6,-0.333227952264962,-1.66315591468746,0.996700010157531,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.7,-0.384480073227065,-1.7254249426749,0.95646479622077,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.8,-0.438123171530534,-1.78979054554921,0.913544202488142,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,20.9,-0.493712343763823,-1.85595704215737,0.868532354629721,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21,-0.550802686515379,-1.92352700289076,0.821921629860005,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.1,-0.608949296373656,-1.99200147164168,0.774102878894371,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.2,-0.667707269927101,-2.06078488992202,0.725370350067813,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.3,-0.726631703764165,-2.12919436494314,0.675930957414811,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.4,-0.785277694473299,-2.19647277000228,0.625917381055679,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.5,-0.843200338642952,-2.26180512461639,0.575404447330489,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.6,-0.899954732861577,-2.32433779410992,0.524428328386766,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.7,-0.955095973717622,-2.38320027278918,0.473008325353938,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.8,-1.00817915779954,-2.43752965772099,0.421171342121917,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,21.9,-1.05875938169577,-2.48649836554894,0.368979602157395,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22,-1.10639174199478,-2.52934618173442,0.316562697744862,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.1,-1.150631335285,-2.56541835317113,0.264155682601124,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.2,-1.1910332581549,-2.59421212363335,0.212145607323543,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.3,-1.22719130401846,-2.61554068755864,0.161158079521723,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.4,-1.25906288040614,-2.63044049828869,0.112314737476411,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.5,-1.28680462303613,-2.6405956216931,0.0669863756208502,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.6,-1.31057520827951,-2.64769642175187,0.0265460051928443,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.7,-1.33053331250739,-2.65335016304427,-0.00771646197050657,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.8,-1.34683761209084,-2.65898986309701,-0.0346853610846662,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,22.9,-1.35964678340096,-2.66578224093293,-0.0535113258689819,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23,-1.36911950280883,-2.67454624175741,-0.0636927638602522,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.1,-1.37541444668555,-2.68569577499828,-0.0651331183728219,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.2,-1.3786902914022,-2.69921793901301,-0.0581626437913947,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.3,-1.37910571332988,-2.71469122653933,-0.0435202001204273,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.4,-1.37681938883967,-2.73133953426533,-0.0222992434140183,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.5,-1.37198999430267,-2.74811089549682,0.00413090689148166,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.6,-1.36477620608996,-2.76376728535354,0.034214873173622,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.7,-1.35533670057263,-2.77697377814859,0.0663003770033324,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.8,-1.34383015412178,-2.78638001280918,0.0987197045656312,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,23.9,-1.33041524310848,-2.79069216719219,0.129861680975231,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult female,24,-1.31525064390384,-2.78873804201959,0.158236754211909,0.00319936012797441
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0,-1.42260783065353,-2.84464063927182,-0.000575022035246064,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.1,-1.41133245326467,-2.84115000411995,0.0184850975906135,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.2,-1.40246027802908,-2.83480834267912,0.0298877866209659,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.3,-1.39562885069349,-2.82581883379047,0.0345611324034976,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.4,-1.39047571700463,-2.81451860696658,0.0335671729573319,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.5,-1.38663842270922,-2.80132348974102,0.0280466443225746,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.6,-1.38375451355401,-2.78668103952134,0.0191720124133077,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.7,-1.38146153528573,-2.77102846814698,0.00810539757552498,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.8,-1.37939703365109,-2.75475363913701,-0.00404042816516159,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,0.9,-1.37719855439683,-2.73815868447814,-0.0162384243155267,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1,-1.37450364326969,-2.72142697325246,-0.0275803132869155,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.1,-1.37094984601638,-2.70459510207033,-0.0373045899624334,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.2,-1.36617470838365,-2.68753214134829,-0.0448172754190173,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.3,-1.35981577611822,-2.66992844313286,-0.0497031091035796,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.4,-1.35151059496682,-2.65129586664359,-0.0517253232900634,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.5,-1.34089671067619,-2.63098042925952,-0.0508129920928631,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.6,-1.32761166899305,-2.60818741575923,-0.0470359222268655,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.7,-1.31129301566413,-2.58201822664067,-0.0405678046875881,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.8,-1.29158024812109,-2.55152264524864,-0.0316378509935404,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,1.9,-1.26830340607202,-2.51621164252485,-0.020395169619186,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2,-1.24164029056488,-2.47653103841746,-0.00674954271230721,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.1,-1.21180571237662,-2.43314504059183,0.0095336158385797,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.2,-1.17901448228417,-2.38680858106298,0.028779616494647,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.3,-1.14348141106444,-2.33832600488948,0.0513631827605992,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.4,-1.10542130949438,-2.28850994466856,0.0776673256798106,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.5,-1.0650489883509,-2.23814013702186,0.108042160320049,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.6,-1.02257925841096,-2.18792304965805,0.142764532836138,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.7,-0.978226930451462,-2.13845430266876,0.182000441765833,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.8,-0.932206815249353,-2.09018668723774,0.225773056739033,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,2.9,-0.884733723581556,-2.04340679470391,0.273939347540797,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3,-0.836022466225005,-1.99822267950788,0.326177747057872,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.1,-0.78628785395663,-1.95456365981123,0.381987951897973,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.2,-0.735744697553359,-1.91219166322679,0.440702268120069,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.3,-0.684607807792125,-1.87072196328321,0.501506347698962,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.4,-0.633091995449857,-1.82965017252715,0.563466181627438,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.5,-0.581412071303486,-1.78838216326816,0.625558020661186,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.6,-0.529782846129942,-1.74626409544847,0.686698403188591,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.7,-0.478419130706156,-1.7026106774772,0.745772416064893,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.8,-0.427535735809057,-1.65673087473158,0.80165940311347,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,3.9,-0.377347472215577,-1.6079513054487,0.853256361017546,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4,-0.328069150702646,-1.55563845476173,0.89950015335644,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.1,-0.279908521235123,-1.49924080869954,0.939423766229291,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.2,-0.232940976240507,-1.438661620785,0.972779668303987,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.3,-0.187124358700907,-1.37425669188747,1.00000797448565,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.4,-0.14241242548034,-1.30651587678462,1.02169102582394,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.5,-0.0987589334428221,-1.23602933978468,1.03851147289904,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.6,-0.0561176394523676,-1.16347015493307,1.05123487602833,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.7,-0.0144423003729932,-1.08957996956123,1.06069536881524,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.8,0.0263133269312862,-1.01515545685048,1.06778211071305,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,4.9,0.0661954855964541,-0.941033284153789,1.0734242553467,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5,0.105250418758496,-0.868071243262499,1.07857208077949,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.1,0.143524369553395,-0.797123217550948,1.08417195665774,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.2,0.181063581117136,-0.729006085922025,1.0911332481563,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.3,0.217914296585704,-0.664457833287622,1.10028642645903,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.4,0.254122759095082,-0.604088311746951,1.11233382993711,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.5,0.289735211781255,-0.548327158703934,1.12779758226644,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.6,0.324797897780208,-0.497376532734474,1.14697232829489,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.7,0.359357060227925,-0.451178112945923,1.16989223340177,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.8,0.393458942260389,-0.409402741706062,1.19632062622684,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,5.9,0.427149787013586,-0.371466792608247,1.22576636663542,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6,0.4604758376235,-0.336573241270704,1.2575249165177,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.1,0.493483337226115,-0.30377014655329,1.29073682100552,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.2,0.526218528957415,-0.272017029045423,1.32445408696025,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.3,0.558727655953386,-0.240250948244514,1.35770626015129,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.4,0.591049674255623,-0.207512895990157,1.3896122445014,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.5,0.623172720169284,-0.173414011541233,1.4197594518798,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.6,0.655063288628678,-0.137940921559804,1.44806749881716,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.7,0.686687794599999,-0.101236242772447,1.47461183197244,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.8,0.718012653049441,-0.0635585072441302,1.49958381334301,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,6.9,0.7490042789432,-0.0252487295458921,1.52325728743229,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7,0.779629087247469,0.0132989802624165,1.54595919423252,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.1,0.809853492928443,0.0516643416784779,1.56804264417841,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.2,0.839643910952318,0.0894264331009562,1.58986138880368,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.3,0.868966756285288,0.12618825940177,1.61174525316881,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.4,0.897788443893546,0.161600103708714,1.63397678407838,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.5,0.926075388743289,0.195380755307834,1.65677002217874,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.6,0.953794005800709,0.227335215666889,1.68025279593453,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.7,0.980910710032003,0.257367300835882,1.70445411922812,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.8,1.00739191640336,0.285485773392404,1.72929805941432,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,7.9,1.03320403988099,0.311803230169226,1.75460484959275,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8,1.05831349543107,0.336527786974697,1.78009920388744,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.1,1.0826866980198,0.359948390927166,1.80542500511243,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.2,1.10629006261338,0.382415111558184,1.83016501366857,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.3,1.12909000417799,0.404315866750961,1.85386414160503,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.4,1.15105293767985,0.426050716132605,1.87605515922709,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.5,1.17214527808513,0.448004193888355,1.89628636228191,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.6,1.19233343358887,0.470515225087756,1.91415164208998,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.7,1.21157213889219,0.493743555401796,1.92940072238258,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.8,1.22978050558052,0.517433915778876,1.94212709538216,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,8.9,1.24687087407115,0.541169239465546,1.95257250867675,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9,1.26275558478135,0.564457054505188,1.96105411505752,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.1,1.27734697812842,0.58675695318068,1.96793700307616,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.2,1.29055739452962,0.607507297011188,1.97360749204806,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.3,1.30229917440225,0.626152318977501,1.97844602982699,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.4,1.31248465816357,0.64216989058428,1.98279942574286,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.5,1.32102618623087,0.655099184578593,1.98695318788315,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.6,1.32783609902143,0.664566445870082,1.99110575217278,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.7,1.33282673695254,0.670306359366913,1.99534711453816,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.8,1.33591044044146,0.672176376722689,1.99964450416024,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,9.9,1.33699954990549,0.670162001578724,2.00383709823226,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10,1.3360064057619,0.664372321607574,2.00764048991623,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.1,1.33284334842798,0.655026614079994,2.01066008277596,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.2,1.327422718321,0.642434120070237,2.01241131657176,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.3,1.31965685585824,0.626969691736651,2.01234401997983,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.4,1.30945810145699,0.60904787017927,2.0098683327347,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.5,1.29673879553452,0.589097224738626,2.00438036633041,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.6,1.28141127850812,0.567535778827501,1.99528677818874,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.7,1.26338789079507,0.544747325576186,1.98202845601394,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.8,1.24258097281264,0.521057537532151,1.96410440809313,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,10.9,1.21890625900009,0.496707383299196,1.94110513470098,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11,1.19244488933597,0.47179669398309,1.91309308468885,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.1,1.16351452470469,0.446272686965523,1.88075636244385,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.2,1.13245101582712,0.419999866410892,1.84490216524335,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.3,1.09959021342416,0.392791737833392,1.80638868901492,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.4,1.06526796821668,0.364437469995769,1.76609846643759,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.5,1.02982013092557,0.334728756347941,1.72491150550319,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.6,0.993582552271702,0.303487656950408,1.683677447593,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.7,0.956891082975971,0.270595069080555,1.64318709687139,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.8,0.920081573759254,0.236018311942055,1.60414483557645,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,11.9,0.883489875342436,0.19983535654424,1.56714439414063,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12,0.847451838446399,0.162252811454542,1.53265086543826,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.1,0.812303313792024,0.123615144124135,1.50099148345991,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.2,0.778380152100196,0.0844037777187639,1.47235652648163,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.3,0.746018204091797,0.0452263249219483,1.44681008326165,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.4,0.71555332048771,0.00679775826731432,1.42430888270811,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.5,0.687321352008817,-0.030083729068851,1.40472643308649,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.6,0.661658149376002,-0.0645632745816792,1.38787957333368,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.7,0.638899563310147,-0.09575598162586,1.37355510824615,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.8,0.619381444532134,-0.12277229358458,1.36153518264885,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,12.9,0.603439643762848,-0.144741846006868,1.35162113353256,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13,0.591410011723171,-0.160836520417697,1.34365654386404,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.1,0.583628399133984,-0.170294256218199,1.33755105448617,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.2,0.580396800637797,-0.172505494740407,1.333299096016,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.3,0.581576983152491,-0.167752007442688,1.33090597374767,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.4,0.586722850306004,-0.156960369747262,1.33040607035927,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.5,0.595381988557139,-0.141140517061816,1.33190449417609,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.6,0.607101984364692,-0.121347660386662,1.33555162911605,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.7,0.621430424187465,-0.0986559238304916,1.34151677220542,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.8,0.637914894484254,-0.0741307215615671,1.34996051053008,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,13.9,0.65610298171386,-0.0487991416535996,1.36100510508132,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14,0.675542272335083,-0.0236189019000573,1.37470344657022,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.1,0.695780352806721,0.000552159464180302,1.39100854614926,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.2,0.716364809587573,0.0229829081131508,1.40974671106199,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.3,0.736843229136438,0.0430883707283944,1.43059808754448,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.4,0.756763197912116,0.0604386260993161,1.45308776972492,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.5,0.775672302373406,0.0747554454997303,1.47658915924708,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.6,0.793118128979106,0.0858970931094411,1.50033916484877,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.7,0.808648264188017,0.0938336309764892,1.52346289739955,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.8,0.821810294458937,0.0986161826350964,1.54500440628278,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,14.9,0.832151806250666,0.100343631239821,1.56395998126151,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15,0.839220386022001,0.0991293460129973,1.57931142603101,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.1,0.842563620231743,0.0950691766190294,1.59005806384446,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.2,0.841729095338692,0.0882105458098326,1.59524764486755,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.3,0.836264397801646,0.0785212512512089,1.59400754435208,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.4,0.825717114079403,0.0658556195382148,1.58557860862059,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.5,0.809747330483101,0.0499650704179622,1.56952959054824,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.6,0.788606995047024,0.0306968089060835,1.54651718118796,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.7,0.762742005550884,0.00787252979315201,1.51761148130862,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.8,0.732598372274249,-0.018747821843289,1.48394456639179,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,15.9,0.698622105496683,-0.0494231002043362,1.4466673111977,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16,0.661259215497752,-0.0843874849930067,1.40690591598851,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.1,0.620955712557023,-0.12380645553372,1.36571788064776,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.2,0.57815760695406,-0.167734312560301,1.32404952646842,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.3,0.53331090896843,-0.216077129396682,1.28269894733354,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.4,0.486861628879697,-0.268565773886713,1.24228903164611,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.5,0.439255776967431,-0.324742907093333,1.20325446102819,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.6,0.390939363511193,-0.38396570554595,1.16584443256834,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.7,0.342358398790552,-0.445423205923396,1.1301400035045,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.8,0.293958893085072,-0.508164710025297,1.09608249619544,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,16.9,0.246186856674319,-0.571134456339101,1.06350816968774,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17,0.199488299837861,-0.633207975428766,1.03218457510449,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.1,0.15430923285526,-0.69322681723134,1.00184528294186,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.2,0.111095666006086,-0.750030038626562,0.972221370638734,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.3,0.0702936095699005,-0.802482447557274,0.943069666697075,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.4,0.0323490738262718,-0.849500869620172,0.914199017272716,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.5,-0.00229193094523351,-0.89008064304497,0.885496781154503,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.6,-0.0331833944650519,-0.923325315398909,0.856958526468805,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.7,-0.0598802039552424,-0.948485022197161,0.828724614286676,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.8,-0.0821801330156724,-0.965458608491021,0.801098342459676,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,17.9,-0.100451317530157,-0.975406700228545,0.774504065168231,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18,-0.115143678218272,-0.979773529850807,0.749486173414264,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.1,-0.126707135799594,-0.980098885313772,0.726684613714584,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.2,-0.135591610993698,-0.977982932289151,0.706799710301756,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.3,-0.142247024520161,-0.975041493748671,0.69054744470835,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.4,-0.147123297098558,-0.972848880597751,0.678602286400635,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.5,-0.150670349448466,-0.972869163225343,0.671528464328411,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.6,-0.153338102289461,-0.976382052638293,0.669705848059372,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.7,-0.155576476341117,-0.984414797329254,0.67326184464702,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.8,-0.157835392323011,-0.997693988125795,0.682023203479772,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,18.9,-0.16056477095472,-1.01662855539889,0.695499013489453,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19,-0.164214532955819,-1.04132769910935,0.712898633197708,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.1,-0.169234599045884,-1.07164829188725,0.733179093795486,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.2,-0.17607488994449,-1.10725980308232,0.755110023193344,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.3,-0.185185326371215,-1.14771343680261,0.777342784060184,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.4,-0.197015829045633,-1.19250525094091,0.798473592849648,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.5,-0.212016318687321,-1.24112797135401,0.817095333979363,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.6,-0.230636716015855,-1.29311067303023,0.831837240998523,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.7,-0.25332694175081,-1.34804836107364,0.841394477572018,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.8,-0.280536916611762,-1.40562476709082,0.844550933867298,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,19.9,-0.312716561318289,-1.46563191532996,0.840198792693382,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20,-0.350300108982175,-1.52798590960808,0.827385691643732,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.1,-0.393270491614371,-1.5926278575227,0.806086874293957,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.2,-0.441102488234357,-1.65945271230768,0.777247735838967,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.3,-0.493243769675354,-1.72837128257818,0.741883743227469,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.4,-0.549142006770591,-1.79928594717952,0.701001933638339,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.5,-0.608244870353287,-1.87206589675766,0.655576156051088,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.6,-0.670000031256672,-1.94652689674473,0.606526834231388,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.7,-0.733855160313967,-2.02241514826763,0.554704827639692,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.8,-0.799257928358394,-2.09939521615608,0.500879359439296,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,20.9,-0.865656006223181,-2.17704215947356,0.445730147027195,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21,-0.932497064741548,-2.25483799386655,0.38984386438345,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.1,-0.999228774746724,-2.33217249331688,0.333714943823436,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.2,-1.06529880707193,-2.40834816367736,0.277750549533499,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.3,-1.13015483255039,-2.48258905354925,0.222279388448467,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.4,-1.19324452201533,-2.55405296213824,0.167563918107581,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.5,-1.25401554629997,-2.62184659417898,0.113815501579034,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.6,-1.31191557623754,-2.68504331468997,0.0612121622148836,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.7,-1.36639228266126,-2.74270337077386,0.00991880545133061,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.8,-1.41689333640436,-2.79389676462385,-0.0398899081848663,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,21.9,-1.46286640830005,-2.83772937124699,-0.0880034453531216,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22,-1.50375916918157,-2.87337339013014,-0.134144948232999,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.1,-1.53901928988214,-2.90010379773909,-0.177934782025188,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.2,-1.56809444123498,-2.91734310908335,-0.218845773386607,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.3,-1.59050261814282,-2.92485235485893,-0.256152881426712,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.4,-1.60642261452875,-2.92388105058722,-0.288964178470269,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.5,-1.61639528339245,-2.91647005690704,-0.316320509877857,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.6,-1.62096518622947,-2.90466482540834,-0.337265547050601,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.7,-1.62067688453537,-2.8904264147567,-0.35092735431404,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.8,-1.61607493980568,-2.87554187055404,-0.356608009057327,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,22.9,-1.60770391353597,-2.86153351739798,-0.353874309673949,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23,-1.59610836722176,-2.84957888839148,-0.342637846052049,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.1,-1.58183286235862,-2.84045508577542,-0.323210638941821,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.2,-1.56542196044209,-2.83451878455729,-0.296325136326889,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.3,-1.54742022296772,-2.83172604830563,-0.263114397629804,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.4,-1.52837221143105,-2.83168730556881,-0.225057117293287,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.5,-1.50882248732763,-2.83374600063431,-0.183898974020959,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.6,-1.48931561215302,-2.83706710888194,-0.141564115424105,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.7,-1.47039614740275,-2.84072390512899,-0.100068389676522,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.8,-1.45260865457239,-2.84377619789106,-0.0614411112537125,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,23.9,-1.43649769515746,-2.84533847151128,-0.0276569188036422,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Juvenile - Adult male,24,-1.42260783065353,-2.84464063927182,-0.000575022035245842,0.0001999600079984
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0,-0.10735718674969,-0.714662888960882,0.499948515461501,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.1,-0.11285981097401,-0.719685193065993,0.493965571117973,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.2,-0.122332316330453,-0.726407819546506,0.481743186885599,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.3,-0.135387915724345,-0.735022733106725,0.464246901658035,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.4,-0.15163982206101,-0.745819495123917,0.442539851001897,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.5,-0.170701248245772,-0.759132346388698,0.417729849897153,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.6,-0.192185407183958,-0.775288133587494,0.390917319219578,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.7,-0.215705511780892,-0.794553119790238,0.363142096228454,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.8,-0.240874774941898,-0.817080128001289,0.335330578117494,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,0.9,-0.267306409572301,-0.842860706127059,0.308247886982457,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1,-0.294613628577427,-0.871689024262036,0.282461767107183,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.1,-0.322409644862599,-0.903143905463036,0.258324615737838,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.2,-0.350307671333144,-0.936592448545102,0.235977105878814,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.3,-0.377920920894385,-0.971214198957358,0.215372357168588,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.4,-0.404862606451647,-1.00604076748801,0.196315554584717,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.5,-0.430745940910257,-1.04000389794388,0.178512016123371,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.6,-0.455184137175537,-1.0719856899054,0.161617415554327,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.7,-0.477790408152813,-1.10086721782902,0.145286401523389,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.8,-0.498179489632392,-1.1255785396895,0.129219560424718,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,1.9,-0.516114796101297,-1.14549344731348,0.113263855110889,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2,-0.531631097589007,-1.16076504741838,0.0975028522403663,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.1,-0.5447920425365,-1.17174517853351,0.0821610934605147,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.2,-0.555661279384756,-1.17888115712518,0.0675585983556691,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.3,-0.564302456574756,-1.18268575715875,0.0540808440092373,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.4,-0.570779222547478,-1.18371051023927,0.0421520651443137,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.5,-0.575155225743903,-1.18251992552799,0.0322094740401853,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.6,-0.577494114605011,-1.17966519584369,0.0246769666336725,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.7,-0.57785953757178,-1.17565703062679,0.0199379554832274,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.8,-0.576315143085192,-1.1709384297904,0.0183081436200153,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,2.9,-0.572924579586224,-1.16585932864521,0.0200101694727628,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3,-0.567751495515859,-1.1606558049892,0.0251528139574787,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.1,-0.560859539315074,-1.15543661741505,0.0337175387849002,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.2,-0.552312359424849,-1.15017907580625,0.0455543569565496,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.3,-0.542173604286166,-1.14473479405489,0.0603875854825605,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.4,-0.530506922340002,-1.13884421948333,0.0778303748033317,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.5,-0.517375962027338,-1.13215755006886,0.0974056260141833,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.6,-0.502844371789154,-1.12425912954065,0.11857038596234,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.7,-0.486975800066428,-1.11469269902789,0.140741098895033,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.8,-0.469833895300142,-1.10298574329312,0.163317952692834,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,3.9,-0.451482305931275,-1.08867226298881,0.185707651126265,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4,-0.431984680400806,-1.07131437349587,0.207345012694262,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.1,-0.411406139689881,-1.05053927571048,0.227726996330716,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.2,-0.389839408090439,-1.02633438498892,0.246655568808045,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.3,-0.367401724961252,-0.999032979521076,0.264229529598572,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.4,-0.344211181825542,-0.969055867645922,0.280633503994839,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.5,-0.320385870206529,-0.936883117257057,0.296111376843998,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.6,-0.296043881627435,-0.903037577677118,0.310949814422249,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.7,-0.271303307611479,-0.868069694443062,0.325463079220104,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.8,-0.246282239681884,-0.832542169878764,0.339977690514997,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,4.9,-0.221098769361869,-0.797013418781854,0.354815880058116,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5,-0.195870988174656,-0.762019265872855,0.370277289523544,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.1,-0.170716987643465,-0.728052990606705,0.386619015319775,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.2,-0.145754859291517,-0.695544633858221,0.404034915275186,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.3,-0.121102694642034,-0.664841314213548,0.42263592492948,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.4,-0.0968785852182355,-0.636190917060284,0.442433746623813,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.5,-0.0732006225433429,-0.609731633681979,0.463330388595293,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.6,-0.0501868981405768,-0.585489263753712,0.485115467472559,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.7,-0.0279555035331583,-0.56338302988977,0.507472022823454,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.8,-0.00662453024430795,-0.543239243280148,0.529990182791532,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,5.9,0.013687930202753,-0.524810992165376,0.552186852570882,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6,0.0328637862848041,-0.507801479335887,0.573529051905495,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.1,0.0507849464786243,-0.491888816814607,0.593458709771856,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.2,0.0673333192609928,-0.476750836277185,0.611417474799171,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.3,0.0823908131086889,-0.462089512883885,0.626871139101263,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.4,0.0958627616377662,-0.447664635417118,0.639390158692651,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.5,0.107817863907451,-0.433375203698181,0.649010931513083,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.6,0.118394387463295,-0.419235241259973,0.656024016186562,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.7,0.127730856916846,-0.405329040983649,0.66079075481734,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.8,0.135965796879655,-0.39179096923756,0.663722562996871,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,6.9,0.143237731963273,-0.378787549933509,0.665263013860054,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7,0.149685186779249,-0.36650050268581,0.665870876244309,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.1,0.155446685939135,-0.35510991832966,0.66600329020793,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.2,0.16066075405448,-0.344777249908808,0.666098758017767,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.3,0.165465915736834,-0.335628358053145,0.666560189526813,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.4,0.170000695597748,-0.327737418580933,0.667738809776429,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.5,0.174403618248772,-0.321112961976454,0.669920198473997,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.6,0.178813208301456,-0.315687522663142,0.673313939266054,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.7,0.18336799036735,-0.311312216632465,0.678048197367166,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.8,0.188206489058005,-0.307757031699337,0.684170009815347,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,7.9,0.193467228984971,-0.304716841051013,0.691651299020955,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8,0.199288734759798,-0.301822377243515,0.700399846763111,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.1,0.205809530994036,-0.29865487187213,0.710273933860203,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.2,0.213168142299236,-0.294762916284623,0.721099200883095,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.3,0.221503093286947,-0.289680328419844,0.732686514993739,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.4,0.230952908568721,-0.282944309052663,0.744850126190104,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.5,0.241656112756107,-0.274113792617167,0.75742601812938,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.6,0.253751188580687,-0.26278860866839,0.770290985829765,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.7,0.267304417709661,-0.248765680519146,0.783374515938467,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.8,0.282161751299942,-0.232330725167223,0.796654227767107,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,8.9,0.298127260540706,-0.213911571297637,0.810166092379049,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9,0.315005016621129,-0.193979720204938,0.823989753447196,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.1,0.332599090730384,-0.173032195898242,0.83823037735901,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.2,0.350713554057648,-0.151574322498627,0.853001430613922,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.3,0.369152477792094,-0.130102794476191,0.868407750060379,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.4,0.387719933122898,-0.109088950994891,0.884528817240686,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.5,0.406219991239235,-0.0889627212771107,0.90140270375558,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.6,0.424456723330279,-0.070098190787767,0.919011637448326,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.7,0.442234200585207,-0.0528020292885149,0.937270430458929,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.8,0.459356494193192,-0.0373060108982095,0.956018999284593,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,9.9,0.475627675343409,-0.0237645037581181,0.975019854444937,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10,0.490851815225035,-0.0122571885875735,0.993960819037643,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.1,0.504832985027242,-0.00279656172730858,1.01246253178179,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.2,0.517375255939208,0.00466079601638136,1.03008971586203,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.3,0.528282699150106,0.0102004900065996,1.04636490829361,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.4,0.537359385849111,0.0139353811442804,1.06078339055394,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.5,0.544409387225398,0.0159903975017066,1.07282837694909,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.6,0.549236774468144,0.0164875644221059,1.08198598451418,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.7,0.551645618766521,0.0155312227457698,1.08776001478727,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.8,0.551439991309705,0.013192927856244,1.08968705476317,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,10.9,0.548427501782819,0.00949605863943015,1.08735894492621,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11,0.542588206259412,0.00444516382280891,1.08073124869601,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.1,0.534148749749353,-0.00195444043358173,1.07025193993229,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.2,0.523354741389232,-0.00974153083318774,1.05645101361165,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.3,0.510451790315634,-0.0189868126780753,1.03989039330934,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.4,0.495685505665147,-0.0297769167459441,1.02114792807624,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.5,0.47930149657436,-0.042198743007239,1.00080173615596,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.6,0.461545372179858,-0.0563236826428147,0.97941442700253,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.7,0.44266274161823,-0.0721917805717887,0.957517263808248,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.8,0.422899214026062,-0.0897964343946372,0.935594862446762,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,11.9,0.402500398539944,-0.109070679412876,0.914071476492764,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12,0.381711904296461,-0.129876364235107,0.893300172828029,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.1,0.360779340432201,-0.151997470541323,0.873556151405725,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.2,0.339948316083752,-0.175138442051795,0.855035074219299,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.3,0.319464440387701,-0.198927746072314,0.837856626847715,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.4,0.299573322480635,-0.222926181638587,0.822072826599856,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.5,0.280520571499142,-0.2466388849332,0.807680027931484,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.6,0.262551796579809,-0.269529717314152,0.79463331047377,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.7,0.245912606859224,-0.291036791194716,0.782862004913163,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.8,0.230848611473973,-0.310588225764726,0.772285448712673,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,12.9,0.217605419560646,-0.327617708378016,0.762828547499308,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13,0.206428640255828,-0.341579957348596,0.754437237860253,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.1,0.197563882696108,-0.351966671739714,0.747094437131929,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.2,0.191237862843346,-0.358356575580675,0.740832301267367,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.3,0.187431630305828,-0.360822305749794,0.73568556636145,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.4,0.185954433490762,-0.359797524256489,0.731706391238013,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.5,0.186611995548264,-0.355767683079879,0.728991674176406,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.6,0.189210039628448,-0.349246344689027,0.727666423945924,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.7,0.193554288881433,-0.340758704747729,0.727867282510595,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.8,0.199450466457332,-0.330825402300376,0.72972633521504,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,13.9,0.206704295506262,-0.319946306293758,0.733354897306282,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14,0.21512149917834,-0.30858450554887,0.73882750390555,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.1,0.224507800623681,-0.297151243802727,0.746166845050088,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.2,0.2346689229924,-0.28599293599815,0.75533078198295,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.3,0.245410589434614,-0.27538155948446,0.766202738353688,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.4,0.256538523100439,-0.265509550153481,0.778586596354359,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.5,0.26785844713999,-0.256489855288446,0.792206749568427,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.6,0.279176084703384,-0.248361122599979,0.806713292006748,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.7,0.290297158940737,-0.241097337765647,0.82169165564712,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.8,0.301027393002164,-0.234620757560945,0.836675543565272,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,14.9,0.311172510037781,-0.228816837133098,0.851161857208659,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15,0.320538233197704,-0.223550018738493,0.864626485133901,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.1,0.328930285632049,-0.218679647997772,0.876540219261871,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.2,0.336154390490932,-0.214075795347714,0.886384576329579,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.3,0.34201627092447,-0.209635291163692,0.893667833012631,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.4,0.346321650082777,-0.205298788330928,0.897942088496481,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.5,0.348910517913267,-0.201075991802287,0.898897027628821,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.6,0.34980314198394,-0.197084566288371,0.896690850256251,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.7,0.349078865821336,-0.193516993428441,0.891674725071113,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.8,0.346817067218793,-0.190610606988055,0.88424474142564,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,15.9,0.343097123969647,-0.188629952438656,0.874824200377951,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16,0.337998413867238,-0.187849939317084,0.863846767051561,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.1,0.331600314704903,-0.188538930888211,0.851739560298016,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.2,0.323982204275979,-0.190941477616768,0.838905886168725,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.3,0.315223460373804,-0.19526101355908,0.825707934306688,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.4,0.305403460791716,-0.201643445585227,0.812450367168659,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.5,0.294601583323053,-0.210163049019961,0.799366215666067,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.6,0.282897205761152,-0.220812281030252,0.786606692552557,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.7,0.270369705899352,-0.233496916022633,0.774236327821337,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.8,0.257098461530989,-0.248037298662644,0.762234221724622,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,16.9,0.243162850449402,-0.2641756605217,0.750501361420504,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17,0.228642250447928,-0.281588623744485,0.738873124640342,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.1,0.213616039319906,-0.299903478616154,0.727135557255966,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.2,0.198163594858672,-0.318716710950301,0.715043900667645,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.3,0.182364294857564,-0.337613551498509,0.702342141213638,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.4,0.166297517109921,-0.356187892341529,0.688782926561371,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.5,0.150042639409081,-0.374062605564425,0.674147884382586,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.6,0.133679039548379,-0.39091098784739,0.658269066944148,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.7,0.117286016109534,-0.40648111000803,0.641053142227097,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.8,0.10092143102899,-0.420736149363005,0.622579011420984,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,17.9,0.0845928072572641,-0.434006865620428,0.603192480134956,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18,0.0683004495857961,-0.4467269369559,0.583327836127492,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.1,0.0520446628060234,-0.459365832087751,0.563455157699798,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.2,0.0358257517093861,-0.472400962915915,0.544052466334687,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.3,0.0196440210873225,-0.486288547178631,0.525576589353276,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.4,0.00349977573127141,-0.501433577096185,0.508433128558728,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.5,-0.0126066795673271,-0.518160774763525,0.492947415628871,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.6,-0.0286750400170352,-0.536689596930868,0.479339516896798,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.7,-0.044705000826413,-0.557116735656476,0.46770673400365,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.8,-0.0606962572040226,-0.57940881783021,0.458016303422164,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,18.9,-0.0766485043584244,-0.603406260024655,0.450109251307806,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19,-0.092561437498179,-0.628837106857141,0.443714231860783,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.1,-0.108434751831848,-0.655337986003221,0.438468482339524,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.2,-0.124268142567993,-0.682478612017713,0.433942326881726,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.3,-0.140061304915174,-0.709786617959803,0.429664008129455,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.4,-0.155813934081952,-0.736770526607931,0.425142658444026,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.5,-0.171525725276888,-0.762939906630389,0.419888456076612,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.6,-0.187196373708545,-0.787822836655541,0.413430089238451,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.7,-0.202825574585481,-0.810981582160972,0.40533043299001,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.8,-0.218413023116259,-0.83202791103111,0.395201864798592,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,19.9,-0.23395841450944,-0.85063985535428,0.3827230263354,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20,-0.249459767274301,-0.866588736930349,0.367669202381748,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.1,-0.26486686463515,-0.879941752608433,0.350208023338133,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.2,-0.280075178173122,-0.891066958130054,0.330916601783811,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.3,-0.294977282132989,-0.900398758219107,0.31044419395313,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.4,-0.309465750759527,-0.908403536841098,0.289472035322044,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.5,-0.323433158297509,-0.915556833714687,0.268690517119669,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.6,-0.336772078991709,-0.922318689077926,0.248774531094507,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.7,-0.349375087086902,-0.929106590982262,0.230356416808458,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.8,-0.36113475682786,-0.936266776624697,0.213997262968977,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,20.9,-0.371943662459358,-0.944046049383949,0.200158724465233,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21,-0.381694378226169,-0.95256742362692,0.189178667174582,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.1,-0.390279478373069,-0.961813315162607,0.18125435841647,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.2,-0.39759153714483,-0.971619300508608,0.176436226218949,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.3,-0.403523128786225,-0.981679736570426,0.174633478997975,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.4,-0.407966827542031,-0.991564332188971,0.17563067710491,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.5,-0.410815207657019,-1.00074291516201,0.179112499847976,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.6,-0.411960843375964,-1.00861477727523,0.184693090523304,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.7,-0.411296308943641,-1.01453925336379,0.191946635476505,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.8,-0.408714178604822,-1.0178652925365,0.200436935326859,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,21.9,-0.404107026604282,-1.01795922469001,0.209745171481447,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22,-0.397367427186795,-1.01423132566402,0.219496471290428,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.1,-0.388387954597134,-1.00616297721375,0.229387068019485,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.2,-0.377061183080073,-0.993337241418075,0.239214875257929,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.3,-0.363311314124364,-0.975548608398679,0.24892598014995,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.4,-0.347359734122608,-0.953429852120714,0.258710383875497,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.5,-0.329590660356321,-0.928092538380639,0.268911217667997,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.6,-0.310389977949958,-0.900703952690552,0.279923996790635,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.7,-0.29014357202798,-0.872435745872997,0.292148601817037,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.8,-0.269237327714844,-0.844413123885703,0.305938468456014,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,22.9,-0.248057130135009,-0.817660988141574,0.321546727871557,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23,-0.226988864412932,-0.793051006747557,0.339073277921692,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.1,-0.206418415673072,-0.771256782108547,0.358419950762404,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.2,-0.186731669039887,-0.752725440087545,0.379262102007772,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.3,-0.168314509637835,-0.737671981394989,0.401042962119318,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.4,-0.151552822591375,-0.726097979395605,0.422992334212855,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.5,-0.136832493024964,-0.717830737452051,0.444165751402122,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.6,-0.124539406063061,-0.712575372212842,0.463496560086719,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.7,-0.115059446830124,-0.709971848146184,0.479852954485936,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.8,-0.108778500450611,-0.709651357124261,0.492094356223038,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,23.9,-0.106082452048981,-0.711290173344606,0.499125269246644,0.0399920015996801
+hour_both,Baseline diel shape at mean indices,Adult female - Adult male,24,-0.10735718674969,-0.714662888960882,0.499948515461501,0.0399920015996801
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0,4.4671885372157e-06,-0.00623560009762286,0.00624453447469729,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.1,4.75342218438272e-06,-0.00629040869047205,0.00629991553484081,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.2,5.03721860979682e-06,-0.00634596915741474,0.00635604359463433,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.3,5.31876135853994e-06,-0.0064022247432542,0.00641286226597128,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.4,5.59823397569406e-06,-0.00645913029183914,0.00647032675979053,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.5,5.87582000634114e-06,-0.00651663964043283,0.00652839128044551,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.6,6.15170299556314e-06,-0.00657469550292965,0.00658699890892077,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.7,6.42606648844202e-06,-0.00663322171040433,0.00664607384338121,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.8,6.69909403005975e-06,-0.00669211767593077,0.00670551586399089,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,0.9,6.97096916549829e-06,-0.00675125494934703,0.00676519688767803,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1,7.2418754398396e-06,-0.00681047572682768,0.00682495947770736,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.1,7.51199639816564e-06,-0.00686959318058181,0.00688461717337814,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.2,7.78151558555839e-06,-0.00692839347679061,0.00694395650796172,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.3,8.05061654709979e-06,-0.00698663935602668,0.00700274058912088,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.4,8.31948282787181e-06,-0.00704407516058038,0.00706071412623613,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.5,8.58829797295643e-06,-0.0071004332076887,0.00711760980363462,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.6,8.85724552743559e-06,-0.00715544142652553,0.0071731559175804,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.7,9.12650903639126e-06,-0.00720883219945154,0.00722708521752432,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.8,9.39626897180685e-06,-0.00726035316644763,0.00727914570439124,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,1.9,9.6664057801907e-06,-0.00730985472191818,0.00732918753347856,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2,9.93625232741373e-06,-0.00735735938507401,0.00737723188972883,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.1,1.02050832042925e-05,-0.00740292838424035,0.00742333855064894,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.2,1.04721730016436e-05,-0.00744663651366262,0.00746758085966591,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.3,1.07367963102836e-05,-0.00748856331049982,0.00751003690312038,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.4,1.0998227721029e-05,-0.0075287855149052,0.00755078197034725,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.5,1.12557418246965e-05,-0.00756737072248149,0.00758988220613088,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.6,1.15086132121025e-05,-0.00760437215410163,0.00762738938052584,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.7,1.17561164740637e-05,-0.0076398244809185,0.00766333671386663,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.8,1.19975262013967e-05,-0.007673740652403,0.0076977357048058,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,2.9,1.2232116984918e-05,-0.00770610968276805,0.00773057391673789,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3,1.24591634154441e-05,-0.0077368953566434,0.00776181368347429,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.1,1.26779400837918e-05,-0.00776603581894625,0.00779139169911383,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.2,1.28877215807774e-05,-0.00779344401717142,0.00781921946033297,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.3,1.30877824972176e-05,-0.00781900896742424,0.00784518453241868,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.4,1.3277397423929e-05,-0.00784259781902326,0.00786915261387112,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.5,1.34558409517281e-05,-0.00786405869692532,0.00789097037882877,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.6,1.36223876714316e-05,-0.00788322430700357,0.00791046908234644,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.7,1.37763121738559e-05,-0.00789991629666874,0.00792746892101645,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.8,1.39168890498177e-05,-0.0079139503726855,0.00794178415078513,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,3.9,1.40433928901334e-05,-0.0079251421894012,0.00795322897518147,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4,1.41550982856198e-05,-0.00793331403394564,0.00796162423051688,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.1,1.42513110198257e-05,-0.00793830964108665,0.0079668122631263,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.2,1.43319215956215e-05,-0.00794013139912064,0.00796879524231188,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.3,1.43973398171075e-05,-0.00793892699564827,0.00796772167528249,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.4,1.44479935397335e-05,-0.00793486583686118,0.00796376182394065,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.5,1.44843106189497e-05,-0.00792812751302459,0.00795709613426249,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.6,1.4506718910206e-05,-0.0079188952809629,0.00794790871878332,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.7,1.45156462689524e-05,-0.00790735030729212,0.00793638159983002,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.8,1.45115205506389e-05,-0.00789366663630288,0.00792268967740415,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,4.9,1.44947696107154e-05,-0.00787800685944843,0.00790699639866986,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5,1.4465821304632e-05,-0.00786051847461997,0.00788945011722923,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.1,1.44251034878387e-05,-0.00784133093274405,0.00787018113971972,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.2,1.43730440157854e-05,-0.00782055337676651,0.00784929946479808,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.3,1.43100707439221e-05,-0.00779827308394045,0.00782689322542829,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.4,1.42366115276989e-05,-0.00777455462674341,0.00780302784979881,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.5,1.41530942225657e-05,-0.00774943977101612,0.00777774595946125,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.6,1.40599466839726e-05,-0.00772294813241239,0.00775106802578033,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.7,1.39575967673694e-05,-0.00769507861439624,0.00772299380793097,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.8,1.38464723282062e-05,-0.0076658116532686,0.00769350459792501,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,5.9,1.3727001221933e-05,-0.00763511229850641,0.00766256630095028,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6,1.35996113039998e-05,-0.00760293416047978,0.00763013338308778,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.1,1.34647304298565e-05,-0.00756922426274446,0.00759615372360417,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.2,1.33227864549532e-05,-0.00753392884284247,0.00756057441575238,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.3,1.31742072347398e-05,-0.00749700015397708,0.00752334856844656,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.4,1.30193838379101e-05,-0.00745841729009597,0.00748445605777179,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.5,1.28584507846401e-05,-0.00741827141903606,0.00744398832060534,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.6,1.2691433345e-05,-0.00737671411735946,0.00740209698404946,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.7,1.2518356385364e-05,-0.00733391216471544,0.00735894887748617,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.8,1.23392447721066e-05,-0.00729004030919618,0.00731471879874039,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,6.9,1.21541233716022e-05,-0.00724527480184383,0.00726958304858704,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7,1.19630170502253e-05,-0.00719978755893164,0.00722371359303209,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.1,1.17659506743502e-05,-0.00715374096310851,0.00717727286445721,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.2,1.15629491103513e-05,-0.00710728332467346,0.00713040922289416,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.3,1.13540372246031e-05,-0.00706054503317897,0.00708325310762817,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.4,1.113923988348e-05,-0.00701363543689929,0.00703591391666625,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.5,1.09185819533563e-05,-0.0069666404932436,0.00698847765715032,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.6,1.06920883006066e-05,-0.00691962123691271,0.00694100541351392,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.7,1.04597837916051e-05,-0.00687261311463187,0.00689353268221508,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.8,1.02216932927264e-05,-0.00682562623595312,0.00684606962253857,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,7.9,9.97784167034475e-06,-0.00677864658938039,0.00679860227272108,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8,9.72825379083467e-06,-0.0067316382725345,0.00675109478011617,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.1,9.47295452057056e-06,-0.00668454678493501,0.00670349269397615,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.2,9.21196872592679e-06,-0.00663730343295244,0.00665572737040429,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.3,8.94532127327782e-06,-0.00658983089924188,0.00660772154178843,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.4,8.67303702899803e-06,-0.00654205003402366,0.00655939610808166,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.5,8.39514085946183e-06,-0.00649388793317255,0.00651067821489147,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.6,8.11165764280891e-06,-0.00644528741529518,0.0064615107305808,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.7,7.82263254049081e-06,-0.0063962818678858,0.00641192713296678,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.8,7.52817261100307e-06,-0.00634713372822008,0.00636219007344209,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,8.9,7.22839667810331e-06,-0.0062981706539384,0.00631262744729461,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9,6.92342356554916e-06,-0.00624973898633814,0.00626358583346924,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.1,6.61337209709826e-06,-0.00620219472315207,0.00621542146734627,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.2,6.29836109650824e-06,-0.00615589491313963,0.00616849163533264,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.3,5.97850938753674e-06,-0.00611118950578394,0.00612314652455901,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.4,5.65393579394138e-06,-0.00606841371682775,0.00607972158841563,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.5,5.32475913947982e-06,-0.00602788099650448,0.00603853051478344,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.6,4.99109824790965e-06,-0.00598987671009798,0.0059998589065938,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.7,4.65307194298855e-06,-0.00595465265789499,0.00596395880178097,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.8,4.31079904847412e-06,-0.00592242257188679,0.00593104416998374,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,9.9,3.96439838812401e-06,-0.0058933587283675,0.00590128752514375,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10,3.61398878569585e-06,-0.00586758980815276,0.00587481778572415,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.1,3.25968906494726e-06,-0.00584520011961766,0.00585171949774756,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.2,2.9016180496359e-06,-0.00582623027514762,0.00583203351124689,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.3,2.53989456351938e-06,-0.00581067938079931,0.00581575916992635,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.4,2.17463743035534e-06,-0.00579850876455318,0.00580285803941389,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.5,1.80596547390142e-06,-0.00578964723344947,0.00579325916439727,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.6,1.43399751791524e-06,-0.00578399781706911,0.00578686581210494,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.7,1.05885238615445e-06,-0.00578144592674455,0.00578356363151686,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.8,6.80648902376667e-07,-0.00578186883825926,0.00578323013606401,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,10.9,2.99507670192709e-07,-0.00578514855469091,0.0057857475700313,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11,-8.43639667546331e-08,-0.00579128591043932,0.00579111718250582,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.1,-4.70634631304562e-07,-0.00580044763755193,0.00579950636828932,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.2,-8.58963407395657e-07,-0.00581281692359081,0.00581109899677602,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.3,-1.24900937896652e-06,-0.00582857030237578,0.00582607228361785,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.4,-1.64043162995576e-06,-0.00584786735483742,0.00584458649157751,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.5,-2.03288924430195e-06,-0.00587084175547069,0.00586677597698209,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.6,-2.4260413059437e-06,-0.00589759376921057,0.00589274168659869,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.7,-2.81954689881961e-06,-0.00592818428429255,0.00592254519049491,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.8,-3.21306510686825e-06,-0.00596263043884699,0.00595620430863325,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,11.9,-3.60625501402825e-06,-0.00600090286428639,0.00599369035425834,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12,-3.99877570423818e-06,-0.00604292452970375,0.00603492697829527,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.1,-4.39028626143665e-06,-0.00608857113187416,0.00607979055935128,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.2,-4.78044576956224e-06,-0.00613767293855649,0.00612811204701737,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.3,-5.16891331255356e-06,-0.0061900179618164,0.00617968013519129,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.4,-5.5553479743492e-06,-0.00624535631549623,0.00623424561954753,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.5,-5.93940883888775e-06,-0.00630340559821235,0.00629152678053458,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.6,-6.32075499010782e-06,-0.0063638571407582,0.00635121563077798,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.7,-6.69904551194799e-06,-0.00642638296391467,0.00641298487289077,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.8,-7.07393948834686e-06,-0.00649064330798797,0.00647649542901127,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,12.9,-7.44509600324302e-06,-0.00655629461692883,0.00654140442492234,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13,-7.81217414057509e-06,-0.00662299788538785,0.0066073735371067,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.1,-8.17483298428164e-06,-0.00669042730425342,0.00667407763828486,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.2,-8.53273154110949e-06,-0.0067582882416192,0.00674122277853698,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.3,-8.88552781408722e-06,-0.00682643149946316,0.00680866044383499,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.4,-9.2328791043158e-06,-0.006894808393233,0.00687634263502437,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.5,-9.57444269849306e-06,-0.00696337864167294,0.00694422975627596,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.6,-9.90987588331685e-06,-0.00703210051400212,0.00701228076223549,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.7,-1.0238835945485e-05,-0.00710092406418087,0.0070804463922899,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.8,-1.05609801716953e-05,-0.00716978564466863,0.00714866368432524,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,13.9,-1.08759658486457e-05,-0.00723860361431434,0.00721685168261705,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14,-1.11834502630339e-05,-0.00730727515792837,0.0072849082574023,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.1,-1.14830907015578e-05,-0.00737567413751953,0.00735270795611642,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.2,-1.17745444509152e-05,-0.00744364989738385,0.00742010080848202,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.3,-1.2057468797804e-05,-0.00751102694757351,0.0074869120099779,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.4,-1.2331521028922e-05,-0.00757760545315564,0.0075529424110978,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.5,-1.25963584309671e-05,-0.00764316246045354,0.00761796974359161,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.6,-1.2851638290637e-05,-0.00770745379643353,0.00768175051985225,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.7,-1.30970178946296e-05,-0.0077702165837483,0.00774402254795904,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.8,-1.33321545296428e-05,-0.00783117232176356,0.00780450801270427,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,14.9,-1.35567054823744e-05,-0.00789003049318136,0.00786291708221662,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15,-1.37703280395221e-05,-0.00794649266656403,0.00791895201048498,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.1,-1.39726794877839e-05,-0.00800025707703489,0.00797231171805932,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.2,-1.41634171138576e-05,-0.00805102368053504,0.00802269684630732,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.3,-1.43421982044411e-05,-0.00809849969107146,0.00806981529466257,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.4,-1.4508680046232e-05,-0.00814240562520994,0.00811338826511748,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.5,-1.46625612740939e-05,-0.00818251698255064,0.00815319186000245,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.6,-1.48037580555884e-05,-0.00821881827158127,0.0081892107554701,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.7,-1.49322578425147e-05,-0.00825137449569996,0.00822150998001493,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.8,-1.50480481280202e-05,-0.00828026318657824,0.0082501670903222,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,15.9,-1.5151116405252e-05,-0.00830556780476089,0.00827526557195039,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16,-1.52414501673574e-05,-0.00832737210502551,0.0082968892046908,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.1,-1.53190369074838e-05,-0.00834575535637557,0.0083151172825606,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.2,-1.53838641187784e-05,-0.00836078835673378,0.00833002062849622,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.3,-1.54359192943884e-05,-0.00837253019531456,0.00834165835672579,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.4,-1.54751899274612e-05,-0.00838102572660333,0.0083500753467484,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.5,-1.55016635111441e-05,-0.00838630372909978,0.00835530040207749,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.6,-1.55153275385842e-05,-0.00838837572979573,0.00835734507471856,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.7,-1.55161695029289e-05,-0.00838723548209649,0.00835620314309063,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.8,-1.55041768973255e-05,-0.0083828590909261,0.00835185073713145,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,16.9,-1.54793372149212e-05,-0.00837520578445714,0.00834424711002729,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17,-1.54416379488633e-05,-0.00836421933765937,0.00833333606176165,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.1,-1.53910665922991e-05,-0.00834983015904557,0.00831904802586097,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.2,-1.53276106383759e-05,-0.00833195805897357,0.00830130283769682,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.3,-1.52512575802409e-05,-0.00831051572598715,0.00828001321082667,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.4,-1.51619949110414e-05,-0.00828541294725759,0.00825508895743551,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.5,-1.50598101239247e-05,-0.00825656162048875,0.0082264420002409,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.6,-1.49446907120381e-05,-0.00822388161786716,0.00819399223644309,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.7,-1.48166245405131e-05,-0.00818730783660643,0.0081576745875254,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.8,-1.4675700142717e-05,-0.00814686740368066,0.00811751600339523,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,17.9,-1.45222424480038e-05,-0.00810277717363164,0.00807373268873564,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18,-1.43566102827915e-05,-0.00805529772977429,0.00802658450920871,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.1,-1.41791624734982e-05,-0.00800470306131549,0.0079763447363685,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.2,-1.3990257846542e-05,-0.00795127437502374,0.00792329385933066,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.3,-1.3790255228341e-05,-0.00789529445620704,0.00786771394575036,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.4,-1.35795134453132e-05,-0.00783704255321949,0.00780988352632886,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.5,-1.33583913238767e-05,-0.00777678977448964,0.00775007299184188,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.6,-1.31272476904496e-05,-0.00771479500096829,0.00768854050558739,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.7,-1.288644137145e-05,-0.00765130132974832,0.00762552844700542,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.8,-1.26363311932959e-05,-0.00758653307627032,0.00756126041388373,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,18.9,-1.23772759824054e-05,-0.00752069337288591,0.0074959388209211,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19,-1.21096345651966e-05,-0.00745396241054412,0.00742974314141372,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.1,-1.18337657680876e-05,-0.00738649637799652,0.00736282884646034,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.2,-1.15500284174965e-05,-0.00731842715926201,0.00729532710242702,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.3,-1.12587813398413e-05,-0.00724986285532238,0.0072273452926427,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.4,-1.09603833615401e-05,-0.00718088920040047,0.00715896843367738,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.5,-1.06551933090111e-05,-0.00711157194705838,0.00709026156044036,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.6,-1.03435700086721e-05,-0.00704196029816386,0.00702127315814651,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.7,-1.00258722869415e-05,-0.00697209146795115,0.00695203972337726,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.8,-9.7024589702371e-06,-0.00690199645934303,0.00688259154140255,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,19.9,-9.37368888497713e-06,-0.00683170715064609,0.00681295977287613,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20,-9.03992119836143e-06,-0.00676126832615381,0.00674318848375709,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.1,-8.70152488119993e-06,-0.00669084620586437,0.00667344315610198,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.2,-8.35887994290585e-06,-0.00662074922609008,0.00660403146620427,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.3,-8.01236698176334e-06,-0.00655131522128222,0.00653529048731869,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.4,-7.66236659605649e-06,-0.00648289689823668,0.00646757216504456,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.5,-7.30925938406945e-06,-0.00641585364267869,0.00640123512391055,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.6,-6.95342594408633e-06,-0.00635054365224151,0.00633663680035334,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.7,-6.59524687439125e-06,-0.00628731644647581,0.00627412595272703,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.8,-6.23510277326837e-06,-0.00622650583102458,0.00621403562547804,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,20.9,-5.87337423900177e-06,-0.00616842341871685,0.00615667667023885,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21,-5.5104418698756e-06,-0.0061133528330976,0.00610233194935785,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.1,-5.14668626417397e-06,-0.00606154473778277,0.00605125136525442,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.2,-4.78248802018101e-06,-0.00601321284609247,0.00600364787005211,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.3,-4.41822773618086e-06,-0.00596853106811299,0.00595969461264062,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.4,-4.05428601045762e-06,-0.00592763194570563,0.00591952337368471,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.5,-3.69104344129544e-06,-0.00589060650985826,0.00588322442297567,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.6,-3.32888062697841e-06,-0.00585750566991885,0.0058508479086649,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.7,-2.96817816579068e-06,-0.00582834321232458,0.005822406855993,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.8,-2.60931665601638e-06,-0.00580310044984741,0.00579788181653537,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,21.9,-2.25267669593961e-06,-0.00578173252395506,0.00577722717056318,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22,-1.89863888384453e-06,-0.00576417632548769,0.00576037904772,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.1,-1.54758381801522e-06,-0.00575035996488326,0.00574726479724724,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.2,-1.19989209673583e-06,-0.00574021369417874,0.00573781390998527,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.3,-8.55915479836736e-07,-0.00573369936525708,0.00573198753429741,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.4,-5.15734747068183e-07,-0.00573095921512608,0.00572992774563194,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.5,-1.79282205203708e-07,-0.00573221989952093,0.00573186133511052,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.6,1.53511359761041e-07,-0.00573768407702304,0.00573799109974256,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.7,4.82715161830375e-07,-0.00574751479265259,0.00574848022297625,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.8,8.083984150086e-07,-0.0057618233922945,0.00576344018912452,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,22.9,1.13063033330007e-06,-0.00578066024713773,0.00578292150780433,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23,1.44948013070908e-06,-0.00580400843655795,0.00580690739681937,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.1,1.76501702123997e-06,-0.00583178045694441,0.00583531049098689,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.2,2.07731021889707e-06,-0.00586381793262109,0.00586797255305889,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.3,2.38642893768467e-06,-0.00589989421304489,0.00590466707092026,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.4,2.69244239160713e-06,-0.00593971965798653,0.00594510454276974,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.5,2.99541979466875e-06,-0.00598294934815935,0.00598894018774868,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.6,3.29543036087387e-06,-0.00602919291882833,0.00603578377955007,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.7,3.5925433042268e-06,-0.00607802620098118,0.00608521128758963,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.8,3.88682783873186e-06,-0.0061290043678829,0.00613677802356036,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,23.9,4.17835317839339e-06,-0.00618167632051129,0.00619003302686808,1
+hour_both,Wolf x jackal x time,Juvenile - Adult female,24,4.4671885372157e-06,-0.00623560009762286,0.00624453447469729,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0,1.0986040162648e-05,-0.00668300692012839,0.00670497900045369,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.1,1.15221535785384e-05,-0.00674657012757696,0.00676961443473404,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.2,1.20537331822738e-05,-0.00681127181992955,0.0068353792862941,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.3,1.25800900818649e-05,-0.00687704105002526,0.00690220123018899,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.4,1.31005353853227e-05,-0.00694381396665386,0.00697001503742451,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.5,1.36143802006581e-05,-0.00701152082192844,0.00703874958232975,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.6,1.41209356358818e-05,-0.00708007564013774,0.00710831751140951,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.7,1.46195127990047e-05,-0.0071493683983678,0.00717860742396581,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.8,1.51094227980377e-05,-0.00721925956454207,0.00724947841013814,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,0.9,1.55899767409916e-05,-0.00728957683495331,0.00732075678843529,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1,1.60604857358773e-05,-0.00736011391122626,0.00739223488269801,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.1,1.65202608907057e-05,-0.00743063115689852,0.00746367167867993,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.2,1.69686133134875e-05,-0.00750085797750138,0.00753479520412836,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.3,1.74048541122337e-05,-0.00757049677605669,0.00760530648428116,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.4,1.78282943949551e-05,-0.00763922834882828,0.00767488493761819,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.5,1.82382452696626e-05,-0.0077067186041057,0.00774319509464503,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.6,1.8634017844367e-05,-0.00777262650945988,0.00780989454514861,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.7,1.90149232270791e-05,-0.00783661319962483,0.00787464304607899,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.8,1.93802733749091e-05,-0.00789835300214273,0.00793711354889255,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,1.9,1.97294631422053e-05,-0.00795762155310086,0.00799708047938526,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2,2.00620386802108e-05,-0.00801436699060692,0.00805449106796735,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.1,2.03775622416048e-05,-0.00806857745092207,0.00810933257540528,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.2,2.06755960790668e-05,-0.00812025636537391,0.00816160755753205,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.3,2.09557024452759e-05,-0.00816941410365722,0.00821132550854777,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.4,2.12174435929116e-05,-0.00821606091297199,0.00825849580015781,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.5,2.14603817746531e-05,-0.00826020105044307,0.00830312181399238,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.6,2.16840792431797e-05,-0.00830182802174485,0.00834519618023121,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.7,2.18880982511708e-05,-0.00834092085227598,0.00838469704877832,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.8,2.20720010513055e-05,-0.00837744132860971,0.00842158533071232,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,2.9,2.22353498962634e-05,-0.00841133215752928,0.0084558028573218,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3,2.23777070387236e-05,-0.00844251599812581,0.00848727141220325,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.1,2.24986347313655e-05,-0.00847089532964178,0.00851589259910451,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.2,2.25976952268683e-05,-0.00849635312446889,0.00854154851492262,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.3,2.26744507779115e-05,-0.00851875430243182,0.00856410320398764,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.4,2.27284636371742e-05,-0.00853794794966108,0.00858340487693543,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.5,2.27592960573358e-05,-0.0085537702933862,0.00859928888550087,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.6,2.27665102910757e-05,-0.00856604843322142,0.00861158145380357,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.7,2.27496685910731e-05,-0.00857460484026237,0.00862010417744452,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.8,2.27083332100073e-05,-0.00857926264778747,0.00862467931420748,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,3.9,2.26420664005576e-05,-0.00857985177170398,0.00862513590450509,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4,2.25504304154034e-05,-0.00857621591513292,0.00862131677596373,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.1,2.24330143792219e-05,-0.00856822957315498,0.00861309560191343,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.2,2.2289911142245e-05,-0.00855596608896694,0.00860054591125143,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.3,2.21216609237077e-05,-0.00853967789136417,0.00858392121321159,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.4,2.19288194937698e-05,-0.00851964370791648,0.00856350134690402,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.5,2.17119426225912e-05,-0.00849615611083037,0.00853957999607555,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.6,2.14715860803316e-05,-0.00846951505386398,0.00851245822602464,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.7,2.12083056371509e-05,-0.00844002210166214,0.00848243871293644,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.8,2.09226570632089e-05,-0.00840797531144004,0.00844982062556646,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,4.9,2.06151961286654e-05,-0.00837366474374642,0.00841489513600375,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5,2.02864786036802e-05,-0.00833736859403512,0.00837794155124248,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.1,1.99370602584132e-05,-0.00829934994990779,0.00833922407042462,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.2,1.95674968630241e-05,-0.00825985419013866,0.00829898918386471,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.3,1.91783441876728e-05,-0.00821910705096961,0.00825746373934495,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.4,1.8770158002519e-05,-0.00817731339272461,0.00821485370872965,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.5,1.83434940777227e-05,-0.00813465670564038,0.00817134369379583,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.6,1.78989081834436e-05,-0.00809129939809688,0.00812709721446377,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.7,1.74369560898416e-05,-0.00804738391336248,0.00808225782554217,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.8,1.69581935670763e-05,-0.00800303472278827,0.00803695110992242,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,5.9,1.64631763853078e-05,-0.0079583612443606,0.00799128759713122,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6,1.59524603146957e-05,-0.00791346173590554,0.00794536665653493,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.1,1.54266011253999e-05,-0.00786842821222658,0.00789928141447738,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.2,1.48861545875803e-05,-0.00782335243512189,0.00785312474429705,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.3,1.43316764713965e-05,-0.00777833302443575,0.00780699637737854,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.4,1.37637787074317e-05,-0.00773349959116339,0.00776102714857825,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.5,1.31834648855162e-05,-0.00768911078151782,0.00771547771128885,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.6,1.25919053819224e-05,-0.00764547817730973,0.00767066198807357,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.7,1.19902711892236e-05,-0.00760290738119043,0.00762688792356888,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.8,1.13797332999929e-05,-0.00756168807931739,0.00758444754591738,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,6.9,1.07614627068038e-05,-0.00752208502576036,0.00754360795117397,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7,1.01366304022295e-05,-0.00748432985758504,0.0075046031183895,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.1,9.50640737884331e-06,-0.00744861384215437,0.00746762665691206,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.2,8.87196462921845e-06,-0.00741508166630932,0.00743282559556776,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.3,8.23447314592821e-06,-0.00738382637769832,0.00740029532399017,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.4,7.59510392154589e-06,-0.0073548855812604,0.00737007578910349,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.5,6.95502794864478e-06,-0.00732823897910538,0.00734214903500267,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.6,6.31541621979814e-06,-0.00730380732091588,0.00731643815335548,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.7,5.67743972757926e-06,-0.00728145280636691,0.00729280768582206,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.8,5.04226946456142e-06,-0.00726098095332349,0.00727106549225261,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,7.9,4.4110764233179e-06,-0.00724214391847004,0.00725096607131668,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8,3.78503159642199e-06,-0.00722464523333553,0.00723221529652838,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.1,3.16530597644695e-06,-0.00720814590096998,0.00721447651292287,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.2,2.55307055596606e-06,-0.00719227178889358,0.00719737793000551,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.3,1.94949632755263e-06,-0.00717662225382951,0.00718052124648462,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.4,1.35575428377992e-06,-0.00716077994386281,0.00716349145243037,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.5,7.73015417221206e-07,-0.00714432174402335,0.0071458677748578,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.6,2.02450572761298e-07,-0.00712683091902605,0.00712723582017157,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.7,-3.55024019652885e-07,-0.00710801086726927,0.00710730081922997,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.8,-8.99269119162633e-07,-0.00708790754989619,0.00708610901165786,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,8.9,-1.43029317338831e-06,-0.00706666569219839,0.00706380510585161,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9,-1.94810462995026e-06,-0.00704446126592316,0.00704056505666326,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.1,-2.45271193646885e-06,-0.00702149190361187,0.00701658647973893,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.2,-2.94412354056443e-06,-0.00699796817623979,0.00699207992915866,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.3,-3.42234788985734e-06,-0.00697410571461135,0.00696726101883164,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.4,-3.88739343196794e-06,-0.00695011816945921,0.00694234338259527,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.5,-4.33926861451658e-06,-0.0069262110193657,0.00691753248213667,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.6,-4.77798188512362e-06,-0.00690257624833846,0.00689302028456821,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.7,-5.2035416914094e-06,-0.00687938792528486,0.00686898084190205,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.8,-5.61595648099428e-06,-0.00685679872516912,0.00684556681220713,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,9.9,-6.01523470149861e-06,-0.00683493743599594,0.00682290696659295,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10,-6.40138480054275e-06,-0.00681390749691178,0.0068011047273107,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.1,-6.77441522574705e-06,-0.00679378661087395,0.00678023778042245,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.2,-7.13433442473185e-06,-0.00677462747097563,0.00676035880212616,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.3,-7.48115084511751e-06,-0.00675645963328716,0.00674149733159692,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.4,-7.81487293452438e-06,-0.00673929256175977,0.00672366281589072,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.5,-8.13550914057283e-06,-0.00672311986314399,0.00670684884486284,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.6,-8.44306791088319e-06,-0.00670792472272522,0.00669103858690345,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.7,-8.73755769307582e-06,-0.00669368654549232,0.00667621143010617,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.8,-9.01898693477107e-06,-0.00668038880232061,0.00666235082845107,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,10.9,-9.28737031796678e-06,-0.00666803078438842,0.00664945604375249,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11,-9.5430263531507e-06,-0.00665676600583547,0.00663767995312917,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.1,-9.78670800899115e-06,-0.00664695870652382,0.00662738529050584,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.2,-1.00192016665232e-05,-0.00663899797521051,0.00661895957187746,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.3,-1.0241293706782e-05,-0.00663327049174028,0.00661278790432672,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.4,-1.04537705108025e-05,-0.0066301486891968,0.00660924114817519,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.5,-1.065741845962e-05,-0.00662997992528491,0.00660866508836567,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.6,-1.08530239342695e-05,-0.0066330767896545,0.00661137074178596,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.7,-1.1041373315786e-05,-0.00663970868950408,0.00661762594287251,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.8,-1.12232529852048e-05,-0.00665009485880563,0.00662764835283522,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,11.9,-1.13994493235608e-05,-0.00666439892580161,0.00664160002715449,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12,-1.15707487118893e-05,-0.00668272514938664,0.00665958365196286,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.1,-1.17379375312252e-05,-0.00670511639941641,0.00668164052435396,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.2,-1.19018021626037e-05,-0.00673155391203061,0.0067077503077054,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.3,-1.20631289870599e-05,-0.00676195880285771,0.00673783254488359,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.4,-1.22227043856289e-05,-0.00679619527308365,0.00677174986431239,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.5,-1.23813147393458e-05,-0.00683407540029073,0.00680931277081204,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.6,-1.25397464292456e-05,-0.00687536537150558,0.00685028587864709,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.7,-1.26987858363635e-05,-0.00691979299271139,0.00689439542103866,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.8,-1.28592193417345e-05,-0.00696705629848501,0.00694133785980154,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,12.9,-1.30218333263939e-05,-0.00701683308730617,0.00699078942065338,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13,-1.31874141713765e-05,-0.00706879122109098,0.00704241639274822,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.1,-1.33567482577177e-05,-0.00712259954929041,0.00709588605277497,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.2,-1.35305525219838e-05,-0.00717794482727506,0.00715088372223109,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.3,-1.37086409201868e-05,-0.00723460847966309,0.00720719119782272,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.4,-1.38901959293368e-05,-0.00729244715375684,0.00726466676189816,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.5,-1.40743870688754e-05,-0.00735133517232235,0.0073231863981846,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.6,-1.42603838582441e-05,-0.0074111542174158,0.00738263344969931,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.7,-1.44473558168844e-05,-0.00747178541094261,0.00744289069930884,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.8,-1.46344724642377e-05,-0.00753310272715048,0.007503833782222,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,13.9,-1.48209033197458e-05,-0.00759496767769325,0.00756532587105375,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14,-1.500581790285e-05,-0.00765722520422794,0.00762721356842224,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.1,-1.5188385732992e-05,-0.00771970070939956,0.00768932393793358,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.2,-1.53677763296132e-05,-0.0077821981542929,0.00775146260163368,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.3,-1.55431592121552e-05,-0.00784449914900614,0.00781341283058183,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.4,-1.57137039000595e-05,-0.00790636296307645,0.00787493555527633,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.5,-1.58785799127676e-05,-0.00796752738425157,0.00793577022442604,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.6,-1.60369567697212e-05,-0.00802771035771881,0.00799563644417937,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.7,-1.61880039903616e-05,-0.0080866123434787,0.00805423633549797,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.8,-1.63308910941305e-05,-0.00814391933711152,0.00811125755492326,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,14.9,-1.64647876004694e-05,-0.00819930650868101,0.00816637693348007,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15,-1.65888630288197e-05,-0.00825244242583365,0.00821926469977601,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.1,-1.67022868986231e-05,-0.00830299384011629,0.00826958926631904,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.2,-1.6804228729321e-05,-0.00835063102994709,0.00831702257248845,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.3,-1.68938580403551e-05,-0.0083950337093075,0.00836124599322679,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.4,-1.69703443511668e-05,-0.00843589752783008,0.00840195683912775,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.5,-1.70329953457848e-05,-0.00847298124694453,0.00843891525625296,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.6,-1.70818455921316e-05,-0.00850628133942489,0.00847211764824063,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.7,-1.71171678538779e-05,-0.00853588373921158,0.00850164940350383,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.8,-1.7139235032859e-05,-0.00856188649759851,0.00852760802753279,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,15.9,-1.71483200309102e-05,-0.00858439273189024,0.00855009609182842,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16,-1.71446957498668e-05,-0.00860350458936717,0.00856921519786743,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.1,-1.71286350915643e-05,-0.00861931811264525,0.00858506084246212,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.2,-1.71004109578378e-05,-0.00863191894824807,0.0085977181263324,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.3,-1.70602962505228e-05,-0.00864137885343578,0.00860725826093474,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.4,-1.70085638714546e-05,-0.00864775296743479,0.00861373583969188,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.5,-1.69454867224685e-05,-0.00865107782243544,0.0086171868489905,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.6,-1.68713377053998e-05,-0.00865137007739525,0.00861762740198445,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.7,-1.67863897220839e-05,-0.00864862596417487,0.0086150531847307,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.8,-1.66909156743561e-05,-0.00864282144124814,0.00860943960989942,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,16.9,-1.65851884640516e-05,-0.00863391305558892,0.00860074267866081,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17,-1.6469480993006e-05,-0.00862183951877671,0.00858890055679069,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.1,-1.63440661630544e-05,-0.00860652400930689,0.00857383587698079,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.2,-1.62092168760322e-05,-0.00858787721995259,0.00855545878620053,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.3,-1.60652060337748e-05,-0.0085658011771878,0.00853367076512025,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.4,-1.59123065381174e-05,-0.00854019386949135,0.00850836925641511,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.5,-1.57507912908954e-05,-0.00851095473309122,0.00847945315050943,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.6,-1.55809331939442e-05,-0.00847799105757643,0.00844682919118854,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.7,-1.54030048168461e-05,-0.00844122565633,0.00841041964669631,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.8,-1.52171888132446e-05,-0.00840067693795105,0.00837024256032456,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,17.9,-1.50234566900698e-05,-0.0083565604550624,0.00832651354168226,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18,-1.48217496777072e-05,-0.0083091388898278,0.00827949539047238,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.1,-1.46120090065422e-05,-0.00825869035757613,0.00822946633956305,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.2,-1.439417590696e-05,-0.00820550156274623,0.00817671321093231,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.3,-1.41681916093461e-05,-0.0081498615636899,0.0081215251804712,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.4,-1.39339973440859e-05,-0.00809205611925001,0.00806418812456184,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.5,-1.36915343415647e-05,-0.00803236260600091,0.00800497953731778,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.6,-1.34407438321679e-05,-0.00797104551006967,0.00794416402240533,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.7,-1.31815670462809e-05,-0.00790835251129391,0.00788198937720135,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.8,-1.29139452142891e-05,-0.00784451118991151,0.00781868329948293,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,18.9,-1.26378195665779e-05,-0.00777972639686869,0.00775445075773554,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19,-1.23531313335325e-05,-0.00771417833808915,0.00768947207542209,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.1,-1.20598217455385e-05,-0.00764802143066132,0.00762390178717024,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.2,-1.17578320329812e-05,-0.00758138399496631,0.00755786833090034,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.3,-1.14471034262459e-05,-0.00751436885148608,0.00749147464463359,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.4,-1.11275771557181e-05,-0.00744705489471545,0.00742479974040402,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.5,-1.07991944517831e-05,-0.00737949971966868,0.00735790133076511,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.6,-1.04618965448262e-05,-0.0073117433794093,0.00729081958631965,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.7,-1.0115624665233e-05,-0.00724381335534641,0.00722358210601594,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.8,-9.76032004338872e-06,-0.007175730826173,0.00715621018608622,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,19.9,-9.39592390967875e-06,-0.00710751832653596,0.00708872647871661,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20,-9.02238154031881e-06,-0.00703921260330606,0.00702116784022543,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.1,-8.6397546019706e-06,-0.00697097861510398,0.00695369910590003,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.2,-8.24823581383094e-06,-0.00690313071119822,0.00688663423957056,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.3,-7.84802488629144e-06,-0.00683601370160926,0.00682031765183668,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.4,-7.43932152974363e-06,-0.00676998741847016,0.00675510877541067,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.5,-7.0223254545791e-06,-0.0067054179888278,0.00669137333791864,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.6,-6.59723637118939e-06,-0.00664266951182212,0.00662947503907974,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.7,-6.1642539899661e-06,-0.00658209619817636,0.00656976769019643,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.8,-5.72357802130081e-06,-0.00652403505664303,0.00651258790060043,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,20.9,-5.27540817558504e-06,-0.00646879923711183,0.00645824842076066,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21,-4.81994416321042e-06,-0.00641667216143251,0.00640703227310609,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.1,-4.35738569456847e-06,-0.00636790258860655,0.00635918781721741,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.2,-3.88793248005078e-06,-0.00632270076906198,0.00631492490410188,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.3,-3.41178423004894e-06,-0.00628123584191696,0.00627441227345687,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.4,-2.92914065495448e-06,-0.00624363461882095,0.00623777633751104,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.5,-2.44020146515902e-06,-0.0062099818783547,0.00620510147542439,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.6,-1.94516637105407e-06,-0.00618032226720578,0.00617643193446367,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.7,-1.44423508303123e-06,-0.00615466387038935,0.00615177540022328,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.8,-9.376073114821e-07,-0.00613298347525273,0.00613110826062976,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,21.9,-4.25482766798195e-07,-0.00611523351575189,0.0061143825502183,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22,9.19388406288686e-08,-0.00610135064722955,0.00610153452491081,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.1,6.14457800407562e-07,-0.00609126586976371,0.00609249478536452,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.2,1.14187440214629e-06,-0.00608491609120544,0.00608719984000974,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.3,1.6739710403548e-06,-0.00608227465837408,0.00608562260045479,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.4,2.2103619585278e-06,-0.00608350374834418,0.00608792447226123,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.5,2.75056926836285e-06,-0.00608885429180552,0.00609435543034225,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.6,3.29411413787074e-06,-0.00609855397273119,0.00610514220100693,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.7,3.84051773506219e-06,-0.00611279090183599,0.00612047193730611,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.8,4.38930122794795e-06,-0.00613170096747665,0.00614047956993254,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,22.9,4.93998578453881e-06,-0.00615535811078782,0.0061652380823569,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23,5.49209257284547e-06,-0.00618376766853841,0.0061947518536841,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.1,6.04514276087872e-06,-0.00621686284695327,0.00622895313247503,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.2,6.59865751664931e-06,-0.00625450429873607,0.00626770161376937,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.3,7.15215800816796e-06,-0.00629648268345003,0.00631078699946637,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.4,7.70516540344547e-06,-0.00634252400829872,0.00635793433910561,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.5,8.25720087049253e-06,-0.00639229748091958,0.00640881188266057,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.6,8.80778557731996e-06,-0.0064454255641698,0.00646304113532444,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.7,9.35644069193847e-06,-0.00650149590780774,0.00652020878919161,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.8,9.9026873823588e-06,-0.00656007484278252,0.00657988021754724,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,23.9,1.04460468165918e-05,-0.00662072215689718,0.00664161425053036,1
+hour_both,Wolf x jackal x time,Juvenile - Adult male,24,1.0986040162648e-05,-0.00668300692012839,0.00670497900045368,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0,6.51885162543233e-06,-0.00519632888854584,0.0052093665917967,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.1,6.7687313941557e-06,-0.00521380680663246,0.00522734426942078,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.2,7.01651457247695e-06,-0.0052313513940662,0.00524538442321116,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.3,7.26132872332498e-06,-0.00524903631331235,0.005263558970759,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.4,7.50230140962867e-06,-0.00526693641390072,0.00528194101671997,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.5,7.73856019431692e-06,-0.00528511638351636,0.005300593503905,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.6,7.96923264031862e-06,-0.00530362137910618,0.00531955984438682,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.7,8.19344631056265e-06,-0.00532246960499368,0.0053388564976148,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.8,8.41032876797792e-06,-0.00534164680537203,0.00535846746290799,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,0.9,8.61900757549331e-06,-0.00536110263391597,0.00537834064906696,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1,8.81861029603771e-06,-0.00538074885473915,0.00539838607533122,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.1,9.00826449254002e-06,-0.00540045931844864,0.00541847584743372,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.2,9.18709772792913e-06,-0.00542007164694333,0.00543844584239918,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.3,9.35423756513393e-06,-0.0054393905532528,0.00545809902838306,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.4,9.50881156708331e-06,-0.00545819272024918,0.00547721034338334,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.5,9.64994729670616e-06,-0.00547623316612794,0.00549553306072136,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.6,9.77677231693138e-06,-0.00549325303615152,0.00551280658078538,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.7,9.88841419068786e-06,-0.00550898877957317,0.00552876560795455,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.8,9.98400440310222e-06,-0.00552318358888745,0.00554315159769365,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,1.9,1.00630573620146e-05,-0.00553568556619393,0.00555581168091796,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2,1.0125786352797e-05,-0.00554652851676071,0.00556678008946631,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.1,1.01724790373123e-05,-0.005555785473999,0.00557613043207362,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.2,1.02034230774232e-05,-0.00556354257453066,0.0055839494206855,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.3,1.02189061349924e-05,-0.00556989080409642,0.00559032861636641,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.4,1.02192158718826e-05,-0.00557491882363971,0.00559535725538348,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.5,1.02046399499566e-05,-0.00557870682449252,0.00559911610439244,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.6,1.01754660310772e-05,-0.00558132137523788,0.00560167230730004,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.7,1.0131981777107e-05,-0.00558281123403362,0.00560307519758783,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.8,1.00744748499088e-05,-0.00558320410872218,0.00560335305842199,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,2.9,1.00032329113454e-05,-0.00558250435304062,0.00560251081886331,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3,9.91854362327944e-06,-0.00558069159107222,0.00560052867831878,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.1,9.8206946475737e-06,-0.00557772026434197,0.00559736165363712,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.2,9.70997364609092e-06,-0.00557352009739373,0.00559294004468592,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.3,9.58666828069383e-06,-0.00556799747912498,0.00558717081568637,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.4,9.45106621324517e-06,-0.00556103775945583,0.00557993989188232,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.5,9.30345510560768e-06,-0.00555250846490981,0.00557111537512102,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.6,9.1441226196441e-06,-0.00554226344314926,0.00556055168838855,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.7,8.97335641721717e-06,-0.00553014795608717,0.0055480946689216,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.8,8.79144416018961e-06,-0.0055160047543786,0.00553358764269898,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,3.9,8.59867351042418e-06,-0.00549968118316539,0.00551687853018624,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4,8.39533212978362e-06,-0.00548103738992821,0.00549782805418778,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.1,8.18170335939623e-06,-0.00545996390795148,0.00547632731467027,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.2,7.95798954662349e-06,-0.0054365366420435,0.00545245262113675,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.3,7.72432110660023e-06,-0.00541100248134054,0.00542645112355374,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.4,7.48082595403628e-06,-0.00538364126931907,0.00539860292122715,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.5,7.22763200364146e-06,-0.00535475338646737,0.00536920865047465,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.6,6.96486717012559e-06,-0.0053246526879264,0.00533858242226665,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.7,6.69265936819851e-06,-0.00529366001746473,0.00530704533620113,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.8,6.41113651257004e-06,-0.00526209726297588,0.00527491953600102,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,4.9,6.12042651794999e-06,-0.00523028194121376,0.00524252279424966,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5,5.82065729904821e-06,-0.00519852232094242,0.00521016363554052,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.1,5.5119567705745e-06,-0.00516711311337247,0.00517813702691362,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.2,5.1944528472387e-06,-0.00513633177598532,0.0051467206816798,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.3,4.86827344375063e-06,-0.00510643548992243,0.00511617203680994,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.4,4.53354647482012e-06,-0.00507765888141181,0.00508672597436146,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.5,4.19039985515699e-06,-0.00505021256371556,0.00505859336342587,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.6,3.83896149947107e-06,-0.0050242825774975,0.00503196050049645,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.7,3.47935932247218e-06,-0.00500003080426475,0.0050069895229097,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.8,3.11172123887014e-06,-0.00497759641984374,0.00498381986232148,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,5.9,2.73617516337479e-06,-0.00495709844319247,0.00496257079351922,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6,2.35284901069595e-06,-0.00493863942091542,0.00494334511893681,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.1,1.96187069554344e-06,-0.00492231027043024,0.00492623401182133,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.2,1.56336813262708e-06,-0.00490819628557992,0.00491132302184517,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.3,1.15746923665671e-06,-0.00489638428811544,0.00489869922658876,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.4,7.44394869521648e-07,-0.00488699513675272,0.00488848392649177,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.5,3.25014100876101e-07,-0.00488032718420106,0.00488097721240281,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.6,-9.95279630775474e-08,-0.00487673391581404,0.00487653485988788,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.7,-5.28085196140424e-07,-0.00487653477839542,0.00487547860800314,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.8,-9.59511472113666e-07,-0.00488000257569073,0.0048780835527465,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,6.9,-1.3926606647984e-06,-0.00488735271594986,0.00488456739462027,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7,-1.82638664799576e-06,-0.00489873429873494,0.00489508152543895,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.1,-2.25954329550688e-06,-0.00491422326795143,0.00490970418136041,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.2,-2.69098448113288e-06,-0.00493381779695003,0.00492843582798776,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.3,-3.11956407867491e-06,-0.00495743598943369,0.00495119686127634,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.4,-3.54413596193409e-06,-0.00498491588560121,0.00497782761367734,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.5,-3.96355400471155e-06,-0.00501601766709973,0.00500809055909031,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.6,-4.37667208080842e-06,-0.00505042786770701,0.00504167452354539,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.7,-4.78234406402584e-06,-0.00508776532840817,0.00507820064028012,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.8,-5.17942382816494e-06,-0.00512758859195486,0.00511722974429853,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,7.9,-5.56676524702685e-06,-0.00516940441580329,0.00515827088530924,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8,-5.94322219441269e-06,-0.00521267709270311,0.00520079064831429,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.1,-6.30764854412361e-06,-0.00525683830147678,0.00524422300438853,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.2,-6.65889816996073e-06,-0.00530129726120651,0.00528797946486658,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.3,-6.99582494572519e-06,-0.00534545102398127,0.00533145937408982,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.4,-7.31728274521811e-06,-0.00538869480872215,0.00537406024323172,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.5,-7.62212544224063e-06,-0.0054304323465932,0.00541518809570872,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.6,-7.90920707004761e-06,-0.00547008632651122,0.00545426791237113,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.7,-8.1776565601437e-06,-0.00550720076853646,0.00549084545541617,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.8,-8.4274417301657e-06,-0.00554164236063029,0.00552478747716996,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,8.9,-8.65868985149161e-06,-0.00557337591110106,0.00555605853139808,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9,-8.87152819549942e-06,-0.00560240105182388,0.00558465799543288,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.1,-9.06608403356711e-06,-0.005628742512251,0.00561061034418387,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.2,-9.24248463707267e-06,-0.00565244175555969,0.00563395678628554,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.3,-9.40085727739408e-06,-0.00567354984301829,0.00565474812846351,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.4,-9.54132922590933e-06,-0.00569212141426702,0.00567303875581521,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.5,-9.66402775399639e-06,-0.00570820969162529,0.0056888816361173,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.6,-9.76908013303327e-06,-0.00572186243491253,0.00570232427464646,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.7,-9.85661363439795e-06,-0.00573311878929643,0.00571340556202763,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.8,-9.9267555294684e-06,-0.00574200698239808,0.00572215347133914,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,9.9,-9.97963308962262e-06,-0.00574854283854341,0.00572858357236417,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10,-1.00153735862386e-05,-0.00575272908804606,0.00573269834087358,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.1,-1.00341042906943e-05,-0.00575455545820927,0.00573448724962789,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.2,-1.00359524743677e-05,-0.00575399954085529,0.00573392763590656,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.3,-1.00210454086369e-05,-0.00575102843914538,0.00573098634832811,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.4,-9.98951036487972e-06,-0.00574560120474269,0.00572562218401293,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.5,-9.94147461447425e-06,-0.00573767208544139,0.00571778913621244,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.6,-9.87706542879843e-06,-0.00572719461361503,0.00570744048275743,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.7,-9.79641007923026e-06,-0.00571412657748328,0.00569453375732482,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.8,-9.69963583714774e-06,-0.00569843593035633,0.00567903665868204,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,10.9,-9.58687798815949e-06,-0.00568011008768467,0.00566093633170835,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11,-9.45866238639607e-06,-0.00565927668078668,0.00564035935601389,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.1,-9.31607337768659e-06,-0.00563625361709656,0.00561762147034119,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.2,-9.16023825912754e-06,-0.00561138801886452,0.00559306754234627,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.3,-8.99228432781543e-06,-0.00558503497812581,0.00556705040947017,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.4,-8.81333888084676e-06,-0.00555754970037415,0.00553992302261246,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.5,-8.62452921531804e-06,-0.00552928023608238,0.00551203117765174,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.6,-8.42698262832576e-06,-0.00550056079089578,0.00548370682563913,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.7,-8.22182641696642e-06,-0.00547170563283883,0.0054552619800049,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.8,-8.01018787833653e-06,-0.00544300363901174,0.00542698326325507,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,11.9,-7.79319430953259e-06,-0.00541471354414789,0.00539912715552883,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12,-7.57197300765111e-06,-0.00538705996826579,0.00537191602225049,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.1,-7.34765126978857e-06,-0.00536023030986576,0.00534553500732618,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.2,-7.12135639304149e-06,-0.00533437259436392,0.00532012988157784,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.3,-6.89421567450637e-06,-0.00530959436479183,0.00529580593344281,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.4,-6.66735641127971e-06,-0.00528596269374879,0.00527262798092623,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.5,-6.44190590045801e-06,-0.00526350538318707,0.00525062157138615,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.6,-6.21899143913776e-06,-0.00524221340328012,0.00522977542040184,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.7,-5.99974032441549e-06,-0.00522204460512282,0.00521004512447399,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.8,-5.78527985338768e-06,-0.00520292872622268,0.0051913581665159,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,12.9,-5.57673732315084e-06,-0.00518477369445227,0.00517362021980597,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13,-5.37524003080146e-06,-0.0051674732268061,0.00515672274674449,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.1,-5.18191527343606e-06,-0.00515091571483866,0.00514055188429179,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.2,-4.99782098087427e-06,-0.00513499818332035,0.0051250025413586,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.3,-4.82311310609958e-06,-0.00511968457560184,0.00511003834938964,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.4,-4.65731682502105e-06,-0.00510500082585579,0.00509568619220575,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.5,-4.49994437038237e-06,-0.00509099560597165,0.00508199571723089,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.6,-4.35050797492724e-06,-0.00507773065994558,0.00506902964399573,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.7,-4.20851987139936e-06,-0.00506527260217687,0.00505685556243408,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.8,-4.07349229254242e-06,-0.00505368554018197,0.00504553855559688,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,13.9,-3.9449374711001e-06,-0.00504302455964543,0.00503513468470323,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14,-3.82236763981613e-06,-0.00503333011144956,0.00502568537616993,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.1,-3.70529503143417e-06,-0.00502462334009956,0.00501721275003669,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.2,-3.59323187869795e-06,-0.00501690239009066,0.00500971592633326,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.3,-3.48569041435113e-06,-0.00501013972106166,0.00500316834023295,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.4,-3.38218287113744e-06,-0.00500428045433836,0.00499751608859608,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.5,-3.28222148180055e-06,-0.00499924176339573,0.00499267732043213,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.6,-3.18531847908417e-06,-0.00499491330988078,0.00498854267292261,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.7,-3.09098609573198e-06,-0.00499115871635398,0.00498497674416251,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.8,-2.9987365644877e-06,-0.00498781805809834,0.00498182058496936,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,14.9,-2.908082118095e-06,-0.00498471135040348,0.00497889518616729,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15,-2.81853498929759e-06,-0.00498164300564865,0.00497600593567006,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.1,-2.72960741083916e-06,-0.00497840723697392,0.00497294802215224,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.2,-2.64081161546341e-06,-0.00497479439267021,0.00496951276943928,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.3,-2.55165983591404e-06,-0.00497059821755577,0.00496549489788394,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.4,-2.46166430493474e-06,-0.00496562405403127,0.00496070072542141,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.5,-2.37043407169098e-06,-0.00495973503276234,0.00495499416461896,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.6,-2.27808753654324e-06,-0.00495301616483431,0.00494845998976122,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.7,-2.18491001136317e-06,-0.00494563794344077,0.00494126812341804,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.8,-2.0911869048388e-06,-0.00493778339220838,0.00493360101839871,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,15.9,-1.99720362565819e-06,-0.00492963975785707,0.00492564535060576,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16,-1.9032455825094e-06,-0.00492139106644336,0.00491758457527834,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.1,-1.80959818408047e-06,-0.00491321150191669,0.00490959230554853,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.2,-1.71654683905946e-06,-0.00490525961874834,0.00490182652507022,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.3,-1.62437695613441e-06,-0.00489767341291003,0.00489442465899776,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.4,-1.53337394399339e-06,-0.00489056628387953,0.00488749953599154,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.5,-1.44382321132445e-06,-0.00488402392426982,0.00488113627784718,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.6,-1.35601016681564e-06,-0.00487810217316998,0.00487539015283635,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.7,-1.270220219155e-06,-0.00487282586480206,0.00487028542436376,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.8,-1.1867387770306e-06,-0.00486818869646563,0.00486581521891157,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,16.9,-1.10585124913048e-06,-0.00486415413008316,0.0048619424275849,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17,-1.02784304414271e-06,-0.00486065733130229,0.004858601645214,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.1,-9.52999570755319e-07,-0.00485760814044738,0.00485570214130587,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.2,-8.81606237656375e-07,-0.00485489506197008,0.00485313184949477,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.3,-8.13948453533924e-07,-0.00485239025454134,0.00485076235763427,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.4,-7.50311627076021e-07,-0.00484995550334248,0.00484845488008833,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.5,-6.90981166970721e-07,-0.00484744915980723,0.00484606719747329,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.6,-6.3624248190607e-07,-0.00484473404189784,0.00484346155693403,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.7,-5.86380276332991e-07,-0.00484168650930113,0.00484051374874847,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.8,-5.41488670527538e-07,-0.0048382626271929,0.00483717964985184,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,17.9,-5.01214242066005e-07,-0.0048345793698186,0.00483357694133446,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18,-4.65139394915696e-07,-0.00483079356463149,0.00482986328584166,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.1,-4.32846533043908e-07,-0.00482707310135513,0.00482620740828905,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.2,-4.03918060417944e-07,-0.00482358809638158,0.00482278026026074,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.3,-3.77936381005103e-07,-0.00482050297041175,0.00481974709764974,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.4,-3.54483898772685e-07,-0.00481796945092932,0.00481726048313177,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.5,-3.33143017687992e-07,-0.00481612052395835,0.00481545423792297,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.6,-3.13496141718324e-07,-0.00481506536822326,0.00481443837593982,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.7,-2.95125674830981e-07,-0.00481488530853359,0.00481429505718393,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.8,-2.77614020993265e-07,-0.00481563082376235,0.00481507559572037,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,18.9,-2.60543584172474e-07,-0.00481731963854498,0.00481679855137663,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19,-2.43496768335909e-07,-0.00481993591767416,0.00481944892413749,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.1,-2.26055977450873e-07,-0.00482343056939818,0.00482297845744328,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.2,-2.07803615484663e-07,-0.00482772265001932,0.00482730704278835,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.3,-1.88322086404583e-07,-0.00483270184902108,0.00483232520484827,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.4,-1.67193794177931e-07,-0.00483823202304516,0.00483789763545681,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.5,-1.44001142772008e-07,-0.00484415573977417,0.00484386773748862,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.6,-1.18326536154114e-07,-0.00485029979015774,0.00485006313708543,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.7,-8.9752378291551e-08,-0.00485648162998065,0.00485630212522407,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.8,-5.78610731516188e-08,-0.00486251671951734,0.00486240099737103,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,19.9,-2.22350247016176e-08,-0.00486822674241588,0.00486818227236647,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20,1.7539658042627e-08,-0.00487345205739711,0.0048734871367132,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.1,6.17702792293332e-08,-0.00487815393516148,0.00487827747571994,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.2,1.10644129074905e-07,-0.00488242787584379,0.00488264916410194,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.3,1.64342095471895e-07,-0.00488639250769471,0.00488672119188566,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.4,2.23045066312862e-07,-0.00489017497883736,0.00489062106896999,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.5,2.86933929490355e-07,-0.00489390318060357,0.00489447704846255,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.6,3.56189572896936e-07,-0.0048976989929986,0.00489841137214439,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.7,4.30992884425155e-07,-0.00490167254535766,0.00490253453112651,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.8,5.11524751967563e-07,-0.00490591749409216,0.00490694054359609,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,20.9,5.97966063416722e-07,-0.00491050732491077,0.0049117032570376,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21,6.90497706665181e-07,-0.004915492688832,0.00491687368424533,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.1,7.89300569605499e-07,-0.00492089977992307,0.00492247838106228,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.2,8.94555540130228e-07,-0.00492672975861721,0.00492851886969747,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.3,1.00644350613192e-06,-0.00493295921856629,0.00493497210557855,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.4,1.12514535550314e-06,-0.00493954168833447,0.00494179197904547,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.5,1.25084197613642e-06,-0.00494641015293567,0.00494891183688795,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.6,1.38371425592434e-06,-0.00495348057529648,0.00495624800380832,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.7,1.52394308275944e-06,-0.00496065639502999,0.00496370428119551,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.8,1.67170934453428e-06,-0.00496783398199402,0.00497117740068309,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,21.9,1.82719392914142e-06,-0.00497490902516807,0.00497856341302635,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22,1.99057772447339e-06,-0.00498178384318221,0.00498576499863115,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.1,2.16204161842278e-06,-0.00498837561065328,0.00499269969389013,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.2,2.34176649888212e-06,-0.00499462550309681,0.00499930903609457,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.3,2.52988652019154e-06,-0.00500052312885064,0.00500558290189103,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.4,2.72609670559599e-06,-0.00500622924578928,0.00501168143920047,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.5,2.92985147356656e-06,-0.00501199220729972,0.00501785191024686,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.6,3.14060277810969e-06,-0.0050180570470962,0.00502433825265242,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.7,3.35780257323182e-06,-0.00502465290723695,0.00503136851238341,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.8,3.58090281293935e-06,-0.00503198309222681,0.00503914489785269,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,22.9,3.80935545123874e-06,-0.00504021699867775,0.00504783570958023,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23,4.04261244213639e-06,-0.00504948396383272,0.005057569188717,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.1,4.28012573963875e-06,-0.00505986907497607,0.00506842932645535,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.2,4.52134729775225e-06,-0.00507141096949917,0.00508045366409468,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.3,4.76572907048329e-06,-0.00508410163477575,0.00509363309291672,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.4,5.01272301183833e-06,-0.0050978881915475,0.00510791363757118,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.5,5.26178107582378e-06,-0.00511267661820198,0.00512320018035363,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.6,5.51235521644609e-06,-0.00512833735005215,0.00513936206048504,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.7,5.76389738771167e-06,-0.00514471267085033,0.00515624046562575,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.8,6.01585954362694e-06,-0.00516162580565269,0.00517365752473995,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,23.9,6.26769363819836e-06,-0.00517889162587097,0.00519142701314737,1
+hour_both,Wolf x jackal x time,Adult female - Adult male,24,6.51885162543232e-06,-0.00519632888854584,0.0052093665917967,1

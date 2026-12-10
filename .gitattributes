@@ -1,0 +1,7 @@
+*.R text eol=lf
+*.md text eol=lf
+*.csv text
+data/predator_index_archive/*.csv -text
+SiteCovs_060324.csv -text
+*.pdf -text
+*.png -text

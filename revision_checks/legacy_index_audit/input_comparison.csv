@@ -1,0 +1,16 @@
+"candidate","variable","different_all_slots","different_used_slots"
+"2025 public ObsCovs_050524","Path.Type",0,0
+"2025 public ObsCovs_050524","Camera.Model",0,0
+"2025 public ObsCovs_050524","Vegetation.Structure",0,0
+"2025 public ObsCovs_050524","Area.Behind.Camera",0,0
+"2025 public ObsCovs_050524","Days.Operational",0,0
+"gazelle ObsCovs_050524","Path.Type",2,1
+"gazelle ObsCovs_050524","Camera.Model",2,1
+"gazelle ObsCovs_050524","Vegetation.Structure",2,1
+"gazelle ObsCovs_050524","Area.Behind.Camera",2,1
+"gazelle ObsCovs_050524","Days.Operational",4,3
+"workshop fitted frame","Path.Type",0,0
+"workshop fitted frame","Camera.Model",0,0
+"workshop fitted frame","Vegetation.Structure",0,0
+"workshop fitted frame","Area.Behind.Camera",0,0
+"workshop fitted frame","Days.Operational",0,0

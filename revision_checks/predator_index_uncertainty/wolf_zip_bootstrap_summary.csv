@@ -1,0 +1,2 @@
+observed_cells,total,K,aic,lambda,zero_inflation,min_hessian_eigen,max_gradient,attempted,valid,observed,simulated_mean,c_hat,exceedances,plus_one_p,warns
+343,908,122,1803.80309014156,23.9133745285151,0.0240999280413661,1.02149869949838,0.00791228061313221,499,499,1442.71687924321,346.86343059088,4.15932252294672,0,0.002,0

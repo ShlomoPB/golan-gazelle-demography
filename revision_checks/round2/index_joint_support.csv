@@ -1,0 +1,25 @@
+index,corner,wolf_z,jackal_z,inside_hull,nearby_stations,nearby_polygons,nearest_distance,half_width
+archived,Low / low,-1,-1,TRUE,3,2,0.292024753862915,1
+archived,Low / high,-1,1,TRUE,2,2,0.309023592668367,1
+archived,High / low,1,-1,TRUE,2,1,0.167447798230172,1
+archived,High / high,1,1,TRUE,1,1,0.221300364049531,1
+archived,Low / low,-0.45,-0.45,TRUE,6,4,0.0143649710938427,0.45
+archived,Low / high,-0.45,0.45,TRUE,4,3,0.18579422708756,0.45
+archived,High / low,0.45,-0.45,TRUE,3,3,0.263110979936908,0.45
+archived,High / high,0.45,0.45,TRUE,6,5,0.208713262856061,0.45
+count_rate,Low / low,-1,-1,TRUE,3,2,0.272851078171437,1
+count_rate,Low / high,-1,1,TRUE,1,1,0.434896130852463,1
+count_rate,High / low,1,-1,FALSE,3,3,0.15253712210221,1
+count_rate,High / high,1,1,TRUE,1,1,0.456813146981035,1
+count_rate,Low / low,-0.45,-0.45,TRUE,8,4,0.133889752532968,0.45
+count_rate,Low / high,-0.45,0.45,TRUE,5,5,0.20289625630629,0.45
+count_rate,High / low,0.45,-0.45,TRUE,7,6,0.180005380488762,0.45
+count_rate,High / high,0.45,0.45,TRUE,5,4,0.282121881335209,0.45
+day_frequency,Low / low,-1,-1,TRUE,3,2,0.407004268910227,1
+day_frequency,Low / high,-1,1,TRUE,7,4,0.18381255364412,1
+day_frequency,High / low,1,-1,TRUE,3,3,0.168841133761986,1
+day_frequency,High / high,1,1,TRUE,1,1,0.49781888836598,1
+day_frequency,Low / low,-0.45,-0.45,TRUE,8,5,0.152582878612938,0.45
+day_frequency,Low / high,-0.45,0.45,TRUE,5,5,0.0493770266336126,0.45
+day_frequency,High / low,0.45,-0.45,TRUE,4,4,0.253827265428901,0.45
+day_frequency,High / high,0.45,0.45,TRUE,4,4,0.296754003155208,0.45

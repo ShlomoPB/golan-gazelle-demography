@@ -1,0 +1,13 @@
+index,scope,predator_effect,term,EDF,reference_df,statistic,raw_P,valid_P,holm_P,omnibus_holm_pass
+archived,Juvenile - Adult female,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",1.50370576863957,20,5.12729771693398,0.00603696551366206,0.00603696551366206,0.0120739310273241,TRUE
+archived,Juvenile - Adult male,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",1.62977682943803,20,6.72441968354735,0.00370398691492402,0.00370398691492402,0.0111119607447721,TRUE
+archived,Adult female - Adult male,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",0.000328794292721308,20,0.00013648048126185,0.276733355214712,0.276733355214712,0.276733355214712,TRUE
+hour_jackal,Juvenile - Adult female,Wolf x time,"s(demographic_class,Time):wolf_z",3.72773056739013,20,7.59578977658974,0.000467793604583044,0.000467793604583044,0.00140338081374913,FALSE
+hour_jackal,Juvenile - Adult female,Jackal x time,"s(demographic_class,Time):jackal_z",1.96080302229527,20,12.2258087784147,0.00116114808314516,0.00116114808314516,0.00348344424943547,TRUE
+hour_jackal,Juvenile - Adult male,Wolf x time,"s(demographic_class,Time):wolf_z",0.000323499531650936,20,0.000192710136201177,0.36331182713782,0.36331182713782,0.36331182713782,FALSE
+hour_jackal,Juvenile - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",1.74666023521788,20,8.17409011213943,0.0044318958228633,0.0044318958228633,0.00886379164572659,TRUE
+hour_jackal,Adult female - Adult male,Wolf x time,"s(demographic_class,Time):wolf_z",0.00369828992229501,20,0.00359320273291935,0.0115936102624047,0.0115936102624047,0.0231872205248094,FALSE
+hour_jackal,Adult female - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",1.03226482200106,20,1.59540987937859,0.00850374466467363,0.00850374466467363,0.00886379164572659,TRUE
+hour_both,Juvenile - Adult female,Jackal x time,"s(demographic_class,Time):jackal_z",1.95092322447201,20,11.0901897882127,0.00143118295530464,0.00143118295530464,0.00429354886591393,TRUE
+hour_both,Juvenile - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",1.68148652740475,20,6.78862292360138,0.00790412873617397,0.00790412873617397,0.0158082574723479,TRUE
+hour_both,Adult female - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",0.990028839823542,20,1.52200113723833,0.011697798127577,0.011697798127577,0.0158082574723479,TRUE

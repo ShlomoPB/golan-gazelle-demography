@@ -1,0 +1,3 @@
+object,replicates,discrepancy,simulated_p,c_hat,index_fit_attribution
+obs,,8647.04139349779,,,Unverified: archive object omits fitted model identity
+obs.boot,1000,8647.04139349779,0,27.3793634298611,Unverified: archive object omits fitted model identity

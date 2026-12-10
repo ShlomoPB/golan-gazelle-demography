@@ -1,0 +1,4 @@
+index,contrast,rows,positive,trials,cameras,camera_rounds,converged,boundary,max_gradient,min_hessian_eigen,original_numerical_screen,rank,coefficients,deviance_explained,pearson_dispersion,lag_juvenile,lag_female,lag_male,lag_pooled,warnings
+hour_both,Juvenile - Adult female,16512,1759,287952,60,344,TRUE,FALSE,2.7823820292148e-05,-2.41609351401597e-13,TRUE,1951,1951,0.608997915155751,0.53156779764921,0.729971925259795,0.312957712800379,,,""
+hour_both,Juvenile - Adult male,16512,2490,287952,60,344,TRUE,FALSE,4.27506970345115e-05,-1.71323310199603e-13,TRUE,1951,1951,0.55755637895616,0.663024670945821,0.729703326161788,,0.175065000611101,,""
+hour_both,Adult female - Adult male,16512,3883,287952,60,344,TRUE,FALSE,7.27258888321024e-05,-3.96285218496858e-14,TRUE,2551,2551,0.518031066389236,0.729398018533252,,0.313800122143543,0.17578903501339,,""

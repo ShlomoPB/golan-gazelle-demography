@@ -1,0 +1,4 @@
+index,selected,term,specifications_run,robust
+hour_jackal,B,wolf,7,TRUE
+hour_jackal,B,jackal,7,FALSE
+hour_jackal,B,interaction,7,FALSE

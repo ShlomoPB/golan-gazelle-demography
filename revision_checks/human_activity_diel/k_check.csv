@@ -1,0 +1,33 @@
+response_class,model_id,hierarchy,model,term,k_prime,k_index,k_P
+Juvenile,E,camera_round,Without human,s(Time),10,0.852007470692987,0.02
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,11,0.852007470692987,0.05
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,11,0.852007470692987,0.0366666666666667
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,11,0.852007470692987,0.0233333333333333
+Juvenile,E,camera_round,With human,s(Time),10,0.852582117975976,0.02
+Juvenile,E,camera_round,With human,s(Time):wolf_z,11,0.852582117975976,0.05
+Juvenile,E,camera_round,With human,s(Time):jackal_z,11,0.852582117975976,0.0366666666666667
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,11,0.852582117975976,0.0266666666666667
+Juvenile,E,camera_round,With human,s(Time):human_z,11,0.852582117975976,0.0533333333333333
+Adult female,E,site_shape,Without human,s(Time),10,0.903386594068015,0.626666666666667
+Adult female,E,site_shape,Without human,s(Time):wolf_z,11,0.903386594068015,0.666666666666667
+Adult female,E,site_shape,Without human,s(Time):jackal_z,11,0.903386594068015,0.643333333333333
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,11,0.903386594068015,0.64
+Adult female,E,site_shape,With human,s(Time),10,0.903818770501967,0.64
+Adult female,E,site_shape,With human,s(Time):wolf_z,11,0.903818770501967,0.676666666666667
+Adult female,E,site_shape,With human,s(Time):jackal_z,11,0.903818770501967,0.653333333333333
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,11,0.903818770501967,0.643333333333333
+Adult female,E,site_shape,With human,s(Time):human_z,11,0.903818770501967,0.6
+Adult male,E,site_shape,Without human,s(Time),10,0.893006758866733,0.483333333333333
+Adult male,E,site_shape,Without human,s(Time):wolf_z,11,0.893006758866733,0.493333333333333
+Adult male,E,site_shape,Without human,s(Time):jackal_z,11,0.893006758866733,0.466666666666667
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,11,0.893006758866733,0.483333333333333
+Adult male,E,site_shape,With human,s(Time),10,0.894750560359121,0.526666666666667
+Adult male,E,site_shape,With human,s(Time):wolf_z,11,0.894750560359121,0.516666666666667
+Adult male,E,site_shape,With human,s(Time):jackal_z,11,0.894750560359121,0.503333333333333
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,11,0.894750560359121,0.513333333333333
+Adult male,E,site_shape,With human,s(Time):human_z,11,0.894750560359121,0.513333333333333
+Pooled species,B,site_shape,Without human,s(Time),10,0.923234216480396,0.743333333333333
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,11,0.923234216480396,0.743333333333333
+Pooled species,B,site_shape,With human,s(Time),10,0.924098916007952,0.75
+Pooled species,B,site_shape,With human,s(Time):wolf_z,11,0.924098916007952,0.756666666666667
+Pooled species,B,site_shape,With human,s(Time):human_z,11,0.924098916007952,0.793333333333333

@@ -1,0 +1,2 @@
+rows,positive,trials,cameras,camera_rounds,converged,boundary,max_gradient,min_hessian_eigen,original_numerical_screen,rank,coefficients,deviance_explained,pearson_dispersion,lag_juvenile,lag_female,lag_male,lag_pooled,warnings,rho,seconds,joint_working_juvenile_lag1
+24768,4066,431928,60,344,TRUE,FALSE,7.90972199582756e-05,-9.01815130694238e-14,TRUE,3008,3008,0.530149811190476,0.715288023404327,0.734158617389019,0.325919688045995,0.184267734582644,,"",0.4,253.71,0.648709701821051

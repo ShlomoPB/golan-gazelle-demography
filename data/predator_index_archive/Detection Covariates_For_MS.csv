@@ -1,0 +1,421 @@
+"Camera.Model","Camera.Sensitivity","Capture.Delay","Vegetation.Structure","Path.Type","Area.Behind.Camera","Bottleneck.","Livestock.Present.","Agricultural.Presence","Days.Operational","Cattle.Sightings"
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",26,6
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path less than 1m wide","Fence","Yes","Livestock lightly present","Next to an orchard/vineyard",21,126
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Fence","No","Livestock very present","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Fence","No","Livestock very present","Not near orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",10,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",26,112
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Impassable due to topography","Yes","Livestock lightly present","Next to an orchard/vineyard",21,94
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Fence","No","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Fence","No","No livestock presence","Not near orchard/vineyard",14,14
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Fence","No","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Fence","No","No livestock presence","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Fence","No","No livestock presence","Not near orchard/vineyard",16,63
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",10,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",16,8
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",14,3
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",21,76
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",17,7
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",20,17
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",13,12
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",19,10
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",14,96
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",16,6
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",21,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","Livestock very present","Not near orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",17,21
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",20,14
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,21
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",33,62
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",10,152
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",20,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,6
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",21,38
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",22,62
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",23,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",27,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Paved road","Fence","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",27,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",22,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","Yes","No livestock presence","Not near orchard/vineyard",22,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",22,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,11
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",21,11
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",13,6
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",26,10
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",16,56
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",21,134
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",13,31
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",26,9
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",20,17
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock very present","Not near orchard/vineyard",14,59
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",20,136
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Fence","No","Livestock very present","Next to an orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",13,15
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD MAX","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",20,28
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,12
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",26,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",20,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",12,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",28,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",9,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Paved road","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","No livestock presence","Not near orchard/vineyard",12,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","No livestock presence","Not near orchard/vineyard",9,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","No livestock presence","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",12,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",28,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",9,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Animal path without vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",12,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",28,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",9,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",19,2
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",21,2
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",12,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",28,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",9,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","Yes","No livestock presence","Not near orchard/vineyard",21,1
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",5,30
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",16,37
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",18,14
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",13,36
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",15,6
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",21,67
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",21,7
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",5,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",18,12
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",21,4
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Fence","Yes","No livestock presence","Not near orchard/vineyard",21,9
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",18,2
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",5,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",18,5
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",21,4
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",18,11
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",21,9
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","Dirt path more than 1m wide","Impassable due to topography","Yes","No livestock presence","Not near orchard/vineyard",21,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",13,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",22,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",13,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",17,29
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",22,96
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",13,179
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",22,180
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",22,48
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",13,68
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",17,94
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",22,64
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",13,68
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",22,87
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",22,160
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","4x4 Road with off-road vehicles","Obstructed by vegetation","Yes","Livestock very present","Not near orchard/vineyard",13,193
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",13,8
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",22,14
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",13,18
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",22,37
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",22,28
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",13,30
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",13,37
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",22,56
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",13,65
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",22,75
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",22,57
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Tree Cover Overhead","Dirt path more than 1m wide","Clear","Yes","Livestock lightly present","Not near orchard/vineyard",13,27
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock lightly present","Not near orchard/vineyard",13,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",16,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",17,7
+"Browning DARK OPS HD PRO X - Long Sensitivity","Long","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",29,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,17
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",13,18
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",17,206
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,87
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",17,44
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",29,214
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",15,289
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,354
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",13,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",16,29
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,72
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",17,42
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",29,17
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",15,3
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,33
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",19,21
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",13,48
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",29,35
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",15,3
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,2
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",13,3
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",19,3
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",13,9
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",29,2
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",15,2
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",14,3
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",13,9
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",19,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",13,2
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",29,1
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",15,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Animal path without vehicles","Obstructed by vegetation","Yes","Livestock lightly present","Not near orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",13,12
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",19,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",13,24
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",29,4
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",15,6
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Shrubs > 2 m","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,1
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","Dirt path less than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",13,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","Dirt path less than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",21,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","Dirt path less than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","Dirt path less than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",15,14
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Shrubs < 2 m","Dirt path less than 1m wide","Obstructed by vegetation","No","No livestock presence","Not near orchard/vineyard",14,18
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",18,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",15,29
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","Yes","Livestock very present","Not near orchard/vineyard",20,7
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 second","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",10,61
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 second","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",18,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",15,15
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",24,19
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",25,13
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",9,85
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",10,38
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",18,14
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",15,74
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",24,52
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",25,7
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",9,80
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 second","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",10,0
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Long","1 second","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",18,3
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",15,5
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",24,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",25,1
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Clear","No","No livestock presence","Not near orchard/vineyard",9,28
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",10,80
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",18,43
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",15,63
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",24,305
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",25,39
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",9,10
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,16
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",16,30
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",28,77
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,26
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",9,147
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",19,1
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,12
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",16,16
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",28,26
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Clear","No","Livestock lightly present","Not near orchard/vineyard",14,29
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",9,57
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",19,11
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,29
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",16,38
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",28,78
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,64
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",9,8
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",19,96
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",14,84
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Impassable due to topography","No","Livestock very present","Not near orchard/vineyard",16,75
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","0.6 seconds","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",9,8
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",19,3
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,98
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",16,14
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",28,46
+"Browning DARK OPS HD MAX","Normal","30 seconds","Grassland","Dirt path more than 1m wide","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,71
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",11,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","1 minute","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",17,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",15,21
+"Browning DARK OPS HD PRO X - Normal Sensitivity","Normal","30 seconds","Grassland","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,34
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",11,0
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,1
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",17,1
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",29,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",15,3
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock lightly present","Not near orchard/vineyard",14,54
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",11,0
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",17,3
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",29,21
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",15,23
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,0
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",11,1
+"Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW","Normal","1 minute","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",29,113
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",15,348
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs > 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,1
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",17,0
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",29,6
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",15,60
+"Browning DARK OPS HD MAX","Normal","30 seconds","Shrubs < 2 m","4x4 Road with off-road vehicles","Obstructed by vegetation","No","Livestock very present","Not near orchard/vineyard",14,27
+NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

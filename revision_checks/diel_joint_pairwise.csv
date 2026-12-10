@@ -1,0 +1,4 @@
+scope,predator_effect,term,EDF,reference_df,statistic,raw_P,contrast,Holm_adjusted_P
+Juvenile - Adult female,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",1.5037057686411,20,5.12729771693855,0.00603696551368404,Juvenile - Adult female,0.0120739310273681
+Juvenile - Adult male,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",1.62977682943849,20,6.72441968355111,0.00370398691491513,Juvenile - Adult male,0.0111119607447454
+Adult female - Adult male,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",0.000328794292719136,20,0.00013648048126074,0.276733355215314,Adult female - Adult male,0.276733355215314

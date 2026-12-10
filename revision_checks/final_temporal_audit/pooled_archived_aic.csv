@@ -1,0 +1,6 @@
+index,candidate,AIC,source,delta_AIC,retained
+archived,A,11276.8336315447,Verified archived fit,2.15187701399373,FALSE
+archived,B,11274.6817545307,Fresh fit,0,TRUE
+archived,C,11276.9943910075,Verified archived fit,2.31263647684682,FALSE
+archived,D,11274.8777005953,Verified archived fit,0.195946064633972,FALSE
+archived,E,11276.2522379941,Verified archived fit,1.57048346336705,FALSE

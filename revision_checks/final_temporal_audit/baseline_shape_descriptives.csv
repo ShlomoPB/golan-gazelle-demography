@@ -1,0 +1,10 @@
+index,demographic_class,fitted_peak_hour,peak_to_trough
+archived,Juvenile,8.8,3.19376032432885
+archived,Adult female,17.3,2.00164336304616
+archived,Adult male,17.5,1.37859261096305
+hour_jackal,Juvenile,8.7,3.31728816817993
+hour_jackal,Adult female,17.3,1.97680553434204
+hour_jackal,Adult male,17.5,1.3667075206683
+hour_both,Juvenile,8.7,3.32204839525445
+hour_both,Adult female,17.3,2.01378403638488
+hour_both,Adult male,17.5,1.38931222014687

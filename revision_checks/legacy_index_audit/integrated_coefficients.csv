@@ -1,0 +1,20 @@
+"parameter","estimate","se"
+"lam(Int)",4.80610936172211,0.0855406672633854
+"lam(Jackal.Culling)",0.836894541442355,0.0703972725408448
+"lam(Nature.Reserves)",0.905822882741032,0.102972445736548
+"lam(Null.Wolf.Abundance)",-0.0891068421062647,0.0884051312291945
+"lam(Jackal.Culling:Nature.Reserves)",-4.69623416564305,0.242411092043229
+"p(Int)",-1.5306443207667,0.0630693321214973
+"p(Path.TypeAnimal path without vehicles)",-1.0740579096082,0.0841911108133839
+"p(Path.TypeDirt path less than 1m wide)",-0.589370266295338,0.130504758297231
+"p(Path.TypeDirt path more than 1m wide)",-0.863763664068948,0.0441171071922111
+"p(Path.TypePaved road)",-0.0633629746561993,0.0612435895711797
+"p(Camera.ModelBrowning DARK OPS HD PRO X - Long Sensitivity)",0.717757487487183,0.061898345431606
+"p(Camera.ModelBrowning DARK OPS HD PRO X - Normal Sensitivity)",0.737059206444555,0.0571310100696723
+"p(Camera.ModelBushnell TROPHY CAM HD AGGRESSOR NO-GLOW)",0.273734216820096,0.0673725728780256
+"p(Vegetation.StructureShrubs < 2 m)",0.47862246996093,0.113207329431793
+"p(Vegetation.StructureShrubs > 2 m)",-0.864080547064362,0.0698693178254253
+"p(Vegetation.StructureTree Cover Overhead)",0.56355711409548,0.0551237446239235
+"p(Area.Behind.CameraFence)",-0.478867048448425,0.066421425548548
+"p(Area.Behind.CameraImpassable due to topography)",0.250782888727098,0.0466901980880026
+"p(Area.Behind.CameraObstructed by vegetation)",-0.215410977681169,0.0587813231952259

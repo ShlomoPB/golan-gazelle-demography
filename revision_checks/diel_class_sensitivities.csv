@@ -1,0 +1,85 @@
+response_class,stage,model_id,hierarchy,time_scale,history_type,k,term,EDF,reference_df,statistic,P
+Juvenile,Full E fREML,E,camera_round,Apparent solar time,Raw sightings,12,s(Time):wolf_z,1.18830406060627,10,3.25409910565965,0.0591423739232934
+Juvenile,Full E fREML,E,camera_round,Apparent solar time,Raw sightings,12,s(Time):jackal_z,1.61029723953597e-05,10,2.52645738859031e-06,0.899808715391129
+Juvenile,Full E fREML,E,camera_round,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,2.06728414486985,10,21.0612071594119,0.00019378038258977
+Adult female,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_z,3.91620164572939,10,8.58587132043492,0.000249878966402717
+Adult female,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):jackal_z,4.16986703084364e-05,10,1.68106329016118e-05,0.432436719041722
+Adult female,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,0.000506787492563942,10,0.000456594365389895,0.0313085415959106
+Adult male,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_z,0.000432290242140534,10,0.000381500770987216,0.0370785905668276
+Adult male,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):jackal_z,6.08543040455469e-05,10,2.18738598256328e-05,0.520588406650959
+Adult male,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,2.99143793781118,10,6.07195415909108,0.000498532688424369
+Pooled species,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_z,3.04061835837281,10,5.11335914003975,0.000739982282870644
+Pooled species,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):jackal_z,8.68722996585946e-05,10,2.45879943352917e-05,0.606434278865102
+Pooled species,Full E fREML,E,site_shape,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,2.59490929392962,10,4.51169116561872,0.00025678308013688
+Juvenile,Sensitivity k8,E,camera_round,Apparent solar time,Raw sightings,8,s(Time):wolf_z,1.18569028197264,6,3.35537655920029,0.0567120134333758
+Juvenile,Sensitivity k8,E,camera_round,Apparent solar time,Raw sightings,8,s(Time):jackal_z,1.31459761939799e-05,6,1.90053481813306e-06,0.902379225940603
+Juvenile,Sensitivity k8,E,camera_round,Apparent solar time,Raw sightings,8,s(Time):wolf_jackal,2.00730167613527,6,21.4796424873329,0.000185024880762441
+Juvenile,Sensitivity k16,E,camera_round,Apparent solar time,Raw sightings,16,s(Time):wolf_z,1.18977707709695,14,3.23729910388671,0.0595372868882812
+Juvenile,Sensitivity k16,E,camera_round,Apparent solar time,Raw sightings,16,s(Time):jackal_z,4.72068687708478e-06,14,7.70574797430735e-07,0.895970734488864
+Juvenile,Sensitivity k16,E,camera_round,Apparent solar time,Raw sightings,16,s(Time):wolf_jackal,2.08274689146605,14,20.9795009473449,0.000195856979869347
+Juvenile,Sensitivity sun_time,E,camera_round,Sun time,Raw sightings,12,s(Time):wolf_z,0.988853281320798,10,2.33242064816097,0.0854080094240843
+Juvenile,Sensitivity sun_time,E,camera_round,Sun time,Raw sightings,12,s(Time):jackal_z,1.6403175087939e-05,10,1.39104561038822e-06,0.965558296708483
+Juvenile,Sensitivity sun_time,E,camera_round,Sun time,Raw sightings,12,s(Time):wolf_jackal,1.93286629710298,10,16.4124735867935,0.000504683098476733
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_z,1.20852944701907,10,3.58041491226853,0.0531023629788492
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):jackal_z,1.33029134533771e-05,10,1.87209102275646e-06,0.91599232766141
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,2.07864110280173,10,23.8375061463113,0.000167651925627954
+Juvenile,Sensitivity independent,E,camera_round,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_z,1.0796529069632,10,2.68562528212278,0.0760852028046468
+Juvenile,Sensitivity independent,E,camera_round,Apparent solar time,Independent 30-min histories,12,s(Time):jackal_z,6.72027389736439e-06,10,7.05919763336919e-07,0.949563240522127
+Juvenile,Sensitivity independent,E,camera_round,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_jackal,2.03413060609647,10,19.8678021246982,0.000235873960813038
+Adult female,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_z,3.39540082625478,6,7.91608250876956,0.00019234158341519
+Adult female,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):jackal_z,5.97762111609885e-05,6,2.25317137884069e-05,0.437502965261309
+Adult female,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_jackal,0.000190489457840267,6,0.000165115312388326,0.0337438161823084
+Adult female,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_z,4.13864349883912,14,9.0369296698623,0.000223067456810111
+Adult female,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):jackal_z,5.73182416670779e-05,14,2.29431744925642e-05,0.444470499033843
+Adult female,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_jackal,0.000530090139232886,14,0.000484621456356801,0.0293095450738601
+Adult female,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_z,4.84546836605288,10,12.1575099020385,7.8304834419507e-05
+Adult female,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):jackal_z,6.2799314821026e-05,10,2.23819986137189e-05,0.508067739867179
+Adult female,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_jackal,0.00013052671025627,10,8.57074004723676e-05,0.115704691766444
+Adult female,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_z,4.40471289761924,10,62.975706598852,0
+Adult female,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):jackal_z,3.09772023486024,10,79.0295660576748,0
+Adult female,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,3.30331143100287,10,48.6155832010285,8.76836240282231e-07
+Adult female,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_z,3.74320300158507,10,8.12586359997233,0.000409093936842297
+Adult female,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):jackal_z,4.5459429465496e-05,10,1.60403812499723e-05,0.530381445180293
+Adult female,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_jackal,0.000399639672854741,10,0.000357999237959415,0.0392419157694665
+Adult male,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_z,0.000268471352734941,6,0.000231711981887423,0.0364523750755585
+Adult male,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):jackal_z,4.95129151700818e-05,6,1.70391009050824e-05,0.511792563405744
+Adult male,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_jackal,2.41609525894861,6,4.77188687868126,0.000558873384715941
+Adult male,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_z,0.000350556518816783,14,0.000310890723755817,0.0364639790231085
+Adult male,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):jackal_z,5.90356538109253e-05,14,2.14668072301602e-05,0.521137820042243
+Adult male,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_jackal,3.04335527120567,14,6.10335687573733,0.0005103292194929
+Adult male,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_z,0.000294852383790595,10,0.000230908767437636,0.0556608378028398
+Adult male,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):jackal_z,6.23465698192485e-05,10,2.64079168020145e-05,0.412727725595618
+Adult male,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_jackal,2.38349677812151,10,3.97039422908722,0.00156249043926082
+Adult male,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_z,0.70040263400036,10,0.954510501755087,0.235337223277025
+Adult male,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):jackal_z,1.50322818926899,10,3.75496493975385,0.0607844493875438
+Adult male,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,3.40837000487136,10,8.42610810875826,0.0259096874667557
+Adult male,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_z,0.000730977367745554,10,0.000684074498590656,0.0310143879772891
+Adult male,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):jackal_z,6.74228239319377e-05,10,2.12814698954769e-05,0.600261476616938
+Adult male,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_jackal,3.45127611786986,10,7.88476816583701,0.000252546410946075
+Pooled species,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_z,3.56167549816729,6,7.89769784062436,0.000100368787059879
+Pooled species,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):jackal_z,0.000132168900122562,6,3.67884398159961e-05,0.546761783871286
+Pooled species,Sensitivity k8,E,site_shape,Apparent solar time,Raw sightings,8,s(Time):wolf_jackal,1.35815343723338,6,1.93982627938283,0.000781100754483899
+Pooled species,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_z,3.35360335085622,14,5.76028101939466,0.000627352011753457
+Pooled species,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):jackal_z,0.000107645771911946,14,3.04132649461966e-05,0.623570858062983
+Pooled species,Sensitivity k16,E,site_shape,Apparent solar time,Raw sightings,16,s(Time):wolf_jackal,2.84926928564408,14,5.00194039365508,0.000240533542238963
+Pooled species,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_z,4.92179637572873,10,11.9411543704655,3.49533299256466e-05
+Pooled species,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):jackal_z,8.55988707759044e-05,10,2.67460476943509e-05,0.53727862392401
+Pooled species,Sensitivity sun_time,E,site_shape,Sun time,Raw sightings,12,s(Time):wolf_jackal,1.88487543848484,10,2.65516292510297,0.00128953686584454
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_z,4.57260833939816,10,20.1232556831339,0.000780825982169775
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):jackal_z,2.46793574971863,10,22.0399742273724,7.80669779091303e-05
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Apparent solar time,Raw sightings,12,s(Time):wolf_jackal,3.1995072252775,10,15.0778871407807,0.00259889315630613
+Pooled species,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_z,3.43324479823376,10,6.37369697561069,0.000513593063405704
+Pooled species,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):jackal_z,5.36780322493866e-05,10,1.59357101096008e-05,0.587109756623054
+Pooled species,Sensitivity independent,E,site_shape,Apparent solar time,Independent 30-min histories,12,s(Time):wolf_jackal,3.10500147736732,10,6.00650558643559,0.000178622103335413
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_z,1.01228566332734,10,2.57040299044116,0.0770881208971684
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):jackal_z,6.52335410777716e-06,10,4.81043123163774e-07,0.974230148385342
+Juvenile,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_jackal,1.94416494069311,10,18.2878845801824,0.00043136218577966
+Adult female,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_z,5.49831576497653,10,72.8673939858949,0
+Adult female,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):jackal_z,3.23458144187768,10,112.967087519234,0
+Adult female,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_jackal,3.25619364825194,10,57.1200128785586,0
+Adult male,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_z,0.000113818547078132,10,5.2720039265826e-05,0.656414600819136
+Adult male,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):jackal_z,1.81686455808189,10,6.22194355648761,0.0205189523168792
+Adult male,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_jackal,0.000211535012401195,10,0.00015451690058897,0.478462290113405
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_z,5.76564186223756,10,39.1623073150422,2.27916880923829e-08
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):jackal_z,2.70545177433255,10,29.8951962502596,8.92753250669731e-06
+Pooled species,Sensitivity alternate_hierarchy,E,camera,Sun time,Raw sightings,12,s(Time):wolf_jackal,2.81431455327291,10,13.4562996732336,0.00407819234643636

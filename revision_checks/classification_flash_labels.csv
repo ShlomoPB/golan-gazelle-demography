@@ -1,0 +1,18 @@
+row_light,flash,unresolved,rows
+Day,"Flash did not fire, auto",FALSE,21547
+Night,"Flash fired, auto",FALSE,13370
+Night,"Flash did not fire, auto",FALSE,4052
+Night,Flash did not fire,FALSE,97
+Night,"Flash fired, auto",TRUE,789
+Night,"Flash fired, return not detected",FALSE,1034
+Day,"Flash fired, return not detected",FALSE,58
+Night,"Flash did not fire, auto",TRUE,242
+Day,Flash did not fire,FALSE,358
+Day,"Flash fired, auto",FALSE,630
+Day,"Flash did not fire, auto",TRUE,1016
+Night,,FALSE,30
+Day,"Flash fired, auto",TRUE,55
+Day,Flash did not fire,TRUE,14
+Night,"Flash fired, return not detected",TRUE,131
+Day,"Flash fired, return not detected",TRUE,6
+Night,Flash did not fire,TRUE,4

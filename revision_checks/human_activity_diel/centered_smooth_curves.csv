@@ -1,0 +1,577 @@
+response_class,model_id,hierarchy,model,term,hour,centered_logit
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,0.5,0.0219271463222422
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,1.5,0.0603829460573892
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,2.5,0.0959690098352442
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,3.5,0.126467026304952
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,4.5,0.150381701177259
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,5.5,0.164903154422368
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,6.5,0.165739893466901
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,7.5,0.150535716363783
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,8.5,0.121665539029029
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,9.5,0.082443899453922
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,10.5,0.0375596256691369
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,11.5,-0.00793841931792186
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,12.5,-0.050175432019687
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,13.5,-0.0861165093700993
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,14.5,-0.113653265830382
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,15.5,-0.131978350573181
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,16.5,-0.140835277053732
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,17.5,-0.141343314010378
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,18.5,-0.134808888522755
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,19.5,-0.122019968618808
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,20.5,-0.10352773805415
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,21.5,-0.0795826263172308
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,22.5,-0.0501742012159792
+Juvenile,E,camera_round,Without human,s(Time):wolf_z,23.5,-0.0158216671979216
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,0.5,3.66721667256647e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,1.5,4.86979208129924e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,2.5,5.91187177866105e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,3.5,6.64073622402195e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,4.5,6.86725648903871e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,5.5,6.55168799609895e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,6.5,5.82288598201827e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,7.5,4.79625620545988e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,8.5,3.53449023937753e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,9.5,2.07103351218888e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,10.5,3.25234024520903e-08
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,11.5,-1.79660977186867e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,12.5,-4.07173620856025e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,13.5,-6.05859785130203e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,14.5,-7.43492933722053e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,15.5,-8.05556471899284e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,16.5,-7.85528672488246e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,17.5,-6.97129736853151e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,18.5,-5.58437660476023e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,19.5,-3.9108889155505e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,20.5,-2.17755464501531e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,21.5,-5.21216237400996e-08
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,22.5,1.00157569398219e-07
+Juvenile,E,camera_round,Without human,s(Time):jackal_z,23.5,2.37802148485131e-07
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,0.5,-0.0202924124384458
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,1.5,0.0707873074481121
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,2.5,0.16120728878769
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,3.5,0.245867192814532
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,4.5,0.31804653038403
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,5.5,0.374165220363374
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,6.5,0.414186109478285
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,7.5,0.434733010983726
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,8.5,0.42414333032474
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,9.5,0.372141366673069
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,10.5,0.281998969180568
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,11.5,0.161874274473678
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,12.5,0.0257381107275222
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,13.5,-0.108470735246876
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,14.5,-0.22737033336607
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,15.5,-0.324214369816318
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,16.5,-0.39335200218122
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,17.5,-0.430918137231477
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,18.5,-0.434206164509388
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,19.5,-0.406221485356135
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,20.5,-0.352482720214158
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,21.5,-0.280031783501106
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,22.5,-0.197230977329141
+Juvenile,E,camera_round,Without human,s(Time):wolf_jackal,23.5,-0.110097590448992
+Juvenile,E,camera_round,With human,s(Time):wolf_z,0.5,0.0219206036622977
+Juvenile,E,camera_round,With human,s(Time):wolf_z,1.5,0.0605174639036261
+Juvenile,E,camera_round,With human,s(Time):wolf_z,2.5,0.0962395556748933
+Juvenile,E,camera_round,With human,s(Time):wolf_z,3.5,0.126860512539002
+Juvenile,E,camera_round,With human,s(Time):wolf_z,4.5,0.150879933385157
+Juvenile,E,camera_round,With human,s(Time):wolf_z,5.5,0.165476757762811
+Juvenile,E,camera_round,With human,s(Time):wolf_z,6.5,0.166341464848505
+Juvenile,E,camera_round,With human,s(Time):wolf_z,7.5,0.151106854345334
+Juvenile,E,camera_round,With human,s(Time):wolf_z,8.5,0.122154213172958
+Juvenile,E,camera_round,With human,s(Time):wolf_z,9.5,0.0828080471983668
+Juvenile,E,camera_round,With human,s(Time):wolf_z,10.5,0.0377729723752701
+Juvenile,E,camera_round,With human,s(Time):wolf_z,11.5,-0.00788468128966775
+Juvenile,E,camera_round,With human,s(Time):wolf_z,12.5,-0.050275608434026
+Juvenile,E,camera_round,With human,s(Time):wolf_z,13.5,-0.0863525515545179
+Juvenile,E,camera_round,With human,s(Time):wolf_z,14.5,-0.113998374327917
+Juvenile,E,camera_round,With human,s(Time):wolf_z,15.5,-0.132402068343007
+Juvenile,E,camera_round,With human,s(Time):wolf_z,16.5,-0.141305671972767
+Juvenile,E,camera_round,With human,s(Time):wolf_z,17.5,-0.141832443980186
+Juvenile,E,camera_round,With human,s(Time):wolf_z,18.5,-0.135293455116612
+Juvenile,E,camera_round,With human,s(Time):wolf_z,19.5,-0.122478631075799
+Juvenile,E,camera_round,With human,s(Time):wolf_z,20.5,-0.103939891970302
+Juvenile,E,camera_round,With human,s(Time):wolf_z,21.5,-0.0799269469420086
+Juvenile,E,camera_round,With human,s(Time):wolf_z,22.5,-0.0504273772478783
+Juvenile,E,camera_round,With human,s(Time):wolf_z,23.5,-0.015960676613532
+Juvenile,E,camera_round,With human,s(Time):jackal_z,0.5,3.5000307219014e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,1.5,4.59605533777418e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,2.5,5.54166375979261e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,3.5,6.19370469136288e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,4.5,6.37422154919633e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,5.5,6.04782143976516e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,6.5,5.34001187408923e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,7.5,4.36290405173715e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,8.5,3.17698457060416e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,9.5,1.81412522014632e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,10.5,1.9459986059832e-08
+Juvenile,E,camera_round,With human,s(Time):jackal_z,11.5,-1.77471329248476e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,12.5,-3.88562290472926e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,13.5,-5.72162622483326e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,14.5,-6.9798298857533e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,15.5,-7.52601530442599e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,16.5,-7.30161417273965e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,17.5,-6.4393370251839e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,18.5,-5.11282466044491e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,19.5,-3.52760534846059e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,20.5,-1.89818776039862e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,21.5,-3.52925581526245e-08
+Juvenile,E,camera_round,With human,s(Time):jackal_z,22.5,1.05678922450965e-07
+Juvenile,E,camera_round,With human,s(Time):jackal_z,23.5,2.32138985950309e-07
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,0.5,-0.0200084302206047
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,1.5,0.0707873679605712
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,2.5,0.1609023206625
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,3.5,0.245253198236064
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,4.5,0.317148109469553
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,5.5,0.373014509961348
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,6.5,0.412799036927322
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,7.5,0.433137548125511
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,8.5,0.422448829899778
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,9.5,0.370534172415172
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,10.5,0.280667014518973
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,11.5,0.160979357942172
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,12.5,0.0253766646934183
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,13.5,-0.108294474832808
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,14.5,-0.226715881656371
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,15.5,-0.323163513029654
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,16.5,-0.392005466666785
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,17.5,-0.429395159540293
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,18.5,-0.432640504246363
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,19.5,-0.404734188971798
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,20.5,-0.351170087533336
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,21.5,-0.27895716975398
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,22.5,-0.19641772216087
+Juvenile,E,camera_round,With human,s(Time):wolf_jackal,23.5,-0.10954553219952
+Juvenile,E,camera_round,With human,s(Time):human_z,0.5,1.61227722791987e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,1.5,1.61193827429844e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,2.5,1.5641405589392e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,3.5,1.44903869780068e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,4.5,1.23581373825015e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,5.5,9.13220479057082e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,6.5,4.92202519440171e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,7.5,-1.11017470708651e-08
+Juvenile,E,camera_round,With human,s(Time):human_z,8.5,-5.71132934007694e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,9.5,-1.15394579857783e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,10.5,-1.68858411852173e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,11.5,-2.09343185596443e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,12.5,-2.3059603737488e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,13.5,-2.27790060510547e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,14.5,-2.00542589639938e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,15.5,-1.5478711223342e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,16.5,-9.74783472889492e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,17.5,-3.72051781859197e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,18.5,1.78260154842197e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,19.5,6.42426458304354e-07
+Juvenile,E,camera_round,With human,s(Time):human_z,20.5,1.00798607141534e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,21.5,1.27530691229662e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,22.5,1.45609367658977e-06
+Juvenile,E,camera_round,With human,s(Time):human_z,23.5,1.56348493732522e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_z,0.5,-0.0755301335994665
+Adult female,E,site_shape,Without human,s(Time):wolf_z,1.5,-0.0510983084724522
+Adult female,E,site_shape,Without human,s(Time):wolf_z,2.5,-0.00200980874327242
+Adult female,E,site_shape,Without human,s(Time):wolf_z,3.5,0.054461036735637
+Adult female,E,site_shape,Without human,s(Time):wolf_z,4.5,0.0873339517343396
+Adult female,E,site_shape,Without human,s(Time):wolf_z,5.5,0.0849641138332402
+Adult female,E,site_shape,Without human,s(Time):wolf_z,6.5,0.0576448520700053
+Adult female,E,site_shape,Without human,s(Time):wolf_z,7.5,0.0171276502339
+Adult female,E,site_shape,Without human,s(Time):wolf_z,8.5,-0.0241599702353907
+Adult female,E,site_shape,Without human,s(Time):wolf_z,9.5,-0.0559871645453611
+Adult female,E,site_shape,Without human,s(Time):wolf_z,10.5,-0.0801897931706524
+Adult female,E,site_shape,Without human,s(Time):wolf_z,11.5,-0.10116869098131
+Adult female,E,site_shape,Without human,s(Time):wolf_z,12.5,-0.105263117863203
+Adult female,E,site_shape,Without human,s(Time):wolf_z,13.5,-0.0667338176007254
+Adult female,E,site_shape,Without human,s(Time):wolf_z,14.5,0.0134168203856322
+Adult female,E,site_shape,Without human,s(Time):wolf_z,15.5,0.0955808893677482
+Adult female,E,site_shape,Without human,s(Time):wolf_z,16.5,0.144487657783434
+Adult female,E,site_shape,Without human,s(Time):wolf_z,17.5,0.14716305659114
+Adult female,E,site_shape,Without human,s(Time):wolf_z,18.5,0.0992150679180138
+Adult female,E,site_shape,Without human,s(Time):wolf_z,19.5,0.026546090819528
+Adult female,E,site_shape,Without human,s(Time):wolf_z,20.5,-0.0333210344189618
+Adult female,E,site_shape,Without human,s(Time):wolf_z,21.5,-0.066815658097677
+Adult female,E,site_shape,Without human,s(Time):wolf_z,22.5,-0.0816582902177951
+Adult female,E,site_shape,Without human,s(Time):wolf_z,23.5,-0.0840053995263505
+Adult female,E,site_shape,Without human,s(Time):jackal_z,0.5,-6.05210464698624e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,1.5,-6.76554352579157e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,2.5,-7.66664653645271e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,3.5,-8.5551828559541e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,4.5,-9.21327324682894e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,5.5,-9.27061133740728e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,6.5,-8.18602508252734e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,7.5,-5.57717839238574e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,8.5,-1.45620697701277e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,9.5,3.92813286355242e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,10.5,9.37980562539089e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,11.5,1.34488669993018e-06
+Adult female,E,site_shape,Without human,s(Time):jackal_z,12.5,1.54199775170149e-06
+Adult female,E,site_shape,Without human,s(Time):jackal_z,13.5,1.51006728117119e-06
+Adult female,E,site_shape,Without human,s(Time):jackal_z,14.5,1.27486128212065e-06
+Adult female,E,site_shape,Without human,s(Time):jackal_z,15.5,9.24998403301213e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,16.5,5.45427114355485e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,17.5,1.95143975997623e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,18.5,-7.85278266761647e-08
+Adult female,E,site_shape,Without human,s(Time):jackal_z,19.5,-2.75272863562769e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,20.5,-4.1429943634175e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,21.5,-5.05623552213082e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,22.5,-5.51198468704966e-07
+Adult female,E,site_shape,Without human,s(Time):jackal_z,23.5,-5.68976949838753e-07
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,0.5,-6.62825767153826e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,1.5,-1.50792305803428e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,2.5,1.89379472275841e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,3.5,4.55000332629562e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,4.5,8.22193022731188e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,5.5,1.34516301092313e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,6.5,1.93985049726597e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,7.5,2.5062962842068e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,8.5,2.92452193382728e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,9.5,3.08638022462284e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,10.5,2.96107008344138e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,11.5,2.54555518043581e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,12.5,1.86826595231962e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,13.5,9.80086453517847e-06
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,14.5,-4.53115797603122e-07
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,15.5,-1.10230926672772e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,16.5,-2.07010985194631e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,17.5,-2.78909528108863e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,18.5,-3.1189866560293e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,19.5,-3.10583631765477e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,20.5,-2.87182443211804e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,21.5,-2.47905399444262e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,22.5,-1.93642383751426e-05
+Adult female,E,site_shape,Without human,s(Time):wolf_jackal,23.5,-1.29119315795802e-05
+Adult female,E,site_shape,With human,s(Time):wolf_z,0.5,-0.0725146590677305
+Adult female,E,site_shape,With human,s(Time):wolf_z,1.5,-0.0506602253868773
+Adult female,E,site_shape,With human,s(Time):wolf_z,2.5,-0.00762481820250924
+Adult female,E,site_shape,With human,s(Time):wolf_z,3.5,0.0413297377814454
+Adult female,E,site_shape,With human,s(Time):wolf_z,4.5,0.0693454715572439
+Adult female,E,site_shape,With human,s(Time):wolf_z,5.5,0.0664130071546801
+Adult female,E,site_shape,With human,s(Time):wolf_z,6.5,0.0416363611617913
+Adult female,E,site_shape,With human,s(Time):wolf_z,7.5,0.00562081439681824
+Adult female,E,site_shape,With human,s(Time):wolf_z,8.5,-0.0298971294647016
+Adult female,E,site_shape,With human,s(Time):wolf_z,9.5,-0.0552218609452253
+Adult female,E,site_shape,With human,s(Time):wolf_z,10.5,-0.0722482870822531
+Adult female,E,site_shape,With human,s(Time):wolf_z,11.5,-0.0854789971870076
+Adult female,E,site_shape,With human,s(Time):wolf_z,12.5,-0.0839392737000824
+Adult female,E,site_shape,With human,s(Time):wolf_z,13.5,-0.046302357023614
+Adult female,E,site_shape,With human,s(Time):wolf_z,14.5,0.0259194013479097
+Adult female,E,site_shape,With human,s(Time):wolf_z,15.5,0.098241038226346
+Adult female,E,site_shape,With human,s(Time):wolf_z,16.5,0.140024707053538
+Adult female,E,site_shape,With human,s(Time):wolf_z,17.5,0.140111650069373
+Adult female,E,site_shape,With human,s(Time):wolf_z,18.5,0.0948795496679576
+Adult female,E,site_shape,With human,s(Time):wolf_z,19.5,0.0274434317221042
+Adult female,E,site_shape,With human,s(Time):wolf_z,20.5,-0.0288167652919435
+Adult female,E,site_shape,With human,s(Time):wolf_z,21.5,-0.0614939505458705
+Adult female,E,site_shape,With human,s(Time):wolf_z,22.5,-0.0768267623086859
+Adult female,E,site_shape,With human,s(Time):wolf_z,23.5,-0.079940083932707
+Adult female,E,site_shape,With human,s(Time):jackal_z,0.5,-2.69364790108404e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,1.5,-3.04211866004476e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,2.5,-3.39712882394842e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,3.5,-3.68696486753949e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,4.5,-3.83218236419825e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,5.5,-3.71519047316467e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,6.5,-3.1757356907067e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,7.5,-2.10953896687385e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,8.5,-5.49135666223971e-07
+Adult female,E,site_shape,With human,s(Time):jackal_z,9.5,1.40063064397003e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,10.5,3.35771302903184e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,11.5,4.86585867947851e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,12.5,5.68502793496898e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,13.5,5.72937975779701e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,14.5,5.06033301907706e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,15.5,3.94543120200255e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,16.5,2.6484404950735e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,17.5,1.3732226227842e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,18.5,2.91238256183607e-07
+Adult female,E,site_shape,With human,s(Time):jackal_z,19.5,-5.7260598738904e-07
+Adult female,E,site_shape,With human,s(Time):jackal_z,20.5,-1.25494975207421e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,21.5,-1.7764829390065e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,22.5,-2.14397522321315e-06
+Adult female,E,site_shape,With human,s(Time):jackal_z,23.5,-2.40761832490025e-06
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,0.5,-0.000382355923640755
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,1.5,-3.19746083429935e-05
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,2.5,0.000189144810857061
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,3.5,0.000351325955189153
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,4.5,0.000579985917206817
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,5.5,0.000917532826400833
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,6.5,0.00131220956822978
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,7.5,0.00169899617935789
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,8.5,0.00199352041730564
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,9.5,0.00211830342700815
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,10.5,0.00204673144104055
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,11.5,0.00177064809130269
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,12.5,0.00130517145865207
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,13.5,0.000682097317514964
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,14.5,-4.65612790707125e-05
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,15.5,-0.000800354263614296
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,16.5,-0.0014883917469718
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,17.5,-0.0019945981219209
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,18.5,-0.00221740759287105
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,19.5,-0.00218983084887435
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,20.5,-0.00200005279023376
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,21.5,-0.00169645587202932
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,22.5,-0.00129215646314845
+Adult female,E,site_shape,With human,s(Time):wolf_jackal,23.5,-0.000825527899347217
+Adult female,E,site_shape,With human,s(Time):human_z,0.5,0.0775092110855366
+Adult female,E,site_shape,With human,s(Time):human_z,1.5,0.0982523557307674
+Adult female,E,site_shape,With human,s(Time):human_z,2.5,0.127446299379483
+Adult female,E,site_shape,With human,s(Time):human_z,3.5,0.158674778834243
+Adult female,E,site_shape,With human,s(Time):human_z,4.5,0.182223302803553
+Adult female,E,site_shape,With human,s(Time):human_z,5.5,0.190917489192597
+Adult female,E,site_shape,With human,s(Time):human_z,6.5,0.180480322833619
+Adult female,E,site_shape,With human,s(Time):human_z,7.5,0.146302516511524
+Adult female,E,site_shape,With human,s(Time):human_z,8.5,0.0826313352095395
+Adult female,E,site_shape,With human,s(Time):human_z,9.5,-0.0125906174549175
+Adult female,E,site_shape,With human,s(Time):human_z,10.5,-0.121116966914422
+Adult female,E,site_shape,With human,s(Time):human_z,11.5,-0.21824126211707
+Adult female,E,site_shape,With human,s(Time):human_z,12.5,-0.281767366678929
+Adult female,E,site_shape,With human,s(Time):human_z,13.5,-0.291676477815624
+Adult female,E,site_shape,With human,s(Time):human_z,14.5,-0.248410591938924
+Adult female,E,site_shape,With human,s(Time):human_z,15.5,-0.181613944370839
+Adult female,E,site_shape,With human,s(Time):human_z,16.5,-0.116281939620863
+Adult female,E,site_shape,With human,s(Time):human_z,17.5,-0.0563691534495297
+Adult female,E,site_shape,With human,s(Time):human_z,18.5,-0.00263417185736268
+Adult female,E,site_shape,With human,s(Time):human_z,19.5,0.0385615062579963
+Adult female,E,site_shape,With human,s(Time):human_z,20.5,0.059077441919622
+Adult female,E,site_shape,With human,s(Time):human_z,21.5,0.0621435091342564
+Adult female,E,site_shape,With human,s(Time):human_z,22.5,0.0610543634886694
+Adult female,E,site_shape,With human,s(Time):human_z,23.5,0.0654280598370727
+Adult male,E,site_shape,Without human,s(Time):wolf_z,0.5,-1.7318119923707e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,1.5,-1.51702411792371e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,2.5,-1.20994264944597e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,3.5,-8.44367473308016e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,4.5,-4.59262391174392e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,5.5,-7.67967549379687e-07
+Adult male,E,site_shape,Without human,s(Time):wolf_z,6.5,2.99821854903722e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,7.5,6.64435361965464e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,8.5,1.00157992383806e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,9.5,1.29123557860209e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,10.5,1.49643270534489e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,11.5,1.5780719740674e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,12.5,1.5415805975003e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,13.5,1.42331010948573e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,14.5,1.24969705774598e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,15.5,1.0320789957406e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,16.5,7.67908693581719e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,17.5,4.15809597358613e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,18.5,-5.98403316870155e-07
+Adult male,E,site_shape,Without human,s(Time):wolf_z,19.5,-6.03059684740022e-06
+Adult male,E,site_shape,Without human,s(Time):wolf_z,20.5,-1.11973881164638e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,21.5,-1.53213298900794e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,22.5,-1.7775354553781e-05
+Adult male,E,site_shape,Without human,s(Time):wolf_z,23.5,-1.83044979851435e-05
+Adult male,E,site_shape,Without human,s(Time):jackal_z,0.5,-4.69958914635115e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,1.5,-8.15163397367194e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,2.5,-1.14216430985369e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,3.5,-1.4317763886821e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,4.5,-1.65232121531181e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,5.5,-1.76811051833638e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,6.5,-1.73916202377518e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,7.5,-1.54649251201922e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,8.5,-1.22097791494016e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,9.5,-8.05111895309974e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,10.5,-3.6489624088184e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,11.5,3.1510033657967e-08
+Adult male,E,site_shape,Without human,s(Time):jackal_z,12.5,3.88060902942683e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,13.5,7.58166084469923e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,14.5,1.14860950478073e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,15.5,1.49802696364348e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,16.5,1.74674298738329e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,17.5,1.85622993054879e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,18.5,1.79690008140881e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,19.5,1.57347888047505e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,20.5,1.20715665532458e-06
+Adult male,E,site_shape,Without human,s(Time):jackal_z,21.5,7.53908692623594e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,22.5,3.00183340149507e-07
+Adult male,E,site_shape,Without human,s(Time):jackal_z,23.5,-1.02838726295757e-07
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,0.5,-0.0547858926236932
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,1.5,-0.0718578458657422
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,2.5,-0.0848027127158147
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,3.5,-0.0872160848450594
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,4.5,-0.0735186062723609
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,5.5,-0.0424456784412294
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,6.5,0.00240700927942325
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,7.5,0.0545397429754964
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,8.5,0.101241014062041
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,9.5,0.130578896121609
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,10.5,0.139408899503345
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,11.5,0.127938494745585
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,12.5,0.102518967839175
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,13.5,0.0736626248712471
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,14.5,0.0454224458725641
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,15.5,0.0124916842467323
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,16.5,-0.0263452952204691
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,17.5,-0.0576223260139967
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,18.5,-0.0676535842290728
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,19.5,-0.0606834408135681
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,20.5,-0.048381620256246
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,21.5,-0.038506825551519
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,22.5,-0.0353008587150825
+Adult male,E,site_shape,Without human,s(Time):wolf_jackal,23.5,-0.0410890079533653
+Adult male,E,site_shape,With human,s(Time):wolf_z,0.5,-0.00987724108177894
+Adult male,E,site_shape,With human,s(Time):wolf_z,1.5,-0.00876646652304227
+Adult male,E,site_shape,With human,s(Time):wolf_z,2.5,-0.00714899603966079
+Adult male,E,site_shape,With human,s(Time):wolf_z,3.5,-0.00520074138205399
+Adult male,E,site_shape,With human,s(Time):wolf_z,4.5,-0.0031222799933339
+Adult male,E,site_shape,With human,s(Time):wolf_z,5.5,-0.00102192714258142
+Adult male,E,site_shape,With human,s(Time):wolf_z,6.5,0.00109612985008941
+Adult male,E,site_shape,With human,s(Time):wolf_z,7.5,0.00321205367666153
+Adult male,E,site_shape,With human,s(Time):wolf_z,8.5,0.00525620254274525
+Adult male,E,site_shape,With human,s(Time):wolf_z,9.5,0.00712450380352213
+Adult male,E,site_shape,With human,s(Time):wolf_z,10.5,0.00856931562907779
+Adult male,E,site_shape,With human,s(Time):wolf_z,11.5,0.00931483405649645
+Adult male,E,site_shape,With human,s(Time):wolf_z,12.5,0.00933078371089697
+Adult male,E,site_shape,With human,s(Time):wolf_z,13.5,0.00875835102373558
+Adult male,E,site_shape,With human,s(Time):wolf_z,14.5,0.0077294710784683
+Adult male,E,site_shape,With human,s(Time):wolf_z,15.5,0.00635777002663739
+Adult male,E,site_shape,With human,s(Time):wolf_z,16.5,0.00468418187073782
+Adult male,E,site_shape,With human,s(Time):wolf_z,17.5,0.00253209867370953
+Adult male,E,site_shape,With human,s(Time):wolf_z,18.5,-0.000250187546823064
+Adult male,E,site_shape,With human,s(Time):wolf_z,19.5,-0.0033523623137298
+Adult male,E,site_shape,With human,s(Time):wolf_z,20.5,-0.00627223278876852
+Adult male,E,site_shape,With human,s(Time):wolf_z,21.5,-0.00859820577795715
+Adult male,E,site_shape,With human,s(Time):wolf_z,22.5,-0.0100018035719954
+Adult male,E,site_shape,With human,s(Time):wolf_z,23.5,-0.0103532517810529
+Adult male,E,site_shape,With human,s(Time):jackal_z,0.5,-3.14045008130862e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,1.5,-4.04087437623704e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,2.5,-4.774845325056e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,3.5,-5.30838615358028e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,4.5,-5.58171862889142e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,5.5,-5.51958358294559e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,6.5,-5.02977845208892e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,7.5,-4.07229798325787e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,8.5,-2.73185730865146e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,9.5,-1.12903455149589e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,10.5,5.21003559917455e-07
+Adult male,E,site_shape,With human,s(Time):jackal_z,11.5,1.98576754320956e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,12.5,3.2105439724562e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,13.5,4.26337360336787e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,14.5,5.13774823303328e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,15.5,5.71692259180537e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,16.5,5.89654554561298e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,17.5,5.63596232703556e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,18.5,4.91671759064943e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,19.5,3.79073799681496e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,20.5,2.3442081817149e-06
+Adult male,E,site_shape,With human,s(Time):jackal_z,21.5,7.43767968793407e-07
+Adult male,E,site_shape,With human,s(Time):jackal_z,22.5,-7.7353732837806e-07
+Adult male,E,site_shape,With human,s(Time):jackal_z,23.5,-2.06093534251982e-06
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,0.5,-0.0544752843867656
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,1.5,-0.0725357943894381
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,2.5,-0.0866480890288859
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,3.5,-0.0899780032712917
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,4.5,-0.0765482509813904
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,5.5,-0.044865495053003
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,6.5,0.00151232939926206
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,7.5,0.0559024607907412
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,8.5,0.104915668244805
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,9.5,0.135957649866417
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,10.5,0.145675452861836
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,11.5,0.134229591487361
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,12.5,0.108090429504718
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,13.5,0.0780007025307832
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,14.5,0.0480171470008175
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,15.5,0.0125094940606216
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,16.5,-0.0296440517414866
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,17.5,-0.0635329835995971
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,18.5,-0.0740299108981443
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,19.5,-0.0657471926724736
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,20.5,-0.0514736432734929
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,21.5,-0.0397245647517652
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,22.5,-0.0351725880451323
+Adult male,E,site_shape,With human,s(Time):wolf_jackal,23.5,-0.0404350736544964
+Adult male,E,site_shape,With human,s(Time):human_z,0.5,0.164500342005154
+Adult male,E,site_shape,With human,s(Time):human_z,1.5,0.170567226318178
+Adult male,E,site_shape,With human,s(Time):human_z,2.5,0.162651129810821
+Adult male,E,site_shape,With human,s(Time):human_z,3.5,0.141034068691661
+Adult male,E,site_shape,With human,s(Time):human_z,4.5,0.11341510706477
+Adult male,E,site_shape,With human,s(Time):human_z,5.5,0.092133941446852
+Adult male,E,site_shape,With human,s(Time):human_z,6.5,0.094597909491574
+Adult male,E,site_shape,With human,s(Time):human_z,7.5,0.118495920314379
+Adult male,E,site_shape,With human,s(Time):human_z,8.5,0.1145686427313
+Adult male,E,site_shape,With human,s(Time):human_z,9.5,0.0377717586905657
+Adult male,E,site_shape,With human,s(Time):human_z,10.5,-0.0993470422807743
+Adult male,E,site_shape,With human,s(Time):human_z,11.5,-0.263310751538913
+Adult male,E,site_shape,With human,s(Time):human_z,12.5,-0.393887753477692
+Adult male,E,site_shape,With human,s(Time):human_z,13.5,-0.413531866495912
+Adult male,E,site_shape,With human,s(Time):human_z,14.5,-0.311956796662653
+Adult male,E,site_shape,With human,s(Time):human_z,15.5,-0.175589975851688
+Adult male,E,site_shape,With human,s(Time):human_z,16.5,-0.0758660833967065
+Adult male,E,site_shape,With human,s(Time):human_z,17.5,-0.0157669791490054
+Adult male,E,site_shape,With human,s(Time):human_z,18.5,0.0158350143792871
+Adult male,E,site_shape,With human,s(Time):human_z,19.5,0.037726121869828
+Adult male,E,site_shape,With human,s(Time):human_z,20.5,0.0707647779292268
+Adult male,E,site_shape,With human,s(Time):human_z,21.5,0.113530408194231
+Adult male,E,site_shape,With human,s(Time):human_z,22.5,0.14494341853225
+Adult male,E,site_shape,With human,s(Time):human_z,23.5,0.156721461383266
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,0.5,-0.0702513657790712
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,1.5,-0.0395874612297422
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,2.5,-0.0021743973220369
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,3.5,0.0323825810379414
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,4.5,0.0498451114401883
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,5.5,0.047207762622771
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,6.5,0.0341662973033809
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,7.5,0.019810235052332
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,8.5,0.0102137772055807
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,9.5,0.00903514250650171
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,10.5,0.00949676168907981
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,11.5,0.00252177527321984
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,12.5,-0.00639943134823471
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,13.5,-0.00180999488406548
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,14.5,0.0211281067394931
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,15.5,0.0517687882229726
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,16.5,0.0769107960557152
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,17.5,0.0791892073396539
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,18.5,0.0446162657309135
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,19.5,-0.0117243139018307
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,20.5,-0.063039465458466
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,21.5,-0.0950612550967195
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,22.5,-0.104728684717234
+Pooled species,B,site_shape,Without human,s(Time):wolf_z,23.5,-0.0935162384823433
+Pooled species,B,site_shape,With human,s(Time):wolf_z,0.5,-0.0781121460374774
+Pooled species,B,site_shape,With human,s(Time):wolf_z,1.5,-0.0473627081064857
+Pooled species,B,site_shape,With human,s(Time):wolf_z,2.5,-0.00999146396452276
+Pooled species,B,site_shape,With human,s(Time):wolf_z,3.5,0.0243583319647843
+Pooled species,B,site_shape,With human,s(Time):wolf_z,4.5,0.0416231870348736
+Pooled species,B,site_shape,With human,s(Time):wolf_z,5.5,0.038898407600839
+Pooled species,B,site_shape,With human,s(Time):wolf_z,6.5,0.0258957897351355
+Pooled species,B,site_shape,With human,s(Time):wolf_z,7.5,0.0120552101115569
+Pooled species,B,site_shape,With human,s(Time):wolf_z,8.5,0.00459707683954469
+Pooled species,B,site_shape,With human,s(Time):wolf_z,9.5,0.00811082721855967
+Pooled species,B,site_shape,With human,s(Time):wolf_z,10.5,0.0150186842838147
+Pooled species,B,site_shape,With human,s(Time):wolf_z,11.5,0.0148460837768472
+Pooled species,B,site_shape,With human,s(Time):wolf_z,12.5,0.0112937492830427
+Pooled species,B,site_shape,With human,s(Time):wolf_z,13.5,0.0177862707163867
+Pooled species,B,site_shape,With human,s(Time):wolf_z,14.5,0.0386474352844335
+Pooled species,B,site_shape,With human,s(Time):wolf_z,15.5,0.0648955643283412
+Pooled species,B,site_shape,With human,s(Time):wolf_z,16.5,0.084977258821469
+Pooled species,B,site_shape,With human,s(Time):wolf_z,17.5,0.0826136139939235
+Pooled species,B,site_shape,With human,s(Time):wolf_z,18.5,0.0446503568215574
+Pooled species,B,site_shape,With human,s(Time):wolf_z,19.5,-0.0140117108266842
+Pooled species,B,site_shape,With human,s(Time):wolf_z,20.5,-0.0671748774249315
+Pooled species,B,site_shape,With human,s(Time):wolf_z,21.5,-0.100786010205187
+Pooled species,B,site_shape,With human,s(Time):wolf_z,22.5,-0.111659864505974
+Pooled species,B,site_shape,With human,s(Time):wolf_z,23.5,-0.101169066743847
+Pooled species,B,site_shape,With human,s(Time):human_z,0.5,0.158348229846147
+Pooled species,B,site_shape,With human,s(Time):human_z,1.5,0.170015956617172
+Pooled species,B,site_shape,With human,s(Time):human_z,2.5,0.177669558620268
+Pooled species,B,site_shape,With human,s(Time):human_z,3.5,0.178155758710079
+Pooled species,B,site_shape,With human,s(Time):human_z,4.5,0.171366705865625
+Pooled species,B,site_shape,With human,s(Time):human_z,5.5,0.159826368003777
+Pooled species,B,site_shape,With human,s(Time):human_z,6.5,0.14895366355236
+Pooled species,B,site_shape,With human,s(Time):human_z,7.5,0.135034011365776
+Pooled species,B,site_shape,With human,s(Time):human_z,8.5,0.092537970321965
+Pooled species,B,site_shape,With human,s(Time):human_z,9.5,-0.00043765406698484
+Pooled species,B,site_shape,With human,s(Time):human_z,10.5,-0.130261674043526
+Pooled species,B,site_shape,With human,s(Time):human_z,11.5,-0.270444582473658
+Pooled species,B,site_shape,With human,s(Time):human_z,12.5,-0.378705840919946
+Pooled species,B,site_shape,With human,s(Time):human_z,13.5,-0.402649418750621
+Pooled species,B,site_shape,With human,s(Time):human_z,14.5,-0.334628982831068
+Pooled species,B,site_shape,With human,s(Time):human_z,15.5,-0.231303479944833
+Pooled species,B,site_shape,With human,s(Time):human_z,16.5,-0.140085479465587
+Pooled species,B,site_shape,With human,s(Time):human_z,17.5,-0.065077493033993
+Pooled species,B,site_shape,With human,s(Time):human_z,18.5,-0.00240941500937008
+Pooled species,B,site_shape,With human,s(Time):human_z,19.5,0.0499779455492512
+Pooled species,B,site_shape,With human,s(Time):human_z,20.5,0.0932336944030124
+Pooled species,B,site_shape,With human,s(Time):human_z,21.5,0.125900078766433
+Pooled species,B,site_shape,With human,s(Time):human_z,22.5,0.144269760559128
+Pooled species,B,site_shape,With human,s(Time):human_z,23.5,0.150714318358593

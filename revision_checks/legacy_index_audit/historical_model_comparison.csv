@@ -1,0 +1,4 @@
+"model","formula","aic","K","optimizer","chi_square","archived_c_hat","archived_nsim","archived_simulated_mean"
+"index null","~Path.Type + Camera.Model + Vegetation.Structure + Area.Behind.Camera ~      1",9304.75820757558,302,0,10306.5644189114,NA,NA,NA
+"workshop integrated without wolf","~Path.Type + Camera.Model + Vegetation.Structure + Area.Behind.Camera ~      Jackal.Culling * Nature.Reserves",8653.57648456697,302,0,8647.04139349779,27.3793634298611,1000,315.823317647588
+"published integrated with wolf (refit)","~Path.Type + Camera.Model + Vegetation.Structure + Area.Behind.Camera ~      Jackal.Culling * Nature.Reserves + Null.Wolf.Abundance",8654.55904774155,302,0,8615.07737693806,27.5,NA,NA

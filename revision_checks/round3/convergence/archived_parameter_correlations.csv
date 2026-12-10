@@ -1,0 +1,769 @@
+chain,parameter1,parameter2,r,class,flag
+0,state:(Intercept),state:(Intercept),1,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,state:(Intercept),0.0127686313221285,Juvenile,FALSE
+0,state:null.jackal.abundance.z,state:(Intercept),0.0381043160410078,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0441373715963121,Juvenile,FALSE
+0,detection:(Intercept),state:(Intercept),-0.939737493413945,Juvenile,TRUE
+0,detection:log_days_operational.z,state:(Intercept),-0.035294163778799,Juvenile,FALSE
+0,detection:cattle_sightings.z,state:(Intercept),-0.0269160531259196,Juvenile,FALSE
+0,kappa,state:(Intercept),-0.0739857914313996,Juvenile,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z,0.0127686313221285,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Juvenile,FALSE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.045208232642575,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.351422349544948,Juvenile,TRUE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.00268405492947538,Juvenile,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.0125124261016898,Juvenile,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.045862948866115,Juvenile,FALSE
+0,kappa,state:Null.Wolf.Abundance.z,-0.0745885554693491,Juvenile,FALSE
+0,state:(Intercept),state:null.jackal.abundance.z,0.0381043160410078,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.045208232642575,Juvenile,FALSE
+0,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.308587805032598,Juvenile,TRUE
+0,detection:(Intercept),state:null.jackal.abundance.z,-0.0190766529301356,Juvenile,FALSE
+0,detection:log_days_operational.z,state:null.jackal.abundance.z,0.00282903041738361,Juvenile,FALSE
+0,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.0447900013716913,Juvenile,FALSE
+0,kappa,state:null.jackal.abundance.z,0.102331456951579,Juvenile,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0441373715963121,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.351422349544948,Juvenile,TRUE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.308587805032598,Juvenile,TRUE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Juvenile,FALSE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.000835136254663203,Juvenile,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00361382176817386,Juvenile,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0537311347077553,Juvenile,FALSE
+0,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.124186308586322,Juvenile,FALSE
+0,state:(Intercept),detection:(Intercept),-0.939737493413945,Juvenile,TRUE
+0,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.00268405492947538,Juvenile,FALSE
+0,state:null.jackal.abundance.z,detection:(Intercept),-0.0190766529301356,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),0.000835136254663203,Juvenile,FALSE
+0,detection:(Intercept),detection:(Intercept),1,Juvenile,FALSE
+0,detection:log_days_operational.z,detection:(Intercept),0.0135068328744513,Juvenile,FALSE
+0,detection:cattle_sightings.z,detection:(Intercept),0.012873657230182,Juvenile,FALSE
+0,kappa,detection:(Intercept),0.0477519852574396,Juvenile,FALSE
+0,state:(Intercept),detection:log_days_operational.z,-0.035294163778799,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.0125124261016898,Juvenile,FALSE
+0,state:null.jackal.abundance.z,detection:log_days_operational.z,0.00282903041738361,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.00361382176817386,Juvenile,FALSE
+0,detection:(Intercept),detection:log_days_operational.z,0.0135068328744513,Juvenile,FALSE
+0,detection:log_days_operational.z,detection:log_days_operational.z,1,Juvenile,FALSE
+0,detection:cattle_sightings.z,detection:log_days_operational.z,0.0927938884471669,Juvenile,FALSE
+0,kappa,detection:log_days_operational.z,0.0123105903759207,Juvenile,FALSE
+0,state:(Intercept),detection:cattle_sightings.z,-0.0269160531259196,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.045862948866115,Juvenile,FALSE
+0,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0447900013716913,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0537311347077553,Juvenile,FALSE
+0,detection:(Intercept),detection:cattle_sightings.z,0.012873657230182,Juvenile,FALSE
+0,detection:log_days_operational.z,detection:cattle_sightings.z,0.0927938884471669,Juvenile,FALSE
+0,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Juvenile,FALSE
+0,kappa,detection:cattle_sightings.z,-0.0196317736173028,Juvenile,FALSE
+0,state:(Intercept),kappa,-0.0739857914313996,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z,kappa,-0.0745885554693491,Juvenile,FALSE
+0,state:null.jackal.abundance.z,kappa,0.102331456951579,Juvenile,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.124186308586322,Juvenile,FALSE
+0,detection:(Intercept),kappa,0.0477519852574396,Juvenile,FALSE
+0,detection:log_days_operational.z,kappa,0.0123105903759207,Juvenile,FALSE
+0,detection:cattle_sightings.z,kappa,-0.0196317736173028,Juvenile,FALSE
+0,kappa,kappa,1,Juvenile,FALSE
+1,state:(Intercept),state:(Intercept),1,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,state:(Intercept),0.0395654376846656,Juvenile,FALSE
+1,state:null.jackal.abundance.z,state:(Intercept),0.0420676401824552,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0502278762044904,Juvenile,FALSE
+1,detection:(Intercept),state:(Intercept),-0.919845594769792,Juvenile,TRUE
+1,detection:log_days_operational.z,state:(Intercept),-0.0524876781204342,Juvenile,FALSE
+1,detection:cattle_sightings.z,state:(Intercept),-0.0307912765689599,Juvenile,FALSE
+1,kappa,state:(Intercept),-0.147362352317516,Juvenile,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z,0.0395654376846656,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Juvenile,FALSE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.0390936022909094,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.348513116286796,Juvenile,TRUE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.0355287327013489,Juvenile,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.00629899605782046,Juvenile,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0351472874188119,Juvenile,FALSE
+1,kappa,state:Null.Wolf.Abundance.z,-0.0807459359201911,Juvenile,FALSE
+1,state:(Intercept),state:null.jackal.abundance.z,0.0420676401824552,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.0390936022909094,Juvenile,FALSE
+1,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.311767386502532,Juvenile,TRUE
+1,detection:(Intercept),state:null.jackal.abundance.z,-0.00974374000613225,Juvenile,FALSE
+1,detection:log_days_operational.z,state:null.jackal.abundance.z,0.00764713644454898,Juvenile,FALSE
+1,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.0674302072331217,Juvenile,FALSE
+1,kappa,state:null.jackal.abundance.z,0.105524919356142,Juvenile,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0502278762044904,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.348513116286796,Juvenile,TRUE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.311767386502532,Juvenile,TRUE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Juvenile,FALSE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00188269042051642,Juvenile,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0184723223430627,Juvenile,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0528446780047673,Juvenile,FALSE
+1,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.121102565991485,Juvenile,FALSE
+1,state:(Intercept),detection:(Intercept),-0.919845594769792,Juvenile,TRUE
+1,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.0355287327013489,Juvenile,FALSE
+1,state:null.jackal.abundance.z,detection:(Intercept),-0.00974374000613225,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.00188269042051642,Juvenile,FALSE
+1,detection:(Intercept),detection:(Intercept),1,Juvenile,FALSE
+1,detection:log_days_operational.z,detection:(Intercept),0.0259794735149865,Juvenile,FALSE
+1,detection:cattle_sightings.z,detection:(Intercept),0.00663085950664407,Juvenile,FALSE
+1,kappa,detection:(Intercept),0.125647405389019,Juvenile,FALSE
+1,state:(Intercept),detection:log_days_operational.z,-0.0524876781204342,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.00629899605782046,Juvenile,FALSE
+1,state:null.jackal.abundance.z,detection:log_days_operational.z,0.00764713644454898,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.0184723223430627,Juvenile,FALSE
+1,detection:(Intercept),detection:log_days_operational.z,0.0259794735149865,Juvenile,FALSE
+1,detection:log_days_operational.z,detection:log_days_operational.z,1,Juvenile,FALSE
+1,detection:cattle_sightings.z,detection:log_days_operational.z,0.064732552932501,Juvenile,FALSE
+1,kappa,detection:log_days_operational.z,0.00771264147726514,Juvenile,FALSE
+1,state:(Intercept),detection:cattle_sightings.z,-0.0307912765689599,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0351472874188119,Juvenile,FALSE
+1,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0674302072331217,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0528446780047673,Juvenile,FALSE
+1,detection:(Intercept),detection:cattle_sightings.z,0.00663085950664407,Juvenile,FALSE
+1,detection:log_days_operational.z,detection:cattle_sightings.z,0.064732552932501,Juvenile,FALSE
+1,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Juvenile,FALSE
+1,kappa,detection:cattle_sightings.z,-0.0337156409476659,Juvenile,FALSE
+1,state:(Intercept),kappa,-0.147362352317516,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z,kappa,-0.0807459359201911,Juvenile,FALSE
+1,state:null.jackal.abundance.z,kappa,0.105524919356142,Juvenile,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.121102565991485,Juvenile,FALSE
+1,detection:(Intercept),kappa,0.125647405389019,Juvenile,FALSE
+1,detection:log_days_operational.z,kappa,0.00771264147726514,Juvenile,FALSE
+1,detection:cattle_sightings.z,kappa,-0.0337156409476659,Juvenile,FALSE
+1,kappa,kappa,1,Juvenile,FALSE
+2,state:(Intercept),state:(Intercept),1,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,state:(Intercept),-0.0138494689431054,Juvenile,FALSE
+2,state:null.jackal.abundance.z,state:(Intercept),0.0625668492740723,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),-0.0163479903362277,Juvenile,FALSE
+2,detection:(Intercept),state:(Intercept),-0.957578452282799,Juvenile,TRUE
+2,detection:log_days_operational.z,state:(Intercept),-0.0330928858159393,Juvenile,FALSE
+2,detection:cattle_sightings.z,state:(Intercept),-0.0336442295099457,Juvenile,FALSE
+2,kappa,state:(Intercept),-0.00979632947428394,Juvenile,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z,-0.0138494689431054,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Juvenile,FALSE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.0571382670699892,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.362618666559733,Juvenile,TRUE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z,0.0290393196404084,Juvenile,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.0203271519711803,Juvenile,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0558540168554456,Juvenile,FALSE
+2,kappa,state:Null.Wolf.Abundance.z,-0.0691448778595736,Juvenile,FALSE
+2,state:(Intercept),state:null.jackal.abundance.z,0.0625668492740723,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.0571382670699892,Juvenile,FALSE
+2,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.30634107803916,Juvenile,TRUE
+2,detection:(Intercept),state:null.jackal.abundance.z,-0.0523140853887387,Juvenile,FALSE
+2,detection:log_days_operational.z,state:null.jackal.abundance.z,0.00512111139292445,Juvenile,FALSE
+2,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.0519186003065346,Juvenile,FALSE
+2,kappa,state:null.jackal.abundance.z,0.0773327369166194,Juvenile,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0163479903362277,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.362618666559733,Juvenile,TRUE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.30634107803916,Juvenile,TRUE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Juvenile,FALSE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0576143524102192,Juvenile,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.00608290953686426,Juvenile,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0426456216875086,Juvenile,FALSE
+2,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.101887428458118,Juvenile,FALSE
+2,state:(Intercept),detection:(Intercept),-0.957578452282799,Juvenile,TRUE
+2,state:Null.Wolf.Abundance.z,detection:(Intercept),0.0290393196404084,Juvenile,FALSE
+2,state:null.jackal.abundance.z,detection:(Intercept),-0.0523140853887387,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),0.0576143524102192,Juvenile,FALSE
+2,detection:(Intercept),detection:(Intercept),1,Juvenile,FALSE
+2,detection:log_days_operational.z,detection:(Intercept),0.0137332055338524,Juvenile,FALSE
+2,detection:cattle_sightings.z,detection:(Intercept),0.024958654896491,Juvenile,FALSE
+2,kappa,detection:(Intercept),-0.0151210757269347,Juvenile,FALSE
+2,state:(Intercept),detection:log_days_operational.z,-0.0330928858159393,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.0203271519711803,Juvenile,FALSE
+2,state:null.jackal.abundance.z,detection:log_days_operational.z,0.00512111139292445,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.00608290953686426,Juvenile,FALSE
+2,detection:(Intercept),detection:log_days_operational.z,0.0137332055338524,Juvenile,FALSE
+2,detection:log_days_operational.z,detection:log_days_operational.z,1,Juvenile,FALSE
+2,detection:cattle_sightings.z,detection:log_days_operational.z,0.106656049492163,Juvenile,FALSE
+2,kappa,detection:log_days_operational.z,0.0462936079724183,Juvenile,FALSE
+2,state:(Intercept),detection:cattle_sightings.z,-0.0336442295099457,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0558540168554456,Juvenile,FALSE
+2,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0519186003065346,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0426456216875086,Juvenile,FALSE
+2,detection:(Intercept),detection:cattle_sightings.z,0.024958654896491,Juvenile,FALSE
+2,detection:log_days_operational.z,detection:cattle_sightings.z,0.106656049492163,Juvenile,FALSE
+2,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Juvenile,FALSE
+2,kappa,detection:cattle_sightings.z,-0.0102206049566593,Juvenile,FALSE
+2,state:(Intercept),kappa,-0.00979632947428394,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z,kappa,-0.0691448778595736,Juvenile,FALSE
+2,state:null.jackal.abundance.z,kappa,0.0773327369166194,Juvenile,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.101887428458118,Juvenile,FALSE
+2,detection:(Intercept),kappa,-0.0151210757269347,Juvenile,FALSE
+2,detection:log_days_operational.z,kappa,0.0462936079724183,Juvenile,FALSE
+2,detection:cattle_sightings.z,kappa,-0.0102206049566593,Juvenile,FALSE
+2,kappa,kappa,1,Juvenile,FALSE
+3,state:(Intercept),state:(Intercept),1,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,state:(Intercept),0.0428534081034003,Juvenile,FALSE
+3,state:null.jackal.abundance.z,state:(Intercept),-0.01047383372703,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.138337100275415,Juvenile,FALSE
+3,detection:(Intercept),state:(Intercept),-0.915507300317327,Juvenile,TRUE
+3,detection:log_days_operational.z,state:(Intercept),-0.0200891680094909,Juvenile,FALSE
+3,detection:cattle_sightings.z,state:(Intercept),-0.00212222056085337,Juvenile,FALSE
+3,kappa,state:(Intercept),-0.0681574651996032,Juvenile,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z,0.0428534081034003,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Juvenile,FALSE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.0412309625484744,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.34224997713227,Juvenile,TRUE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.03563571149665,Juvenile,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.010996760886735,Juvenile,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0477334311055145,Juvenile,FALSE
+3,kappa,state:Null.Wolf.Abundance.z,-0.0767050739336256,Juvenile,FALSE
+3,state:(Intercept),state:null.jackal.abundance.z,-0.01047383372703,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.0412309625484744,Juvenile,FALSE
+3,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.305342838808985,Juvenile,TRUE
+3,detection:(Intercept),state:null.jackal.abundance.z,0.0325169752378561,Juvenile,FALSE
+3,detection:log_days_operational.z,state:null.jackal.abundance.z,-0.00352985274863986,Juvenile,FALSE
+3,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.0146199190176072,Juvenile,FALSE
+3,kappa,state:null.jackal.abundance.z,0.125564447903974,Juvenile,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.138337100275415,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.34224997713227,Juvenile,TRUE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.305342838808985,Juvenile,TRUE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Juvenile,FALSE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0906712790023334,Juvenile,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.000577667140464209,Juvenile,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0662908516562439,Juvenile,FALSE
+3,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.150958537425177,Juvenile,FALSE
+3,state:(Intercept),detection:(Intercept),-0.915507300317327,Juvenile,TRUE
+3,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.03563571149665,Juvenile,FALSE
+3,state:null.jackal.abundance.z,detection:(Intercept),0.0325169752378561,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0906712790023334,Juvenile,FALSE
+3,detection:(Intercept),detection:(Intercept),1,Juvenile,FALSE
+3,detection:log_days_operational.z,detection:(Intercept),-0.00262654922143804,Juvenile,FALSE
+3,detection:cattle_sightings.z,detection:(Intercept),-0.011786546932176,Juvenile,FALSE
+3,kappa,detection:(Intercept),0.0362735931897978,Juvenile,FALSE
+3,state:(Intercept),detection:log_days_operational.z,-0.0200891680094909,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.010996760886735,Juvenile,FALSE
+3,state:null.jackal.abundance.z,detection:log_days_operational.z,-0.00352985274863986,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.000577667140464209,Juvenile,FALSE
+3,detection:(Intercept),detection:log_days_operational.z,-0.00262654922143804,Juvenile,FALSE
+3,detection:log_days_operational.z,detection:log_days_operational.z,1,Juvenile,FALSE
+3,detection:cattle_sightings.z,detection:log_days_operational.z,0.105949133911899,Juvenile,FALSE
+3,kappa,detection:log_days_operational.z,-0.0171910075758173,Juvenile,FALSE
+3,state:(Intercept),detection:cattle_sightings.z,-0.00212222056085337,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0477334311055145,Juvenile,FALSE
+3,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0146199190176072,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0662908516562439,Juvenile,FALSE
+3,detection:(Intercept),detection:cattle_sightings.z,-0.011786546932176,Juvenile,FALSE
+3,detection:log_days_operational.z,detection:cattle_sightings.z,0.105949133911899,Juvenile,FALSE
+3,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Juvenile,FALSE
+3,kappa,detection:cattle_sightings.z,-0.0169570028940558,Juvenile,FALSE
+3,state:(Intercept),kappa,-0.0681574651996032,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z,kappa,-0.0767050739336256,Juvenile,FALSE
+3,state:null.jackal.abundance.z,kappa,0.125564447903974,Juvenile,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.150958537425177,Juvenile,FALSE
+3,detection:(Intercept),kappa,0.0362735931897978,Juvenile,FALSE
+3,detection:log_days_operational.z,kappa,-0.0171910075758173,Juvenile,FALSE
+3,detection:cattle_sightings.z,kappa,-0.0169570028940558,Juvenile,FALSE
+3,kappa,kappa,1,Juvenile,FALSE
+0,state:(Intercept),state:(Intercept),1,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,state:(Intercept),0.0527155097599678,Adult female,FALSE
+0,state:null.jackal.abundance.z,state:(Intercept),0.0472501702559938,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0955276637217369,Adult female,FALSE
+0,detection:(Intercept),state:(Intercept),-0.909745939708602,Adult female,TRUE
+0,detection:log_days_operational.z,state:(Intercept),-0.0471517607852422,Adult female,FALSE
+0,detection:cattle_sightings.z,state:(Intercept),-0.0027925547891454,Adult female,FALSE
+0,kappa,state:(Intercept),-0.0321657718204717,Adult female,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z,0.0527155097599678,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult female,FALSE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.267142359994934,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.427275211733433,Adult female,TRUE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.0213497490435536,Adult female,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.000771497155225457,Adult female,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0180198119678122,Adult female,FALSE
+0,kappa,state:Null.Wolf.Abundance.z,-0.0117874761545611,Adult female,FALSE
+0,state:(Intercept),state:null.jackal.abundance.z,0.0472501702559938,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.267142359994934,Adult female,FALSE
+0,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,0.230181557324387,Adult female,FALSE
+0,detection:(Intercept),state:null.jackal.abundance.z,-0.0100866289748453,Adult female,FALSE
+0,detection:log_days_operational.z,state:null.jackal.abundance.z,-0.0038068887939321,Adult female,FALSE
+0,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.00884404442586853,Adult female,FALSE
+0,kappa,state:null.jackal.abundance.z,0.00684841554750471,Adult female,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0955276637217369,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.427275211733433,Adult female,TRUE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.230181557324387,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult female,FALSE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0110122788065044,Adult female,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0136320453177914,Adult female,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0353278700038354,Adult female,FALSE
+0,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.012800357444282,Adult female,FALSE
+0,state:(Intercept),detection:(Intercept),-0.909745939708602,Adult female,TRUE
+0,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.0213497490435536,Adult female,FALSE
+0,state:null.jackal.abundance.z,detection:(Intercept),-0.0100866289748453,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0110122788065044,Adult female,FALSE
+0,detection:(Intercept),detection:(Intercept),1,Adult female,FALSE
+0,detection:log_days_operational.z,detection:(Intercept),0.0307974924635478,Adult female,FALSE
+0,detection:cattle_sightings.z,detection:(Intercept),0.00504333541167367,Adult female,FALSE
+0,kappa,detection:(Intercept),0.0152295703848272,Adult female,FALSE
+0,state:(Intercept),detection:log_days_operational.z,-0.0471517607852422,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.000771497155225457,Adult female,FALSE
+0,state:null.jackal.abundance.z,detection:log_days_operational.z,-0.0038068887939321,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.0136320453177914,Adult female,FALSE
+0,detection:(Intercept),detection:log_days_operational.z,0.0307974924635478,Adult female,FALSE
+0,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult female,FALSE
+0,detection:cattle_sightings.z,detection:log_days_operational.z,-0.008702035023343,Adult female,FALSE
+0,kappa,detection:log_days_operational.z,-0.000235849945382124,Adult female,FALSE
+0,state:(Intercept),detection:cattle_sightings.z,-0.0027925547891454,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0180198119678122,Adult female,FALSE
+0,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.00884404442586853,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0353278700038354,Adult female,FALSE
+0,detection:(Intercept),detection:cattle_sightings.z,0.00504333541167367,Adult female,FALSE
+0,detection:log_days_operational.z,detection:cattle_sightings.z,-0.008702035023343,Adult female,FALSE
+0,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult female,FALSE
+0,kappa,detection:cattle_sightings.z,0.00150364319595939,Adult female,FALSE
+0,state:(Intercept),kappa,-0.0321657718204717,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z,kappa,-0.0117874761545611,Adult female,FALSE
+0,state:null.jackal.abundance.z,kappa,0.00684841554750471,Adult female,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.012800357444282,Adult female,FALSE
+0,detection:(Intercept),kappa,0.0152295703848272,Adult female,FALSE
+0,detection:log_days_operational.z,kappa,-0.000235849945382124,Adult female,FALSE
+0,detection:cattle_sightings.z,kappa,0.00150364319595939,Adult female,FALSE
+0,kappa,kappa,1,Adult female,FALSE
+1,state:(Intercept),state:(Intercept),1,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,state:(Intercept),0.0544004736816707,Adult female,FALSE
+1,state:null.jackal.abundance.z,state:(Intercept),0.0678983165951963,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.148518693004541,Adult female,FALSE
+1,detection:(Intercept),state:(Intercept),-0.70839409476048,Adult female,TRUE
+1,detection:log_days_operational.z,state:(Intercept),-0.0268634171830225,Adult female,FALSE
+1,detection:cattle_sightings.z,state:(Intercept),0.0436510791870161,Adult female,FALSE
+1,kappa,state:(Intercept),-0.0597842251184978,Adult female,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z,0.0544004736816707,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult female,FALSE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.284988331745729,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.429285012365509,Adult female,TRUE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.00147663275595849,Adult female,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.0275504389650399,Adult female,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0316205145852529,Adult female,FALSE
+1,kappa,state:Null.Wolf.Abundance.z,-0.000105865964801697,Adult female,FALSE
+1,state:(Intercept),state:null.jackal.abundance.z,0.0678983165951963,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.284988331745729,Adult female,FALSE
+1,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,0.221283306936165,Adult female,FALSE
+1,detection:(Intercept),state:null.jackal.abundance.z,0.0014763049213915,Adult female,FALSE
+1,detection:log_days_operational.z,state:null.jackal.abundance.z,0.0198266943634618,Adult female,FALSE
+1,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.0210911560271726,Adult female,FALSE
+1,kappa,state:null.jackal.abundance.z,0.00251768975098142,Adult female,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.148518693004541,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.429285012365509,Adult female,TRUE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.221283306936165,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult female,FALSE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00869573371976627,Adult female,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0221057693572062,Adult female,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0542522190857015,Adult female,FALSE
+1,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0103909782038454,Adult female,FALSE
+1,state:(Intercept),detection:(Intercept),-0.70839409476048,Adult female,TRUE
+1,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.00147663275595849,Adult female,FALSE
+1,state:null.jackal.abundance.z,detection:(Intercept),0.0014763049213915,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.00869573371976627,Adult female,FALSE
+1,detection:(Intercept),detection:(Intercept),1,Adult female,FALSE
+1,detection:log_days_operational.z,detection:(Intercept),-0.0188219617902162,Adult female,FALSE
+1,detection:cattle_sightings.z,detection:(Intercept),-0.0503221485337759,Adult female,FALSE
+1,kappa,detection:(Intercept),0.0402109585905311,Adult female,FALSE
+1,state:(Intercept),detection:log_days_operational.z,-0.0268634171830225,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.0275504389650399,Adult female,FALSE
+1,state:null.jackal.abundance.z,detection:log_days_operational.z,0.0198266943634618,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.0221057693572062,Adult female,FALSE
+1,detection:(Intercept),detection:log_days_operational.z,-0.0188219617902162,Adult female,FALSE
+1,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult female,FALSE
+1,detection:cattle_sightings.z,detection:log_days_operational.z,-0.0156355234795511,Adult female,FALSE
+1,kappa,detection:log_days_operational.z,0.00724829425362569,Adult female,FALSE
+1,state:(Intercept),detection:cattle_sightings.z,0.0436510791870161,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0316205145852529,Adult female,FALSE
+1,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0210911560271726,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0542522190857015,Adult female,FALSE
+1,detection:(Intercept),detection:cattle_sightings.z,-0.0503221485337759,Adult female,FALSE
+1,detection:log_days_operational.z,detection:cattle_sightings.z,-0.0156355234795511,Adult female,FALSE
+1,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult female,FALSE
+1,kappa,detection:cattle_sightings.z,-0.00844037341503171,Adult female,FALSE
+1,state:(Intercept),kappa,-0.0597842251184978,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z,kappa,-0.000105865964801697,Adult female,FALSE
+1,state:null.jackal.abundance.z,kappa,0.00251768975098142,Adult female,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.0103909782038454,Adult female,FALSE
+1,detection:(Intercept),kappa,0.0402109585905311,Adult female,FALSE
+1,detection:log_days_operational.z,kappa,0.00724829425362569,Adult female,FALSE
+1,detection:cattle_sightings.z,kappa,-0.00844037341503171,Adult female,FALSE
+1,kappa,kappa,1,Adult female,FALSE
+2,state:(Intercept),state:(Intercept),1,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,state:(Intercept),0.04458878174683,Adult female,FALSE
+2,state:null.jackal.abundance.z,state:(Intercept),0.0262457008523749,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.102047605112317,Adult female,FALSE
+2,detection:(Intercept),state:(Intercept),-0.86986788714889,Adult female,TRUE
+2,detection:log_days_operational.z,state:(Intercept),-0.0245396219941881,Adult female,FALSE
+2,detection:cattle_sightings.z,state:(Intercept),0.066854110319746,Adult female,FALSE
+2,kappa,state:(Intercept),-0.078309997003671,Adult female,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z,0.04458878174683,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult female,FALSE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.246168128133236,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.443981909958228,Adult female,TRUE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.00715758757489154,Adult female,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.00955627145821259,Adult female,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,0.0103482526052684,Adult female,FALSE
+2,kappa,state:Null.Wolf.Abundance.z,-0.0105307334723653,Adult female,FALSE
+2,state:(Intercept),state:null.jackal.abundance.z,0.0262457008523749,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.246168128133236,Adult female,FALSE
+2,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,0.217833973933891,Adult female,FALSE
+2,detection:(Intercept),state:null.jackal.abundance.z,0.0171482318505177,Adult female,FALSE
+2,detection:log_days_operational.z,state:null.jackal.abundance.z,-0.00555988769747577,Adult female,FALSE
+2,detection:cattle_sightings.z,state:null.jackal.abundance.z,-0.00683071219681309,Adult female,FALSE
+2,kappa,state:null.jackal.abundance.z,0.0108539859932701,Adult female,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.102047605112317,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.443981909958228,Adult female,TRUE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.217833973933891,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult female,FALSE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0015727192378297,Adult female,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0218486025816628,Adult female,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00732098076139251,Adult female,FALSE
+2,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00488178731300031,Adult female,FALSE
+2,state:(Intercept),detection:(Intercept),-0.86986788714889,Adult female,TRUE
+2,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.00715758757489154,Adult female,FALSE
+2,state:null.jackal.abundance.z,detection:(Intercept),0.0171482318505177,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),0.0015727192378297,Adult female,FALSE
+2,detection:(Intercept),detection:(Intercept),1,Adult female,FALSE
+2,detection:log_days_operational.z,detection:(Intercept),0.00887093161998517,Adult female,FALSE
+2,detection:cattle_sightings.z,detection:(Intercept),-0.0673669847161313,Adult female,FALSE
+2,kappa,detection:(Intercept),0.0629222109966264,Adult female,FALSE
+2,state:(Intercept),detection:log_days_operational.z,-0.0245396219941881,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.00955627145821259,Adult female,FALSE
+2,state:null.jackal.abundance.z,detection:log_days_operational.z,-0.00555988769747577,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.0218486025816628,Adult female,FALSE
+2,detection:(Intercept),detection:log_days_operational.z,0.00887093161998517,Adult female,FALSE
+2,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult female,FALSE
+2,detection:cattle_sightings.z,detection:log_days_operational.z,-0.0204852801945693,Adult female,FALSE
+2,kappa,detection:log_days_operational.z,-0.0026994833218388,Adult female,FALSE
+2,state:(Intercept),detection:cattle_sightings.z,0.066854110319746,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,0.0103482526052684,Adult female,FALSE
+2,state:null.jackal.abundance.z,detection:cattle_sightings.z,-0.00683071219681309,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.00732098076139251,Adult female,FALSE
+2,detection:(Intercept),detection:cattle_sightings.z,-0.0673669847161313,Adult female,FALSE
+2,detection:log_days_operational.z,detection:cattle_sightings.z,-0.0204852801945693,Adult female,FALSE
+2,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult female,FALSE
+2,kappa,detection:cattle_sightings.z,0.00521127382626052,Adult female,FALSE
+2,state:(Intercept),kappa,-0.078309997003671,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z,kappa,-0.0105307334723653,Adult female,FALSE
+2,state:null.jackal.abundance.z,kappa,0.0108539859932701,Adult female,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.00488178731300031,Adult female,FALSE
+2,detection:(Intercept),kappa,0.0629222109966264,Adult female,FALSE
+2,detection:log_days_operational.z,kappa,-0.0026994833218388,Adult female,FALSE
+2,detection:cattle_sightings.z,kappa,0.00521127382626052,Adult female,FALSE
+2,kappa,kappa,1,Adult female,FALSE
+3,state:(Intercept),state:(Intercept),1,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,state:(Intercept),0.03049323635287,Adult female,FALSE
+3,state:null.jackal.abundance.z,state:(Intercept),0.0641179183407412,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0831252198463829,Adult female,FALSE
+3,detection:(Intercept),state:(Intercept),-0.870540905330914,Adult female,TRUE
+3,detection:log_days_operational.z,state:(Intercept),-0.0359502254469382,Adult female,FALSE
+3,detection:cattle_sightings.z,state:(Intercept),-0.0377344426456581,Adult female,FALSE
+3,kappa,state:(Intercept),-0.0345489379028904,Adult female,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z,0.03049323635287,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult female,FALSE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.26969435153283,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.406713269209712,Adult female,TRUE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z,0.0137086619364034,Adult female,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,-0.0124143907910045,Adult female,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0297356735562199,Adult female,FALSE
+3,kappa,state:Null.Wolf.Abundance.z,-0.0270845479847527,Adult female,FALSE
+3,state:(Intercept),state:null.jackal.abundance.z,0.0641179183407412,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.26969435153283,Adult female,FALSE
+3,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,0.250616904742237,Adult female,FALSE
+3,detection:(Intercept),state:null.jackal.abundance.z,-0.0205504671722347,Adult female,FALSE
+3,detection:log_days_operational.z,state:null.jackal.abundance.z,-0.0241395644754986,Adult female,FALSE
+3,detection:cattle_sightings.z,state:null.jackal.abundance.z,0.00222785874207445,Adult female,FALSE
+3,kappa,state:null.jackal.abundance.z,0.00690008773335855,Adult female,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0831252198463829,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.406713269209712,Adult female,TRUE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.250616904742237,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult female,FALSE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0209001567122556,Adult female,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0389306830210364,Adult female,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0418706270860452,Adult female,FALSE
+3,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0244094406038965,Adult female,FALSE
+3,state:(Intercept),detection:(Intercept),-0.870540905330914,Adult female,TRUE
+3,state:Null.Wolf.Abundance.z,detection:(Intercept),0.0137086619364034,Adult female,FALSE
+3,state:null.jackal.abundance.z,detection:(Intercept),-0.0205504671722347,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),0.0209001567122556,Adult female,FALSE
+3,detection:(Intercept),detection:(Intercept),1,Adult female,FALSE
+3,detection:log_days_operational.z,detection:(Intercept),0.01554230248028,Adult female,FALSE
+3,detection:cattle_sightings.z,detection:(Intercept),0.0361821557204491,Adult female,FALSE
+3,kappa,detection:(Intercept),0.0158601633341309,Adult female,FALSE
+3,state:(Intercept),detection:log_days_operational.z,-0.0359502254469382,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,-0.0124143907910045,Adult female,FALSE
+3,state:null.jackal.abundance.z,detection:log_days_operational.z,-0.0241395644754986,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.0389306830210364,Adult female,FALSE
+3,detection:(Intercept),detection:log_days_operational.z,0.01554230248028,Adult female,FALSE
+3,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult female,FALSE
+3,detection:cattle_sightings.z,detection:log_days_operational.z,0.00589705870355304,Adult female,FALSE
+3,kappa,detection:log_days_operational.z,-0.00391403058869261,Adult female,FALSE
+3,state:(Intercept),detection:cattle_sightings.z,-0.0377344426456581,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0297356735562199,Adult female,FALSE
+3,state:null.jackal.abundance.z,detection:cattle_sightings.z,0.00222785874207445,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0418706270860452,Adult female,FALSE
+3,detection:(Intercept),detection:cattle_sightings.z,0.0361821557204491,Adult female,FALSE
+3,detection:log_days_operational.z,detection:cattle_sightings.z,0.00589705870355304,Adult female,FALSE
+3,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult female,FALSE
+3,kappa,detection:cattle_sightings.z,0.00946863419781221,Adult female,FALSE
+3,state:(Intercept),kappa,-0.0345489379028904,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z,kappa,-0.0270845479847527,Adult female,FALSE
+3,state:null.jackal.abundance.z,kappa,0.00690008773335855,Adult female,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.0244094406038965,Adult female,FALSE
+3,detection:(Intercept),kappa,0.0158601633341309,Adult female,FALSE
+3,detection:log_days_operational.z,kappa,-0.00391403058869261,Adult female,FALSE
+3,detection:cattle_sightings.z,kappa,0.00946863419781221,Adult female,FALSE
+3,kappa,kappa,1,Adult female,FALSE
+0,state:(Intercept),state:(Intercept),1,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,state:(Intercept),0.0310543730490718,Adult male,FALSE
+0,state:null.jackal.abundance.z,state:(Intercept),0.0151447231187707,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0924833766833365,Adult male,FALSE
+0,detection:(Intercept),state:(Intercept),-0.91547610901001,Adult male,TRUE
+0,detection:log_days_operational.z,state:(Intercept),-0.00959807607612588,Adult male,FALSE
+0,detection:cattle_sightings.z,state:(Intercept),-0.0647784987058959,Adult male,FALSE
+0,kappa,state:(Intercept),-0.0208940563571887,Adult male,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z,0.0310543730490718,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult male,FALSE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.189120961774595,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.352778888618933,Adult male,TRUE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.00639718259291335,Adult male,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.00197521915787452,Adult male,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.00999312718852759,Adult male,FALSE
+0,kappa,state:Null.Wolf.Abundance.z,-0.0147607956504656,Adult male,FALSE
+0,state:(Intercept),state:null.jackal.abundance.z,0.0151447231187707,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.189120961774595,Adult male,FALSE
+0,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.0158249690115657,Adult male,FALSE
+0,detection:(Intercept),state:null.jackal.abundance.z,-0.00824595446601676,Adult male,FALSE
+0,detection:log_days_operational.z,state:null.jackal.abundance.z,0.00806706464211257,Adult male,FALSE
+0,detection:cattle_sightings.z,state:null.jackal.abundance.z,0.0289684714618303,Adult male,FALSE
+0,kappa,state:null.jackal.abundance.z,0.0257603494802069,Adult male,FALSE
+0,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0924833766833365,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.352778888618933,Adult male,TRUE
+0,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0158249690115657,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult male,FALSE
+0,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0134638518912216,Adult male,FALSE
+0,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0102677469780038,Adult male,FALSE
+0,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0434724329203415,Adult male,FALSE
+0,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0173568974250909,Adult male,FALSE
+0,state:(Intercept),detection:(Intercept),-0.91547610901001,Adult male,TRUE
+0,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.00639718259291335,Adult male,FALSE
+0,state:null.jackal.abundance.z,detection:(Intercept),-0.00824595446601676,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0134638518912216,Adult male,FALSE
+0,detection:(Intercept),detection:(Intercept),1,Adult male,FALSE
+0,detection:log_days_operational.z,detection:(Intercept),0.00262521224391856,Adult male,FALSE
+0,detection:cattle_sightings.z,detection:(Intercept),0.0651771178707008,Adult male,FALSE
+0,kappa,detection:(Intercept),0.00486079431511679,Adult male,FALSE
+0,state:(Intercept),detection:log_days_operational.z,-0.00959807607612588,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.00197521915787452,Adult male,FALSE
+0,state:null.jackal.abundance.z,detection:log_days_operational.z,0.00806706464211257,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.0102677469780038,Adult male,FALSE
+0,detection:(Intercept),detection:log_days_operational.z,0.00262521224391856,Adult male,FALSE
+0,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult male,FALSE
+0,detection:cattle_sightings.z,detection:log_days_operational.z,0.00562219051921389,Adult male,FALSE
+0,kappa,detection:log_days_operational.z,0.0052838703951557,Adult male,FALSE
+0,state:(Intercept),detection:cattle_sightings.z,-0.0647784987058959,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.00999312718852759,Adult male,FALSE
+0,state:null.jackal.abundance.z,detection:cattle_sightings.z,0.0289684714618303,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0434724329203415,Adult male,FALSE
+0,detection:(Intercept),detection:cattle_sightings.z,0.0651771178707008,Adult male,FALSE
+0,detection:log_days_operational.z,detection:cattle_sightings.z,0.00562219051921389,Adult male,FALSE
+0,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult male,FALSE
+0,kappa,detection:cattle_sightings.z,0.0122658862316182,Adult male,FALSE
+0,state:(Intercept),kappa,-0.0208940563571887,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z,kappa,-0.0147607956504656,Adult male,FALSE
+0,state:null.jackal.abundance.z,kappa,0.0257603494802069,Adult male,FALSE
+0,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.0173568974250909,Adult male,FALSE
+0,detection:(Intercept),kappa,0.00486079431511679,Adult male,FALSE
+0,detection:log_days_operational.z,kappa,0.0052838703951557,Adult male,FALSE
+0,detection:cattle_sightings.z,kappa,0.0122658862316182,Adult male,FALSE
+0,kappa,kappa,1,Adult male,FALSE
+1,state:(Intercept),state:(Intercept),1,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,state:(Intercept),0.0402378918323986,Adult male,FALSE
+1,state:null.jackal.abundance.z,state:(Intercept),0.0152566413473516,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.121816817972719,Adult male,FALSE
+1,detection:(Intercept),state:(Intercept),-0.905885469789297,Adult male,TRUE
+1,detection:log_days_operational.z,state:(Intercept),-0.00108315286614928,Adult male,FALSE
+1,detection:cattle_sightings.z,state:(Intercept),-0.03489450756162,Adult male,FALSE
+1,kappa,state:(Intercept),-0.0244571966471221,Adult male,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z,0.0402378918323986,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult male,FALSE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.178055704276109,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.341954352780755,Adult male,TRUE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.0129190417481806,Adult male,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.00318028309158611,Adult male,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.00930155626873868,Adult male,FALSE
+1,kappa,state:Null.Wolf.Abundance.z,-0.000277440274694969,Adult male,FALSE
+1,state:(Intercept),state:null.jackal.abundance.z,0.0152566413473516,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.178055704276109,Adult male,FALSE
+1,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.00511601749284401,Adult male,FALSE
+1,detection:(Intercept),state:null.jackal.abundance.z,-0.00182032395400126,Adult male,FALSE
+1,detection:log_days_operational.z,state:null.jackal.abundance.z,0.0124272258003832,Adult male,FALSE
+1,detection:cattle_sightings.z,state:null.jackal.abundance.z,0.0356424626210801,Adult male,FALSE
+1,kappa,state:null.jackal.abundance.z,0.0303872880753603,Adult male,FALSE
+1,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.121816817972719,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.341954352780755,Adult male,TRUE
+1,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00511601749284401,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult male,FALSE
+1,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0381746289524583,Adult male,FALSE
+1,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0374047402334534,Adult male,FALSE
+1,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0428681308950866,Adult male,FALSE
+1,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.000892097292923448,Adult male,FALSE
+1,state:(Intercept),detection:(Intercept),-0.905885469789297,Adult male,TRUE
+1,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.0129190417481806,Adult male,FALSE
+1,state:null.jackal.abundance.z,detection:(Intercept),-0.00182032395400126,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0381746289524583,Adult male,FALSE
+1,detection:(Intercept),detection:(Intercept),1,Adult male,FALSE
+1,detection:log_days_operational.z,detection:(Intercept),-0.00301985413768681,Adult male,FALSE
+1,detection:cattle_sightings.z,detection:(Intercept),0.0328640692909546,Adult male,FALSE
+1,kappa,detection:(Intercept),0.00392125921719433,Adult male,FALSE
+1,state:(Intercept),detection:log_days_operational.z,-0.00108315286614928,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.00318028309158611,Adult male,FALSE
+1,state:null.jackal.abundance.z,detection:log_days_operational.z,0.0124272258003832,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.0374047402334534,Adult male,FALSE
+1,detection:(Intercept),detection:log_days_operational.z,-0.00301985413768681,Adult male,FALSE
+1,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult male,FALSE
+1,detection:cattle_sightings.z,detection:log_days_operational.z,0.0173843586273323,Adult male,FALSE
+1,kappa,detection:log_days_operational.z,-0.0017215040183284,Adult male,FALSE
+1,state:(Intercept),detection:cattle_sightings.z,-0.03489450756162,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.00930155626873868,Adult male,FALSE
+1,state:null.jackal.abundance.z,detection:cattle_sightings.z,0.0356424626210801,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0428681308950866,Adult male,FALSE
+1,detection:(Intercept),detection:cattle_sightings.z,0.0328640692909546,Adult male,FALSE
+1,detection:log_days_operational.z,detection:cattle_sightings.z,0.0173843586273323,Adult male,FALSE
+1,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult male,FALSE
+1,kappa,detection:cattle_sightings.z,0.0267885403284579,Adult male,FALSE
+1,state:(Intercept),kappa,-0.0244571966471221,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z,kappa,-0.000277440274694969,Adult male,FALSE
+1,state:null.jackal.abundance.z,kappa,0.0303872880753603,Adult male,FALSE
+1,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.000892097292923448,Adult male,FALSE
+1,detection:(Intercept),kappa,0.00392125921719433,Adult male,FALSE
+1,detection:log_days_operational.z,kappa,-0.0017215040183284,Adult male,FALSE
+1,detection:cattle_sightings.z,kappa,0.0267885403284579,Adult male,FALSE
+1,kappa,kappa,1,Adult male,FALSE
+2,state:(Intercept),state:(Intercept),1,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,state:(Intercept),0.0150476549253271,Adult male,FALSE
+2,state:null.jackal.abundance.z,state:(Intercept),0.0209766493768334,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.0661661724914249,Adult male,FALSE
+2,detection:(Intercept),state:(Intercept),-0.946752640551287,Adult male,TRUE
+2,detection:log_days_operational.z,state:(Intercept),-0.0093664854799908,Adult male,FALSE
+2,detection:cattle_sightings.z,state:(Intercept),-0.0841958958940426,Adult male,FALSE
+2,kappa,state:(Intercept),-0.00255025330120184,Adult male,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z,0.0150476549253271,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult male,FALSE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.181619821621092,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.358273044265258,Adult male,TRUE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z,0.00166424957140859,Adult male,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.000164784894526784,Adult male,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.0119065318893596,Adult male,FALSE
+2,kappa,state:Null.Wolf.Abundance.z,-0.0361278979729973,Adult male,FALSE
+2,state:(Intercept),state:null.jackal.abundance.z,0.0209766493768334,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.181619821621092,Adult male,FALSE
+2,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.0138728020076932,Adult male,FALSE
+2,detection:(Intercept),state:null.jackal.abundance.z,-0.0178403211773947,Adult male,FALSE
+2,detection:log_days_operational.z,state:null.jackal.abundance.z,0.019314385499329,Adult male,FALSE
+2,detection:cattle_sightings.z,state:null.jackal.abundance.z,0.00808829470978539,Adult male,FALSE
+2,kappa,state:null.jackal.abundance.z,0.0212563378909574,Adult male,FALSE
+2,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.0661661724914249,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.358273044265258,Adult male,TRUE
+2,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0138728020076932,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult male,FALSE
+2,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0101279293656307,Adult male,FALSE
+2,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.00604236823978526,Adult male,FALSE
+2,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.030192333759199,Adult male,FALSE
+2,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.00573624669200808,Adult male,FALSE
+2,state:(Intercept),detection:(Intercept),-0.946752640551287,Adult male,TRUE
+2,state:Null.Wolf.Abundance.z,detection:(Intercept),0.00166424957140859,Adult male,FALSE
+2,state:null.jackal.abundance.z,detection:(Intercept),-0.0178403211773947,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0101279293656307,Adult male,FALSE
+2,detection:(Intercept),detection:(Intercept),1,Adult male,FALSE
+2,detection:log_days_operational.z,detection:(Intercept),-0.00172816202292437,Adult male,FALSE
+2,detection:cattle_sightings.z,detection:(Intercept),0.0832860677565135,Adult male,FALSE
+2,kappa,detection:(Intercept),-0.00630756857945706,Adult male,FALSE
+2,state:(Intercept),detection:log_days_operational.z,-0.0093664854799908,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.000164784894526784,Adult male,FALSE
+2,state:null.jackal.abundance.z,detection:log_days_operational.z,0.019314385499329,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,0.00604236823978526,Adult male,FALSE
+2,detection:(Intercept),detection:log_days_operational.z,-0.00172816202292437,Adult male,FALSE
+2,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult male,FALSE
+2,detection:cattle_sightings.z,detection:log_days_operational.z,0.00419902376920815,Adult male,FALSE
+2,kappa,detection:log_days_operational.z,-0.0075976482470197,Adult male,FALSE
+2,state:(Intercept),detection:cattle_sightings.z,-0.0841958958940426,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.0119065318893596,Adult male,FALSE
+2,state:null.jackal.abundance.z,detection:cattle_sightings.z,0.00808829470978539,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.030192333759199,Adult male,FALSE
+2,detection:(Intercept),detection:cattle_sightings.z,0.0832860677565135,Adult male,FALSE
+2,detection:log_days_operational.z,detection:cattle_sightings.z,0.00419902376920815,Adult male,FALSE
+2,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult male,FALSE
+2,kappa,detection:cattle_sightings.z,0.0156308300560578,Adult male,FALSE
+2,state:(Intercept),kappa,-0.00255025330120184,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z,kappa,-0.0361278979729973,Adult male,FALSE
+2,state:null.jackal.abundance.z,kappa,0.0212563378909574,Adult male,FALSE
+2,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.00573624669200808,Adult male,FALSE
+2,detection:(Intercept),kappa,-0.00630756857945706,Adult male,FALSE
+2,detection:log_days_operational.z,kappa,-0.0075976482470197,Adult male,FALSE
+2,detection:cattle_sightings.z,kappa,0.0156308300560578,Adult male,FALSE
+2,kappa,kappa,1,Adult male,FALSE
+3,state:(Intercept),state:(Intercept),1,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,state:(Intercept),0.0559543692334471,Adult male,FALSE
+3,state:null.jackal.abundance.z,state:(Intercept),0.0125277179998541,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:(Intercept),0.14196832938069,Adult male,FALSE
+3,detection:(Intercept),state:(Intercept),-0.755323626669046,Adult male,TRUE
+3,detection:log_days_operational.z,state:(Intercept),-0.00660752180640017,Adult male,FALSE
+3,detection:cattle_sightings.z,state:(Intercept),-0.0370119757188732,Adult male,FALSE
+3,kappa,state:(Intercept),-0.0473415143415744,Adult male,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z,0.0559543692334471,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z,1,Adult male,FALSE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.207058861181535,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z,0.359638373323391,Adult male,TRUE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z,-0.0136443482129726,Adult male,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z,0.0026008594955466,Adult male,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z,-0.00761402305739048,Adult male,FALSE
+3,kappa,state:Null.Wolf.Abundance.z,-0.00847903221771307,Adult male,FALSE
+3,state:(Intercept),state:null.jackal.abundance.z,0.0125277179998541,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,state:null.jackal.abundance.z,0.207058861181535,Adult male,FALSE
+3,state:null.jackal.abundance.z,state:null.jackal.abundance.z,1,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:null.jackal.abundance.z,-0.0276156918954199,Adult male,FALSE
+3,detection:(Intercept),state:null.jackal.abundance.z,-0.00642420303028396,Adult male,FALSE
+3,detection:log_days_operational.z,state:null.jackal.abundance.z,-0.00766859889401682,Adult male,FALSE
+3,detection:cattle_sightings.z,state:null.jackal.abundance.z,0.0434490710199366,Adult male,FALSE
+3,kappa,state:null.jackal.abundance.z,0.0244585635947855,Adult male,FALSE
+3,state:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.14196832938069,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,0.359638373323391,Adult male,TRUE
+3,state:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0276156918954199,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,1,Adult male,FALSE
+3,detection:(Intercept),state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0012172955828555,Adult male,FALSE
+3,detection:log_days_operational.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0134215367087514,Adult male,FALSE
+3,detection:cattle_sightings.z,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0596310052469891,Adult male,FALSE
+3,kappa,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,-0.0448344561880623,Adult male,FALSE
+3,state:(Intercept),detection:(Intercept),-0.755323626669046,Adult male,TRUE
+3,state:Null.Wolf.Abundance.z,detection:(Intercept),-0.0136443482129726,Adult male,FALSE
+3,state:null.jackal.abundance.z,detection:(Intercept),-0.00642420303028396,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:(Intercept),-0.0012172955828555,Adult male,FALSE
+3,detection:(Intercept),detection:(Intercept),1,Adult male,FALSE
+3,detection:log_days_operational.z,detection:(Intercept),-0.00059933277662076,Adult male,FALSE
+3,detection:cattle_sightings.z,detection:(Intercept),0.0401621929663432,Adult male,FALSE
+3,kappa,detection:(Intercept),0.0214848929436949,Adult male,FALSE
+3,state:(Intercept),detection:log_days_operational.z,-0.00660752180640017,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,detection:log_days_operational.z,0.0026008594955466,Adult male,FALSE
+3,state:null.jackal.abundance.z,detection:log_days_operational.z,-0.00766859889401682,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:log_days_operational.z,-0.0134215367087514,Adult male,FALSE
+3,detection:(Intercept),detection:log_days_operational.z,-0.00059933277662076,Adult male,FALSE
+3,detection:log_days_operational.z,detection:log_days_operational.z,1,Adult male,FALSE
+3,detection:cattle_sightings.z,detection:log_days_operational.z,-0.00738682097359985,Adult male,FALSE
+3,kappa,detection:log_days_operational.z,0.0244457259486044,Adult male,FALSE
+3,state:(Intercept),detection:cattle_sightings.z,-0.0370119757188732,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,detection:cattle_sightings.z,-0.00761402305739048,Adult male,FALSE
+3,state:null.jackal.abundance.z,detection:cattle_sightings.z,0.0434490710199366,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,detection:cattle_sightings.z,-0.0596310052469891,Adult male,FALSE
+3,detection:(Intercept),detection:cattle_sightings.z,0.0401621929663432,Adult male,FALSE
+3,detection:log_days_operational.z,detection:cattle_sightings.z,-0.00738682097359985,Adult male,FALSE
+3,detection:cattle_sightings.z,detection:cattle_sightings.z,1,Adult male,FALSE
+3,kappa,detection:cattle_sightings.z,-0.00622179006375002,Adult male,FALSE
+3,state:(Intercept),kappa,-0.0473415143415744,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z,kappa,-0.00847903221771307,Adult male,FALSE
+3,state:null.jackal.abundance.z,kappa,0.0244585635947855,Adult male,FALSE
+3,state:Null.Wolf.Abundance.z:null.jackal.abundance.z,kappa,-0.0448344561880623,Adult male,FALSE
+3,detection:(Intercept),kappa,0.0214848929436949,Adult male,FALSE
+3,detection:log_days_operational.z,kappa,0.0244457259486044,Adult male,FALSE
+3,detection:cattle_sightings.z,kappa,-0.00622179006375002,Adult male,FALSE
+3,kappa,kappa,1,Adult male,FALSE

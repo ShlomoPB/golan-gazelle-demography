@@ -1,0 +1,8 @@
+configuration,observations,convergence,hessian_pd,max_fixed_gradient,aic,optimizer_message,warnings,numerical_fit_ok,outcome,cameras,polygons,failures,joint_gate_met
+additive,3688,0,TRUE,0.000567596125909953,1554.99334425981,relative convergence (4),"",TRUE,all_unresolved,53,12,206,FALSE
+day_night,3688,0,TRUE,0.00074797386637071,1557.36080339748,relative convergence (4),"",TRUE,all_unresolved,53,12,206,FALSE
+four_periods,3688,0,TRUE,0.000951683151238836,1552.10811892898,relative convergence (4),"",TRUE,all_unresolved,53,12,206,FALSE
+additive,3688,0,TRUE,0.00330704317833508,2589.84130935089,relative convergence (4),"",TRUE,any_unresolved,53,12,425,TRUE
+day_night,3688,0,TRUE,0.000549264452470277,2589.14419576906,relative convergence (4),"",TRUE,any_unresolved,53,12,425,TRUE
+joint_context,3688,0,TRUE,0.000674456333768836,2592.36158594125,relative convergence (4),"",TRUE,any_unresolved,53,12,425,TRUE
+four_periods,3688,0,TRUE,0.000609597165564857,2586.37233111159,relative convergence (4),"",TRUE,any_unresolved,53,12,425,TRUE

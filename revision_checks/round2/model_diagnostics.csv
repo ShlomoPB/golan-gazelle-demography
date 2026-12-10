@@ -1,0 +1,16 @@
+analysis,demographic_class,specification,observations,cameras,polygons,convergence,hessian_pd,max_fixed_gradient,aic,optimizer_message,warnings,numerical_fit_ok,interpretable,min_hessian_eigenvalue,max_state_tail_above_K,function_evaluations
+Adult encounter counts,Adult female,archived,344,60,12,0,TRUE,0.000377567444835858,1568.77979058872,relative convergence (4),,TRUE,TRUE,,,
+Adult encounter counts,Adult female,count_rate,344,60,12,0,TRUE,0.000220885500664902,1572.70544628871,relative convergence (4),,TRUE,TRUE,,,
+Adult encounter counts,Adult female,day_frequency,344,60,12,0,TRUE,0.000553793230171351,1577.08177404907,relative convergence (4),,TRUE,TRUE,,,
+Adult encounter counts,Adult male,archived,344,60,12,0,TRUE,0.000704099122546431,1791.90442776617,relative convergence (4),,TRUE,TRUE,,,
+Adult encounter counts,Adult male,count_rate,344,60,12,0,TRUE,0.000458236996901951,1798.15803385416,relative convergence (4),,TRUE,TRUE,,,
+Adult encounter counts,Adult male,day_frequency,344,60,12,0,TRUE,0.000746311744620032,1801.46741494589,relative convergence (4),,TRUE,TRUE,,,
+Classification,all_unresolved,additive,3688,53,12,0,TRUE,0.000567596125909953,1554.99334425981,relative convergence (4),,TRUE,TRUE,,,
+Classification,all_unresolved,day_night,3688,53,12,0,TRUE,0.00074797386637071,1557.36080339748,relative convergence (4),,TRUE,TRUE,,,
+Classification,all_unresolved,four_periods,3688,53,12,0,TRUE,0.000951683151238836,1552.10811892898,relative convergence (4),,TRUE,TRUE,,,
+Classification,any_unresolved,additive,3688,53,12,0,TRUE,0.00330704317833508,2589.84130935089,relative convergence (4),,TRUE,TRUE,,,
+Classification,any_unresolved,day_night,3688,53,12,0,TRUE,0.000549264452470277,2589.14419576906,relative convergence (4),,TRUE,TRUE,,,
+Classification,any_unresolved,joint_context,3688,53,12,0,TRUE,0.000674456333768836,2592.36158594125,relative convergence (4),,TRUE,TRUE,,,
+Classification,any_unresolved,four_periods,3688,53,12,0,TRUE,0.000609597165564857,2586.37233111159,relative convergence (4),,TRUE,TRUE,,,
+Adult habitat-adjusted N-mixture,Adult female,K=1200,344,60,12,0,TRUE,0.0190271545506167,2310.94808783992,,,FALSE,FALSE,16.876411204609,0.139542960734333,64
+Adult habitat-adjusted N-mixture,Adult male,K=1200,344,60,12,0,TRUE,0.0475885139416759,2355.76628172519,,,FALSE,FALSE,22.1028019999117,0.188198187181228,58

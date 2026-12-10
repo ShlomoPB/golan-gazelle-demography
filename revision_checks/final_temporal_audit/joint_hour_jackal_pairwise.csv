@@ -1,0 +1,7 @@
+index,scope,predator_effect,term,EDF,reference_df,statistic,raw_P,valid_P,holm_P,omnibus_holm_pass
+hour_jackal,Juvenile - Adult female,Wolf x time,"s(demographic_class,Time):wolf_z",3.72773056739013,20,7.59578977658974,0.000467793604583044,0.000467793604583044,0.00140338081374913,FALSE
+hour_jackal,Juvenile - Adult female,Jackal x time,"s(demographic_class,Time):jackal_z",1.96080302229527,20,12.2258087784147,0.00116114808314516,0.00116114808314516,0.00348344424943547,TRUE
+hour_jackal,Juvenile - Adult male,Wolf x time,"s(demographic_class,Time):wolf_z",0.000323499531650936,20,0.000192710136201177,0.36331182713782,0.36331182713782,0.36331182713782,FALSE
+hour_jackal,Juvenile - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",1.74666023521788,20,8.17409011213943,0.0044318958228633,0.0044318958228633,0.00886379164572659,TRUE
+hour_jackal,Adult female - Adult male,Wolf x time,"s(demographic_class,Time):wolf_z",0.00369828992229501,20,0.00359320273291935,0.0115936102624047,0.0115936102624047,0.0231872205248094,FALSE
+hour_jackal,Adult female - Adult male,Jackal x time,"s(demographic_class,Time):jackal_z",1.03226482200106,20,1.59540987937859,0.00850374466467363,0.00850374466467363,0.00886379164572659,TRUE

@@ -1,0 +1,4 @@
+index,contrast,raw_sup_P,max_abs_difference,any_curve_band_excludes_zero,Holm_across_pairs
+archived,Juvenile - Adult female,0.00579884023195361,1.3813654016961,TRUE,0.0115976804639072
+archived,Juvenile - Adult male,0.0001999600079984,1.59597042118823,TRUE,0.000599880023995201
+archived,Adult female - Adult male,0.0399920015996801,0.568548689468973,TRUE,0.0399920015996801

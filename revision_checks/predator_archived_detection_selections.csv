@@ -1,0 +1,5 @@
+species,candidates,model,formula,AIC,delta,AICwt,Converge
+Wolf,20,wm10,~Path.Type + Camera.Model + Vegetation.Structure + Area.Behind.Camera ~ 1,1803.80309084181,0,0.449623836628959,0
+Wolf,20,wm2,~Path.Type + Camera.Model + Bottleneck. ~ 1,1804.83395316021,1.03086231840621,0.268534703567886,0
+Jackal,20,jm10,~Path.Type + Camera.Model + Vegetation.Structure + Area.Behind.Camera ~ 1,9304.75820839006,0,1,0
+Jackal,20,jm9,~Path.Type + Camera.Model + Area.Behind.Camera + Bottleneck. ~ 1,9567.48246085402,262.724252463959,8.91565893521195e-58,0

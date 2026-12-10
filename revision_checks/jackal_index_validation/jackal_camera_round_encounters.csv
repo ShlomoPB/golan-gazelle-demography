@@ -1,0 +1,345 @@
+camera_id,round,days,encounters,hardware,delay,path,vegetation,passability
+1,2,16,14,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Grassland,Fence
+1,3,14,31,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path less than 1m wide,Grassland,Fence
+1,4,14,31,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path less than 1m wide,Grassland,Fence
+1,5,14,22,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path less than 1m wide,Grassland,Fence
+1,6,26,61,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path less than 1m wide,Grassland,Fence
+1,7,21,11,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path less than 1m wide,Grassland,Fence
+2,2,16,52,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Fence
+2,3,14,6,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Fence
+3,1,10,21,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,2,16,44,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,3,14,43,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,4,14,18,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,5,14,6,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,6,26,16,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+3,7,21,106,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Impassable due to topography
+4,3,14,20,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Fence
+4,4,14,1,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Fence
+4,5,14,1,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Fence
+4,6,26,12,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Fence
+4,7,16,29,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Fence
+5,1,10,46,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,2,16,46,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,3,14,28,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,4,14,62,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,5,14,74,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,6,26,129,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+5,7,21,142,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+6,1,17,4,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+6,2,20,25,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+6,3,13,8,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+6,4,19,0,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+6,5,29,0,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+6,6,14,11,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Clear
+7,1,16,23,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+7,2,21,14,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+7,3,13,10,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+7,4,19,6,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+7,5,29,35,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+7,6,14,6,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+8,1,17,6,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+8,2,20,18,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+8,3,16,5,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+8,4,16,12,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+8,5,33,14,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+8,6,10,8,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,1,17,9,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,2,20,31,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,3,16,24,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,4,16,60,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,5,21,38,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+9,6,22,37,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+10,1,15,7,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+10,2,22,15,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+10,3,16,12,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+10,4,16,12,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+10,5,21,30,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+10,6,21,31,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+11,1,14,70,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Tree Cover Overhead,Fence
+11,2,23,62,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Tree Cover Overhead,Fence
+11,3,14,46,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Tree Cover Overhead,Fence
+11,4,13,83,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Tree Cover Overhead,Fence
+11,5,27,144,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Tree Cover Overhead,Fence
+11,6,21,64,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Tree Cover Overhead,Fence
+12,2,22,67,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+12,3,14,68,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+12,4,13,108,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+12,5,27,170,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+12,6,21,90,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+13,1,15,15,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+13,2,22,26,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+13,3,14,33,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+13,4,13,30,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+13,5,26,58,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+13,6,22,77,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+14,1,15,90,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+14,2,22,132,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+14,3,14,56,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+14,4,13,43,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+14,5,26,78,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+14,6,22,51,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+15,1,15,14,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+15,2,22,42,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+15,3,13,33,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+15,4,14,70,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+15,5,26,76,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+15,6,22,50,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+16,1,16,9,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+16,2,21,39,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+16,3,13,19,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+16,4,26,55,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,1,16,0,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,2,21,66,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,3,13,46,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,4,26,130,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,5,20,101,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+17,6,14,57,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+18,1,16,28,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+18,2,21,18,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+18,3,13,26,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+18,4,26,57,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+18,5,20,44,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+18,6,14,34,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Fence
+19,1,16,3,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+19,2,21,4,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+19,3,13,0,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+19,5,20,6,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+19,6,14,4,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+20,1,16,2,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+20,2,21,9,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+20,3,13,3,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+20,4,26,10,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+20,5,20,7,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+20,6,14,6,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+21,1,12,18,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Paved road,Grassland,Clear
+21,2,28,88,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+21,3,9,41,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+21,4,19,26,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+21,5,21,26,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+21,6,21,71,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Paved road,Grassland,Clear
+22,1,12,0,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+22,3,9,14,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+22,4,19,30,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+22,5,21,31,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+22,6,21,12,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+23,1,12,43,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Animal path without vehicles,Grassland,Clear
+23,2,28,36,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Grassland,Clear
+23,3,9,11,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Grassland,Clear
+23,4,19,27,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Grassland,Clear
+23,5,21,59,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Grassland,Clear
+23,6,21,34,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Grassland,Clear
+24,1,12,34,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+24,2,28,22,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+24,3,9,63,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+24,4,19,121,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+24,5,21,131,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+24,6,21,124,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+25,1,12,52,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+25,2,28,98,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+25,3,9,60,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+25,4,19,125,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+25,5,21,124,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+25,6,21,102,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,1,5,3,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,2,16,4,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,3,18,6,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,4,13,6,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,5,15,0,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,6,21,15,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+26,7,21,0,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+27,1,5,7,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,2,16,22,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,3,18,18,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,4,13,13,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,5,15,66,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,6,21,50,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+27,7,21,13,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Fence
+28,2,16,16,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+28,3,18,68,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+28,4,13,43,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+28,5,15,15,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+28,6,21,26,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+28,7,21,16,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+29,1,5,5,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,2,16,45,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,3,18,11,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,4,13,5,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,5,15,5,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,6,21,74,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Clear
+29,7,21,9,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+30,2,16,1,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+30,3,18,0,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+30,4,13,2,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+30,5,15,12,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+30,6,21,7,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+30,7,21,28,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Grassland,Impassable due to topography
+31,1,17,0,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+31,2,22,4,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+31,3,13,2,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+31,4,22,1,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+31,5,22,4,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+31,6,13,8,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,1,17,3,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,2,22,4,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,3,13,2,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,4,22,2,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,5,22,2,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+32,6,13,0,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,1,17,57,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,2,22,86,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,3,13,70,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,4,22,5,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,5,22,127,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+33,6,13,83,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Tree Cover Overhead,Obstructed by vegetation
+34,1,13,25,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+34,2,22,72,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+34,3,13,44,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+34,4,22,51,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+34,5,22,74,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+34,6,13,38,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Obstructed by vegetation
+35,1,13,29,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+35,2,22,32,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+35,3,13,36,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+35,4,22,69,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+35,5,22,127,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+35,6,13,54,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,Dirt path more than 1m wide,Tree Cover Overhead,Clear
+36,1,16,22,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+36,2,15,24,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+36,3,17,22,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+36,4,29,30,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+36,5,15,27,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+36,6,13,30,Browning DARK OPS HD PRO X - Long Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Impassable due to topography
+37,1,16,7,Browning DARK OPS HD PRO X - Long Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+37,2,15,15,Browning DARK OPS HD PRO X - Long Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+37,3,17,35,Browning DARK OPS HD PRO X - Long Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+37,4,29,33,Browning DARK OPS HD PRO X - Long Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+37,5,15,19,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+37,6,13,23,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+38,1,17,5,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+38,2,14,13,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+38,3,17,12,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+38,4,29,4,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+38,5,15,10,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+38,6,14,15,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+39,1,15,3,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+39,2,15,4,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+39,3,17,3,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+39,4,29,3,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+39,5,15,8,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+39,6,13,4,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+40,1,16,4,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+40,2,14,9,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+40,3,17,10,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+40,4,29,15,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+40,5,15,9,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+40,6,14,13,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+41,1,13,7,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+41,2,19,12,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+41,3,13,1,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+41,4,29,7,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+41,5,15,9,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+41,6,14,11,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+42,1,13,64,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+42,2,19,64,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+42,3,13,71,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+42,4,29,234,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+42,5,15,124,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+42,6,14,94,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+43,1,13,6,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+43,2,19,11,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+43,3,13,4,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+43,4,29,7,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+43,5,15,2,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+43,6,14,1,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Animal path without vehicles,Shrubs > 2 m,Obstructed by vegetation
+44,1,13,21,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+44,2,19,26,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+44,3,13,26,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+44,4,29,2,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+44,5,15,23,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+44,6,14,15,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,Dirt path more than 1m wide,Shrubs > 2 m,Obstructed by vegetation
+45,1,13,1,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Shrubs < 2 m,Obstructed by vegetation
+45,2,21,0,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Shrubs < 2 m,Obstructed by vegetation
+45,3,29,9,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Shrubs < 2 m,Obstructed by vegetation
+45,4,15,0,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Shrubs < 2 m,Obstructed by vegetation
+45,5,14,1,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,Dirt path less than 1m wide,Shrubs < 2 m,Obstructed by vegetation
+46,2,18,34,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+46,3,15,18,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+46,4,20,5,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+47,1,10,3,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+47,2,18,12,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+47,3,15,14,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+47,4,24,21,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+47,5,25,10,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+47,6,9,2,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Clear
+48,1,10,2,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+48,2,18,3,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+48,3,15,15,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+48,4,24,20,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+48,5,25,28,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+48,6,9,6,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+49,1,10,5,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+49,2,18,13,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+49,3,15,3,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+49,4,24,11,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+49,5,25,16,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+49,6,9,4,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Clear
+50,1,10,4,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+50,2,18,4,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+50,3,15,2,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+50,4,24,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+50,5,25,1,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+50,6,9,2,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+51,3,14,41,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+51,4,16,75,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+51,5,28,35,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+51,6,14,2,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,1,9,4,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,2,19,0,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,3,14,15,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,4,16,21,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,5,28,1,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+52,6,14,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Clear
+53,1,9,32,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+53,2,19,24,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+53,3,14,5,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+53,4,16,8,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+53,5,28,17,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+53,6,14,3,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+54,1,9,54,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+54,2,19,82,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+54,3,14,23,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+54,4,16,45,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Impassable due to topography
+55,1,9,5,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,Under 1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+55,2,19,9,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+55,3,14,21,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+55,4,16,42,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+55,5,28,31,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+55,6,14,23,Browning DARK OPS HD MAX,Under 1 minute,Dirt path more than 1m wide,Grassland,Obstructed by vegetation
+56,1,11,30,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+56,2,14,28,Browning DARK OPS HD PRO X - Normal Sensitivity,1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+56,3,17,50,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+56,5,15,25,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+56,6,14,16,Browning DARK OPS HD PRO X - Normal Sensitivity,Under 1 minute,4x4 Road with off-road vehicles,Grassland,Obstructed by vegetation
+57,1,11,0,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+57,2,14,3,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+57,3,17,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+57,4,29,6,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+57,5,15,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+57,6,14,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,1,11,1,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,2,14,9,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,3,17,1,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,4,29,24,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,5,15,9,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+58,6,14,17,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,1,11,3,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,2,14,16,Bushnell TROPHY CAM HD AGGRESSOR NO-GLOW,1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,3,17,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,4,29,0,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,5,15,28,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+59,6,14,21,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs > 2 m,Obstructed by vegetation
+60,3,17,43,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Obstructed by vegetation
+60,4,29,119,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Obstructed by vegetation
+60,5,15,41,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Obstructed by vegetation
+60,6,14,16,Browning DARK OPS HD MAX,Under 1 minute,4x4 Road with off-road vehicles,Shrubs < 2 m,Obstructed by vegetation

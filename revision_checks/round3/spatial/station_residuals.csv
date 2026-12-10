@@ -1,0 +1,601 @@
+source,class,camera,residual
+Separate NB encounter GLMM,Juvenile,1,0.280372668158211
+Separate NB encounter GLMM,Juvenile,2,-0.388630961382123
+Separate NB encounter GLMM,Juvenile,3,0.159589354067027
+Separate NB encounter GLMM,Juvenile,4,0.282508035806267
+Separate NB encounter GLMM,Juvenile,5,0.29347511397492
+Separate NB encounter GLMM,Juvenile,6,0.208629154587612
+Separate NB encounter GLMM,Juvenile,7,0.217622507556821
+Separate NB encounter GLMM,Juvenile,8,-0.065707099751421
+Separate NB encounter GLMM,Juvenile,9,0.124178704921042
+Separate NB encounter GLMM,Juvenile,10,-0.296111513764727
+Separate NB encounter GLMM,Juvenile,11,-0.0944692021039548
+Separate NB encounter GLMM,Juvenile,12,-0.0920609044299203
+Separate NB encounter GLMM,Juvenile,13,-0.192084007089213
+Separate NB encounter GLMM,Juvenile,14,-0.0560500019276203
+Separate NB encounter GLMM,Juvenile,15,-0.0830198492112625
+Separate NB encounter GLMM,Juvenile,16,-0.152802625671029
+Separate NB encounter GLMM,Juvenile,17,-0.248950662752433
+Separate NB encounter GLMM,Juvenile,18,0.00447099570453339
+Separate NB encounter GLMM,Juvenile,19,-0.100559002083095
+Separate NB encounter GLMM,Juvenile,20,0.00700235527625415
+Separate NB encounter GLMM,Juvenile,21,0.490434879498551
+Separate NB encounter GLMM,Juvenile,22,-0.219592198408605
+Separate NB encounter GLMM,Juvenile,23,-0.186941729876504
+Separate NB encounter GLMM,Juvenile,24,-0.157015428763909
+Separate NB encounter GLMM,Juvenile,25,-0.0666072773497043
+Separate NB encounter GLMM,Juvenile,26,0.587279649243777
+Separate NB encounter GLMM,Juvenile,27,-0.227980236761923
+Separate NB encounter GLMM,Juvenile,28,0.282649119833177
+Separate NB encounter GLMM,Juvenile,29,-0.162724334291454
+Separate NB encounter GLMM,Juvenile,30,-0.188464287737669
+Separate NB encounter GLMM,Juvenile,31,-0.227329300111037
+Separate NB encounter GLMM,Juvenile,32,-0.00513635767434416
+Separate NB encounter GLMM,Juvenile,33,0.0783189429483099
+Separate NB encounter GLMM,Juvenile,34,0.0325255165003719
+Separate NB encounter GLMM,Juvenile,35,-0.251776521247321
+Separate NB encounter GLMM,Juvenile,36,-0.230843122429778
+Separate NB encounter GLMM,Juvenile,37,0.213754479290249
+Separate NB encounter GLMM,Juvenile,38,-0.241848959651722
+Separate NB encounter GLMM,Juvenile,39,-0.100990412735889
+Separate NB encounter GLMM,Juvenile,40,-0.0221241445498876
+Separate NB encounter GLMM,Juvenile,41,-0.0263840945585917
+Separate NB encounter GLMM,Juvenile,42,-0.075195401952985
+Separate NB encounter GLMM,Juvenile,43,-0.246400414338517
+Separate NB encounter GLMM,Juvenile,44,-0.14502146987893
+Separate NB encounter GLMM,Juvenile,45,-0.305981483664384
+Separate NB encounter GLMM,Juvenile,46,-0.380598487359876
+Separate NB encounter GLMM,Juvenile,47,0.203811694897211
+Separate NB encounter GLMM,Juvenile,48,0.0699463073872785
+Separate NB encounter GLMM,Juvenile,49,0.101285765661624
+Separate NB encounter GLMM,Juvenile,50,-0.387658005980371
+Separate NB encounter GLMM,Juvenile,51,-0.334629751070344
+Separate NB encounter GLMM,Juvenile,52,-0.390292512493918
+Separate NB encounter GLMM,Juvenile,53,-0.367022566407216
+Separate NB encounter GLMM,Juvenile,54,-0.281127148636394
+Separate NB encounter GLMM,Juvenile,55,0.200039402912017
+Separate NB encounter GLMM,Juvenile,56,-0.262428022353386
+Separate NB encounter GLMM,Juvenile,57,0.0290336768224073
+Separate NB encounter GLMM,Juvenile,58,0.0425873714967805
+Separate NB encounter GLMM,Juvenile,59,0.102194160100111
+Separate NB encounter GLMM,Juvenile,60,-0.160240460058768
+Separate NB encounter GLMM,Adult female,1,0.0525040180460285
+Separate NB encounter GLMM,Adult female,2,-0.76954584779475
+Separate NB encounter GLMM,Adult female,3,0.0247934447549935
+Separate NB encounter GLMM,Adult female,4,0.199069835841368
+Separate NB encounter GLMM,Adult female,5,-0.00941533895075156
+Separate NB encounter GLMM,Adult female,6,-0.0834319379901748
+Separate NB encounter GLMM,Adult female,7,0.238245560421629
+Separate NB encounter GLMM,Adult female,8,-0.181721049960579
+Separate NB encounter GLMM,Adult female,9,0.0932213176924803
+Separate NB encounter GLMM,Adult female,10,-0.0191340572367492
+Separate NB encounter GLMM,Adult female,11,0.214257700895252
+Separate NB encounter GLMM,Adult female,12,-0.243194938819032
+Separate NB encounter GLMM,Adult female,13,-0.226038426372103
+Separate NB encounter GLMM,Adult female,14,-0.195520881094684
+Separate NB encounter GLMM,Adult female,15,0.104745794949218
+Separate NB encounter GLMM,Adult female,16,-0.129401675662972
+Separate NB encounter GLMM,Adult female,17,-0.0195405286704583
+Separate NB encounter GLMM,Adult female,18,0.098714610074987
+Separate NB encounter GLMM,Adult female,19,0.0485903186931701
+Separate NB encounter GLMM,Adult female,20,-0.215961171428722
+Separate NB encounter GLMM,Adult female,21,0.168988156816333
+Separate NB encounter GLMM,Adult female,22,0.126469393455935
+Separate NB encounter GLMM,Adult female,23,-0.0349305053693134
+Separate NB encounter GLMM,Adult female,24,-0.471739739507541
+Separate NB encounter GLMM,Adult female,25,0.265943430698484
+Separate NB encounter GLMM,Adult female,26,0.127745390283031
+Separate NB encounter GLMM,Adult female,27,-0.149397570609826
+Separate NB encounter GLMM,Adult female,28,0.0166604716202308
+Separate NB encounter GLMM,Adult female,29,-0.135463329194104
+Separate NB encounter GLMM,Adult female,30,0.247987331321041
+Separate NB encounter GLMM,Adult female,31,0.0443414810684525
+Separate NB encounter GLMM,Adult female,32,-0.0426917909385869
+Separate NB encounter GLMM,Adult female,33,-0.00440137313345394
+Separate NB encounter GLMM,Adult female,34,0.0913518365747452
+Separate NB encounter GLMM,Adult female,35,-0.336615056610509
+Separate NB encounter GLMM,Adult female,36,-0.497339707768496
+Separate NB encounter GLMM,Adult female,37,0.175763033416319
+Separate NB encounter GLMM,Adult female,38,0.0434095679428147
+Separate NB encounter GLMM,Adult female,39,-0.366281194830129
+Separate NB encounter GLMM,Adult female,40,0.102047917058526
+Separate NB encounter GLMM,Adult female,41,-0.174762203184121
+Separate NB encounter GLMM,Adult female,42,-0.0941726140621226
+Separate NB encounter GLMM,Adult female,43,-0.341961572618586
+Separate NB encounter GLMM,Adult female,44,-0.181674540794688
+Separate NB encounter GLMM,Adult female,45,-0.428687737473563
+Separate NB encounter GLMM,Adult female,46,0.123261665430008
+Separate NB encounter GLMM,Adult female,47,-0.00771595119140582
+Separate NB encounter GLMM,Adult female,48,0.101130454046731
+Separate NB encounter GLMM,Adult female,49,0.108179248123268
+Separate NB encounter GLMM,Adult female,50,-0.146660359531689
+Separate NB encounter GLMM,Adult female,51,0.146603626286217
+Separate NB encounter GLMM,Adult female,52,-0.211651413750009
+Separate NB encounter GLMM,Adult female,53,-0.0733536072100516
+Separate NB encounter GLMM,Adult female,54,-0.117905731407317
+Separate NB encounter GLMM,Adult female,55,0.189831275638698
+Separate NB encounter GLMM,Adult female,56,-0.0509041587095826
+Separate NB encounter GLMM,Adult female,57,-0.0222612338779636
+Separate NB encounter GLMM,Adult female,58,0.0419049326882671
+Separate NB encounter GLMM,Adult female,59,0.105861361642267
+Separate NB encounter GLMM,Adult female,60,-0.056601999702505
+Separate NB encounter GLMM,Adult male,1,0.182673357520172
+Separate NB encounter GLMM,Adult male,2,-1.0020530213054
+Separate NB encounter GLMM,Adult male,3,-0.0699957443468187
+Separate NB encounter GLMM,Adult male,4,0.111184171091581
+Separate NB encounter GLMM,Adult male,5,0.18795329198787
+Separate NB encounter GLMM,Adult male,6,0.0518447933330577
+Separate NB encounter GLMM,Adult male,7,-0.0564767074154621
+Separate NB encounter GLMM,Adult male,8,0.0380086387340168
+Separate NB encounter GLMM,Adult male,9,0.135024686044
+Separate NB encounter GLMM,Adult male,10,-0.0744343718718722
+Separate NB encounter GLMM,Adult male,11,0.0424427557078725
+Separate NB encounter GLMM,Adult male,12,-0.469481219724315
+Separate NB encounter GLMM,Adult male,13,-0.312839778726485
+Separate NB encounter GLMM,Adult male,14,0.231582283005114
+Separate NB encounter GLMM,Adult male,15,0.244145795534825
+Separate NB encounter GLMM,Adult male,16,-0.15197222365072
+Separate NB encounter GLMM,Adult male,17,-0.0348533291685592
+Separate NB encounter GLMM,Adult male,18,-0.317236931115865
+Separate NB encounter GLMM,Adult male,19,0.162008092958427
+Separate NB encounter GLMM,Adult male,20,0.0682598082629257
+Separate NB encounter GLMM,Adult male,21,0.0705987379546326
+Separate NB encounter GLMM,Adult male,22,-0.0486399354224865
+Separate NB encounter GLMM,Adult male,23,-0.00779871966669846
+Separate NB encounter GLMM,Adult male,24,-0.107159095397779
+Separate NB encounter GLMM,Adult male,25,0.287167724126638
+Separate NB encounter GLMM,Adult male,26,-0.0163384797621981
+Separate NB encounter GLMM,Adult male,27,0.0181789487545383
+Separate NB encounter GLMM,Adult male,28,0.0193817646765735
+Separate NB encounter GLMM,Adult male,29,0.0594588351174601
+Separate NB encounter GLMM,Adult male,30,0.101359794110801
+Separate NB encounter GLMM,Adult male,31,-0.0607253809703897
+Separate NB encounter GLMM,Adult male,32,-0.0167072069642876
+Separate NB encounter GLMM,Adult male,33,0.139472996651175
+Separate NB encounter GLMM,Adult male,34,0.00701381408287278
+Separate NB encounter GLMM,Adult male,35,-0.240601697723766
+Separate NB encounter GLMM,Adult male,36,-0.581482735089052
+Separate NB encounter GLMM,Adult male,37,0.215293814851759
+Separate NB encounter GLMM,Adult male,38,0.0896132916241883
+Separate NB encounter GLMM,Adult male,39,-0.478285642176816
+Separate NB encounter GLMM,Adult male,40,0.0516155580188108
+Separate NB encounter GLMM,Adult male,41,-0.184743451891794
+Separate NB encounter GLMM,Adult male,42,-0.142236283053055
+Separate NB encounter GLMM,Adult male,43,-0.421761841810622
+Separate NB encounter GLMM,Adult male,44,-0.258547383189939
+Separate NB encounter GLMM,Adult male,45,-0.0757140898209063
+Separate NB encounter GLMM,Adult male,46,0.366612680415321
+Separate NB encounter GLMM,Adult male,47,0.114602923953423
+Separate NB encounter GLMM,Adult male,48,-0.0021618887371919
+Separate NB encounter GLMM,Adult male,49,-0.0231477105312056
+Separate NB encounter GLMM,Adult male,50,-0.254850874347807
+Separate NB encounter GLMM,Adult male,51,-0.0558532310492297
+Separate NB encounter GLMM,Adult male,52,-0.110616369455058
+Separate NB encounter GLMM,Adult male,53,-0.0755456041395594
+Separate NB encounter GLMM,Adult male,54,-0.0416136103675699
+Separate NB encounter GLMM,Adult male,55,0.196969940117687
+Separate NB encounter GLMM,Adult male,56,0.0314601204362244
+Separate NB encounter GLMM,Adult male,57,0.0841661703926002
+Separate NB encounter GLMM,Adult male,58,-0.0669418548813189
+Separate NB encounter GLMM,Adult male,59,0.188537079503316
+Separate NB encounter GLMM,Adult male,60,-0.510965130290524
+Joint NB encounter GLMM,Juvenile,1,0.00956967497706334
+Joint NB encounter GLMM,Juvenile,2,-0.235468750337387
+Joint NB encounter GLMM,Juvenile,3,-0.216267210803826
+Joint NB encounter GLMM,Juvenile,4,1.27045671513304
+Joint NB encounter GLMM,Juvenile,5,0.0875263684604578
+Joint NB encounter GLMM,Juvenile,6,0.638901103838338
+Joint NB encounter GLMM,Juvenile,7,0.0540113120911123
+Joint NB encounter GLMM,Juvenile,8,-0.233064983667099
+Joint NB encounter GLMM,Juvenile,9,-0.349218270560504
+Joint NB encounter GLMM,Juvenile,10,-0.473344046878994
+Joint NB encounter GLMM,Juvenile,11,-0.185257381279443
+Joint NB encounter GLMM,Juvenile,12,-0.0753258982801359
+Joint NB encounter GLMM,Juvenile,13,-0.128271724114204
+Joint NB encounter GLMM,Juvenile,14,-0.128581947311745
+Joint NB encounter GLMM,Juvenile,15,-0.199754201921631
+Joint NB encounter GLMM,Juvenile,16,-0.107972586852105
+Joint NB encounter GLMM,Juvenile,17,-0.283297916866954
+Joint NB encounter GLMM,Juvenile,18,0.407784085478184
+Joint NB encounter GLMM,Juvenile,19,-0.18445155540841
+Joint NB encounter GLMM,Juvenile,20,0.275410404187381
+Joint NB encounter GLMM,Juvenile,21,1.45646327393338
+Joint NB encounter GLMM,Juvenile,22,-0.174321856941297
+Joint NB encounter GLMM,Juvenile,23,-0.212622875433077
+Joint NB encounter GLMM,Juvenile,24,-0.0738100132156052
+Joint NB encounter GLMM,Juvenile,25,-0.21403127182711
+Joint NB encounter GLMM,Juvenile,26,0.659186062884964
+Joint NB encounter GLMM,Juvenile,27,-0.305541680154589
+Joint NB encounter GLMM,Juvenile,28,0.235766044687518
+Joint NB encounter GLMM,Juvenile,29,-0.23123843526371
+Joint NB encounter GLMM,Juvenile,30,-0.454830896964284
+Joint NB encounter GLMM,Juvenile,31,-0.348343807759875
+Joint NB encounter GLMM,Juvenile,32,0.100383031055644
+Joint NB encounter GLMM,Juvenile,33,0.426793519119648
+Joint NB encounter GLMM,Juvenile,34,0.190595768579424
+Joint NB encounter GLMM,Juvenile,35,-0.221430338529237
+Joint NB encounter GLMM,Juvenile,36,-0.132206568779174
+Joint NB encounter GLMM,Juvenile,37,0.245649959959734
+Joint NB encounter GLMM,Juvenile,38,-0.517818261335812
+Joint NB encounter GLMM,Juvenile,39,-0.0948040326158491
+Joint NB encounter GLMM,Juvenile,40,-0.16784055339662
+Joint NB encounter GLMM,Juvenile,41,0.509165512959
+Joint NB encounter GLMM,Juvenile,42,-0.0582175960736301
+Joint NB encounter GLMM,Juvenile,43,-0.122090974982628
+Joint NB encounter GLMM,Juvenile,44,-0.0923067737160719
+Joint NB encounter GLMM,Juvenile,45,-0.206590037384202
+Joint NB encounter GLMM,Juvenile,46,-0.646788025612967
+Joint NB encounter GLMM,Juvenile,47,0.112427026485637
+Joint NB encounter GLMM,Juvenile,48,0.338375860345456
+Joint NB encounter GLMM,Juvenile,49,0.478486747568323
+Joint NB encounter GLMM,Juvenile,50,-0.41751452705919
+Joint NB encounter GLMM,Juvenile,51,-0.460528984913485
+Joint NB encounter GLMM,Juvenile,52,-0.405016846043963
+Joint NB encounter GLMM,Juvenile,53,-0.454476052465253
+Joint NB encounter GLMM,Juvenile,54,-0.319374020598902
+Joint NB encounter GLMM,Juvenile,55,0.192563979400228
+Joint NB encounter GLMM,Juvenile,56,-0.441319352934001
+Joint NB encounter GLMM,Juvenile,57,-0.260399546339894
+Joint NB encounter GLMM,Juvenile,58,-0.00678861599842643
+Joint NB encounter GLMM,Juvenile,59,-0.175584999111564
+Joint NB encounter GLMM,Juvenile,60,-0.215742040088853
+Joint NB encounter GLMM,Adult female,1,-0.572484730376693
+Joint NB encounter GLMM,Adult female,2,-0.592176930487256
+Joint NB encounter GLMM,Adult female,3,-0.00370625427673462
+Joint NB encounter GLMM,Adult female,4,-0.431309384735788
+Joint NB encounter GLMM,Adult female,5,-0.356330023202232
+Joint NB encounter GLMM,Adult female,6,-0.679969739382538
+Joint NB encounter GLMM,Adult female,7,1.10415751967771
+Joint NB encounter GLMM,Adult female,8,-0.708691725960787
+Joint NB encounter GLMM,Adult female,9,-0.0513223548772357
+Joint NB encounter GLMM,Adult female,10,0.141388109279829
+Joint NB encounter GLMM,Adult female,11,0.0120686218899079
+Joint NB encounter GLMM,Adult female,12,-0.208322103839142
+Joint NB encounter GLMM,Adult female,13,-0.299378815828014
+Joint NB encounter GLMM,Adult female,14,-0.32851593818482
+Joint NB encounter GLMM,Adult female,15,-0.496754000385362
+Joint NB encounter GLMM,Adult female,16,-0.133180269301562
+Joint NB encounter GLMM,Adult female,17,0.0371334382243433
+Joint NB encounter GLMM,Adult female,18,0.700508592268041
+Joint NB encounter GLMM,Adult female,19,-0.178332457752024
+Joint NB encounter GLMM,Adult female,20,-0.745517829082084
+Joint NB encounter GLMM,Adult female,21,0.314261922721201
+Joint NB encounter GLMM,Adult female,22,0.186209102137795
+Joint NB encounter GLMM,Adult female,23,-0.0617610842855435
+Joint NB encounter GLMM,Adult female,24,-0.285919032095803
+Joint NB encounter GLMM,Adult female,25,0.794001624813963
+Joint NB encounter GLMM,Adult female,26,0.335578448511704
+Joint NB encounter GLMM,Adult female,27,-0.535649274386133
+Joint NB encounter GLMM,Adult female,28,-0.162435793856564
+Joint NB encounter GLMM,Adult female,29,-0.406086179246959
+Joint NB encounter GLMM,Adult female,30,0.670755208334487
+Joint NB encounter GLMM,Adult female,31,0.000934114523724679
+Joint NB encounter GLMM,Adult female,32,-0.0834344912980616
+Joint NB encounter GLMM,Adult female,33,-0.530065856418821
+Joint NB encounter GLMM,Adult female,34,0.13293737581579
+Joint NB encounter GLMM,Adult female,35,-0.190504580139465
+Joint NB encounter GLMM,Adult female,36,-0.26663374143864
+Joint NB encounter GLMM,Adult female,37,0.0324696277326619
+Joint NB encounter GLMM,Adult female,38,0.0788902838379568
+Joint NB encounter GLMM,Adult female,39,-0.14265557498536
+Joint NB encounter GLMM,Adult female,40,0.536668119453347
+Joint NB encounter GLMM,Adult female,41,-0.134681484386027
+Joint NB encounter GLMM,Adult female,42,-0.0430246617121873
+Joint NB encounter GLMM,Adult female,43,-0.222877002349004
+Joint NB encounter GLMM,Adult female,44,-0.0994172472026034
+Joint NB encounter GLMM,Adult female,45,-0.492881114492131
+Joint NB encounter GLMM,Adult female,46,-0.17860200772897
+Joint NB encounter GLMM,Adult female,47,-0.347017474875058
+Joint NB encounter GLMM,Adult female,48,0.373600601443577
+Joint NB encounter GLMM,Adult female,49,0.470670285250471
+Joint NB encounter GLMM,Adult female,50,0.205584746430824
+Joint NB encounter GLMM,Adult female,51,0.621814935851637
+Joint NB encounter GLMM,Adult female,52,-0.146875656603552
+Joint NB encounter GLMM,Adult female,53,0.103691654715688
+Joint NB encounter GLMM,Adult female,54,-0.0080161921266321
+Joint NB encounter GLMM,Adult female,55,0.390108031697996
+Joint NB encounter GLMM,Adult female,56,0.175614492487155
+Joint NB encounter GLMM,Adult female,57,-0.0501061220881747
+Joint NB encounter GLMM,Adult female,58,0.645606777563129
+Joint NB encounter GLMM,Adult female,59,0.207040358580026
+Joint NB encounter GLMM,Adult female,60,0.663905775764987
+Joint NB encounter GLMM,Adult male,1,0.681292664495919
+Joint NB encounter GLMM,Adult male,2,-0.732274231360743
+Joint NB encounter GLMM,Adult male,3,0.192329709767817
+Joint NB encounter GLMM,Adult male,4,-0.176125362966665
+Joint NB encounter GLMM,Adult male,5,0.347024622997895
+Joint NB encounter GLMM,Adult male,6,0.376008187056779
+Joint NB encounter GLMM,Adult male,7,-0.844656728219645
+Joint NB encounter GLMM,Adult male,8,0.715683788133617
+Joint NB encounter GLMM,Adult male,9,0.394447340246238
+Joint NB encounter GLMM,Adult male,10,0.044807650016373
+Joint NB encounter GLMM,Adult male,11,-6.0214241355235e-05
+Joint NB encounter GLMM,Adult male,12,-0.366217488421834
+Joint NB encounter GLMM,Adult male,13,-0.125177890821979
+Joint NB encounter GLMM,Adult male,14,0.385530898334254
+Joint NB encounter GLMM,Adult male,15,0.561267472962808
+Joint NB encounter GLMM,Adult male,16,-0.0187095314009351
+Joint NB encounter GLMM,Adult male,17,0.0182392273616818
+Joint NB encounter GLMM,Adult male,18,-0.822962998920889
+Joint NB encounter GLMM,Adult male,19,0.165221945306669
+Joint NB encounter GLMM,Adult male,20,0.428814711421246
+Joint NB encounter GLMM,Adult male,21,-0.733104106931112
+Joint NB encounter GLMM,Adult male,22,-0.207332890529123
+Joint NB encounter GLMM,Adult male,23,0.0661503118377113
+Joint NB encounter GLMM,Adult male,24,-0.440812806043312
+Joint NB encounter GLMM,Adult male,25,-0.104465657866145
+Joint NB encounter GLMM,Adult male,26,-0.333900714652497
+Joint NB encounter GLMM,Adult male,27,0.526041601262373
+Joint NB encounter GLMM,Adult male,28,0.0973586503961499
+Joint NB encounter GLMM,Adult male,29,0.425861660260257
+Joint NB encounter GLMM,Adult male,30,-0.297635618497133
+Joint NB encounter GLMM,Adult male,31,0.117074043833097
+Joint NB encounter GLMM,Adult male,32,-0.015498363045366
+Joint NB encounter GLMM,Adult male,33,0.358222148026078
+Joint NB encounter GLMM,Adult male,34,-0.158986573346699
+Joint NB encounter GLMM,Adult male,35,0.00839163184682976
+Joint NB encounter GLMM,Adult male,36,-0.397647866157968
+Joint NB encounter GLMM,Adult male,37,0.053437174557182
+Joint NB encounter GLMM,Adult male,38,0.204907066831966
+Joint NB encounter GLMM,Adult male,39,-0.299346674547004
+Joint NB encounter GLMM,Adult male,40,-0.336754862789858
+Joint NB encounter GLMM,Adult male,41,-0.31135095876827
+Joint NB encounter GLMM,Adult male,42,-0.0833925879718399
+Joint NB encounter GLMM,Adult male,43,-0.320997770043356
+Joint NB encounter GLMM,Adult male,44,-0.167744054945969
+Joint NB encounter GLMM,Adult male,45,0.145437611642281
+Joint NB encounter GLMM,Adult male,46,0.63839707117263
+Joint NB encounter GLMM,Adult male,47,0.359738533700901
+Joint NB encounter GLMM,Adult male,48,-0.458247872760706
+Joint NB encounter GLMM,Adult male,49,-0.618167932419878
+Joint NB encounter GLMM,Adult male,50,-0.201896255094401
+Joint NB encounter GLMM,Adult male,51,-0.336442174099348
+Joint NB encounter GLMM,Adult male,52,0.18093851700227
+Joint NB encounter GLMM,Adult male,53,0.00757629892924648
+Joint NB encounter GLMM,Adult male,54,0.0139283827583187
+Joint NB encounter GLMM,Adult male,55,-0.302367435813566
+Joint NB encounter GLMM,Adult male,56,0.131972335249578
+Joint NB encounter GLMM,Adult male,57,0.282283225224224
+Joint NB encounter GLMM,Adult male,58,-0.493374279336058
+Joint NB encounter GLMM,Adult male,59,0.0742895265507448
+Joint NB encounter GLMM,Adult male,60,-0.447932555644514
+Joint NB encounter GLMM,All classes,1,0.0394592030320966
+Joint NB encounter GLMM,All classes,2,-0.519973304061795
+Joint NB encounter GLMM,All classes,3,-0.00921458510424785
+Joint NB encounter GLMM,All classes,4,0.221007322476861
+Joint NB encounter GLMM,All classes,5,0.0260736560853735
+Joint NB encounter GLMM,All classes,6,0.11164651717086
+Joint NB encounter GLMM,All classes,7,0.104504034516393
+Joint NB encounter GLMM,All classes,8,-0.0753576404980894
+Joint NB encounter GLMM,All classes,9,-0.00203109506383383
+Joint NB encounter GLMM,All classes,10,-0.0957160958609305
+Joint NB encounter GLMM,All classes,11,-0.0577496578769635
+Joint NB encounter GLMM,All classes,12,-0.216621830180371
+Joint NB encounter GLMM,All classes,13,-0.184276143588066
+Joint NB encounter GLMM,All classes,14,-0.023855662387437
+Joint NB encounter GLMM,All classes,15,-0.0450802431147283
+Joint NB encounter GLMM,All classes,16,-0.0866207958515341
+Joint NB encounter GLMM,All classes,17,-0.0759750837603095
+Joint NB encounter GLMM,All classes,18,0.0951098929417788
+Joint NB encounter GLMM,All classes,19,-0.0658540226179214
+Joint NB encounter GLMM,All classes,20,-0.0137642378244856
+Joint NB encounter GLMM,All classes,21,0.345873696574489
+Joint NB encounter GLMM,All classes,22,-0.0651485484442085
+Joint NB encounter GLMM,All classes,23,-0.069411215960303
+Joint NB encounter GLMM,All classes,24,-0.266847283784907
+Joint NB encounter GLMM,All classes,25,0.158501565040236
+Joint NB encounter GLMM,All classes,26,0.220287932248057
+Joint NB encounter GLMM,All classes,27,-0.105049784426116
+Joint NB encounter GLMM,All classes,28,0.0568963004090346
+Joint NB encounter GLMM,All classes,29,-0.0704876514168039
+Joint NB encounter GLMM,All classes,30,-0.0272371023756433
+Joint NB encounter GLMM,All classes,31,-0.0767785498010177
+Joint NB encounter GLMM,All classes,32,0.000483392237405517
+Joint NB encounter GLMM,All classes,33,0.0849832702423016
+Joint NB encounter GLMM,All classes,34,0.0548488570161717
+Joint NB encounter GLMM,All classes,35,-0.134514428940624
+Joint NB encounter GLMM,All classes,36,-0.265496058791927
+Joint NB encounter GLMM,All classes,37,0.110518920749859
+Joint NB encounter GLMM,All classes,38,-0.0780069702219631
+Joint NB encounter GLMM,All classes,39,-0.178935427382738
+Joint NB encounter GLMM,All classes,40,0.0106909010889563
+Joint NB encounter GLMM,All classes,41,0.0210443566015675
+Joint NB encounter GLMM,All classes,42,-0.0615449485858858
+Joint NB encounter GLMM,All classes,43,-0.221988582458329
+Joint NB encounter GLMM,All classes,44,-0.119822691954881
+Joint NB encounter GLMM,All classes,45,-0.184677846744684
+Joint NB encounter GLMM,All classes,46,-0.0623309873897689
+Joint NB encounter GLMM,All classes,47,0.0417160284371599
+Joint NB encounter GLMM,All classes,48,0.0845761963427762
+Joint NB encounter GLMM,All classes,49,0.110329700132972
+Joint NB encounter GLMM,All classes,50,-0.137942011907589
+Joint NB encounter GLMM,All classes,51,-0.058385407720399
+Joint NB encounter GLMM,All classes,52,-0.123651328548415
+Joint NB encounter GLMM,All classes,53,-0.114402699606773
+Joint NB encounter GLMM,All classes,54,-0.104487276655738
+Joint NB encounter GLMM,All classes,55,0.0934348584282194
+Joint NB encounter GLMM,All classes,56,-0.0445775083990892
+Joint NB encounter GLMM,All classes,57,-0.00940748106794805
+Joint NB encounter GLMM,All classes,58,0.0484812940762148
+Joint NB encounter GLMM,All classes,59,0.0352482953397358
+Joint NB encounter GLMM,All classes,60,7.70600105403085e-05
+Archived NB N-mixture,Juvenile,1,13.7424477333127
+Archived NB N-mixture,Juvenile,2,-0.840174897526299
+Archived NB N-mixture,Juvenile,3,-1.09470130709541
+Archived NB N-mixture,Juvenile,4,17.1173218072286
+Archived NB N-mixture,Juvenile,5,0.952286657878495
+Archived NB N-mixture,Juvenile,6,20.5712676049827
+Archived NB N-mixture,Juvenile,7,12.8520283988851
+Archived NB N-mixture,Juvenile,8,-2.21310398267615
+Archived NB N-mixture,Juvenile,9,7.2077273208632
+Archived NB N-mixture,Juvenile,10,-4.08120296219148
+Archived NB N-mixture,Juvenile,11,-1.3480241509941
+Archived NB N-mixture,Juvenile,12,-0.356460327712789
+Archived NB N-mixture,Juvenile,13,-3.96773526604637
+Archived NB N-mixture,Juvenile,14,-0.469616355603428
+Archived NB N-mixture,Juvenile,15,-1.66125415100156
+Archived NB N-mixture,Juvenile,16,-2.76334581953461
+Archived NB N-mixture,Juvenile,17,-12.6390127930501
+Archived NB N-mixture,Juvenile,18,1.29010729209184
+Archived NB N-mixture,Juvenile,19,-9.92481335341938
+Archived NB N-mixture,Juvenile,20,-3.71119394976336
+Archived NB N-mixture,Juvenile,21,6.71241530945143
+Archived NB N-mixture,Juvenile,22,-1.66794262144714
+Archived NB N-mixture,Juvenile,23,-1.49341080440685
+Archived NB N-mixture,Juvenile,24,-0.876202728033859
+Archived NB N-mixture,Juvenile,25,-0.372057177373467
+Archived NB N-mixture,Juvenile,26,-5.48395461971753
+Archived NB N-mixture,Juvenile,27,-6.79355299044595
+Archived NB N-mixture,Juvenile,28,-4.0460943670041
+Archived NB N-mixture,Juvenile,29,-3.64932759937882
+Archived NB N-mixture,Juvenile,30,-5.87865361799871
+Archived NB N-mixture,Juvenile,31,-15.2676783999121
+Archived NB N-mixture,Juvenile,32,-18.7927285201225
+Archived NB N-mixture,Juvenile,33,-4.19458887608611
+Archived NB N-mixture,Juvenile,34,-0.506246436051892
+Archived NB N-mixture,Juvenile,35,-2.3776358973659
+Archived NB N-mixture,Juvenile,36,-3.06942252924754
+Archived NB N-mixture,Juvenile,37,5.58272867093225
+Archived NB N-mixture,Juvenile,38,-51.961600178835
+Archived NB N-mixture,Juvenile,39,-3.54118844353577
+Archived NB N-mixture,Juvenile,40,-9.3977330693116
+Archived NB N-mixture,Juvenile,41,-2.20945782318126
+Archived NB N-mixture,Juvenile,42,-0.324343423520024
+Archived NB N-mixture,Juvenile,43,-3.7083978398407
+Archived NB N-mixture,Juvenile,44,-0.8304085208662
+Archived NB N-mixture,Juvenile,45,-5.57227009641427
+Archived NB N-mixture,Juvenile,46,-2.06303348112535
+Archived NB N-mixture,Juvenile,47,-0.678757756133305
+Archived NB N-mixture,Juvenile,48,-1.58581995814137
+Archived NB N-mixture,Juvenile,49,6.17562595443238
+Archived NB N-mixture,Juvenile,50,-21.0134334579642
+Archived NB N-mixture,Juvenile,51,-1.25184916758887
+Archived NB N-mixture,Juvenile,52,-8.59099831408759
+Archived NB N-mixture,Juvenile,53,-3.89981543169777
+Archived NB N-mixture,Juvenile,54,-1.01739860412073
+Archived NB N-mixture,Juvenile,55,3.72429034463164
+Archived NB N-mixture,Juvenile,56,-2.16748087090184
+Archived NB N-mixture,Juvenile,57,-10.8753775817853
+Archived NB N-mixture,Juvenile,58,-4.15554928448175
+Archived NB N-mixture,Juvenile,59,-2.23945359295829
+Archived NB N-mixture,Juvenile,60,-0.430136727127093
+Archived NB N-mixture,Adult female,1,12.2515461751132
+Archived NB N-mixture,Adult female,2,-7.50703916340723
+Archived NB N-mixture,Adult female,3,-2.18696711012585
+Archived NB N-mixture,Adult female,4,29.6883467164156
+Archived NB N-mixture,Adult female,5,-1.18531721147318
+Archived NB N-mixture,Adult female,6,-42.8429672274002
+Archived NB N-mixture,Adult female,7,340.718788636878
+Archived NB N-mixture,Adult female,8,-49.5933166833372
+Archived NB N-mixture,Adult female,9,78.2121146460966
+Archived NB N-mixture,Adult female,10,0.710643038374883
+Archived NB N-mixture,Adult female,11,-6.31234070649449
+Archived NB N-mixture,Adult female,12,-2.22636552262267
+Archived NB N-mixture,Adult female,13,-40.5835391149909
+Archived NB N-mixture,Adult female,14,-2.69090102745714
+Archived NB N-mixture,Adult female,15,-12.4993153785524
+Archived NB N-mixture,Adult female,16,-16.8863406723585
+Archived NB N-mixture,Adult female,17,-103.923285967113
+Archived NB N-mixture,Adult female,18,7.98832266741985
+Archived NB N-mixture,Adult female,19,-46.8472856888666
+Archived NB N-mixture,Adult female,20,-77.8787117492243
+Archived NB N-mixture,Adult female,21,61.3294376116362
+Archived NB N-mixture,Adult female,22,11.681909240543
+Archived NB N-mixture,Adult female,23,-6.07092274544011
+Archived NB N-mixture,Adult female,24,-7.73997850214297
+Archived NB N-mixture,Adult female,25,3.0562885372591
+Archived NB N-mixture,Adult female,26,-32.5390786963803
+Archived NB N-mixture,Adult female,27,-92.8482523945587
+Archived NB N-mixture,Adult female,28,-83.4303510766217
+Archived NB N-mixture,Adult female,29,-35.3090641681924
+Archived NB N-mixture,Adult female,30,0.554149765405512
+Archived NB N-mixture,Adult female,31,-108.476671771817
+Archived NB N-mixture,Adult female,32,-85.5494818117095
+Archived NB N-mixture,Adult female,33,-64.9257688940023
+Archived NB N-mixture,Adult female,34,-22.7565212886709
+Archived NB N-mixture,Adult female,35,-19.0047997231755
+Archived NB N-mixture,Adult female,36,-30.0839063091626
+Archived NB N-mixture,Adult female,37,15.2218049358188
+Archived NB N-mixture,Adult female,38,-12.1301776423695
+Archived NB N-mixture,Adult female,39,-20.8813983638582
+Archived NB N-mixture,Adult female,40,15.0692475511351
+Archived NB N-mixture,Adult female,41,-24.6332323261591
+Archived NB N-mixture,Adult female,42,-1.08006897389081
+Archived NB N-mixture,Adult female,43,-34.7165076874787
+Archived NB N-mixture,Adult female,44,-4.31102922079233
+Archived NB N-mixture,Adult female,45,-46.2673828138652
+Archived NB N-mixture,Adult female,46,17.6521157937247
+Archived NB N-mixture,Adult female,47,4.4022957529458
+Archived NB N-mixture,Adult female,48,34.0006272524926
+Archived NB N-mixture,Adult female,49,67.1319082906223
+Archived NB N-mixture,Adult female,50,-43.0219144633807
+Archived NB N-mixture,Adult female,51,10.0548207467754
+Archived NB N-mixture,Adult female,52,-50.2982747777584
+Archived NB N-mixture,Adult female,53,-14.4578903589181
+Archived NB N-mixture,Adult female,54,-2.3584667557483
+Archived NB N-mixture,Adult female,55,50.2697334264946
+Archived NB N-mixture,Adult female,56,-10.2019261548363
+Archived NB N-mixture,Adult female,57,-12.302189256542
+Archived NB N-mixture,Adult female,58,-59.7705890063622
+Archived NB N-mixture,Adult female,59,7.94159763703783
+Archived NB N-mixture,Adult female,60,-1.12001002083887
+Archived NB N-mixture,Adult male,1,132.63314479872
+Archived NB N-mixture,Adult male,2,-10.9736365294019
+Archived NB N-mixture,Adult male,3,5.73623346614379
+Archived NB N-mixture,Adult male,4,27.65917198468
+Archived NB N-mixture,Adult male,5,14.3845882456378
+Archived NB N-mixture,Adult male,6,60.8634456740555
+Archived NB N-mixture,Adult male,7,-11.5096705755251
+Archived NB N-mixture,Adult male,8,64.0716956946356
+Archived NB N-mixture,Adult male,9,148.537577193994
+Archived NB N-mixture,Adult male,10,-6.71760674402324
+Archived NB N-mixture,Adult male,11,1.13989946699091
+Archived NB N-mixture,Adult male,12,-4.82729503239006
+Archived NB N-mixture,Adult male,13,-45.0276254526748
+Archived NB N-mixture,Adult male,14,-1.07345792770957
+Archived NB N-mixture,Adult male,15,4.89810343780741
+Archived NB N-mixture,Adult male,16,-23.3966215001141
+Archived NB N-mixture,Adult male,17,-63.0853943304532
+Archived NB N-mixture,Adult male,18,-34.0434544783676
+Archived NB N-mixture,Adult male,19,-30.4129173871532
+Archived NB N-mixture,Adult male,20,-37.0949777097678
+Archived NB N-mixture,Adult male,21,6.49822986233466
+Archived NB N-mixture,Adult male,22,-8.28990457296457
+Archived NB N-mixture,Adult male,23,-5.52247516214118
+Archived NB N-mixture,Adult male,24,-8.23422792828807
+Archived NB N-mixture,Adult male,25,1.39851922262941
+Archived NB N-mixture,Adult male,26,-20.9508080083893
+Archived NB N-mixture,Adult male,27,-33.9994544280304
+Archived NB N-mixture,Adult male,28,-51.9213600203156
+Archived NB N-mixture,Adult male,29,-22.3708327772594
+Archived NB N-mixture,Adult male,30,3.21906644720742
+Archived NB N-mixture,Adult male,31,-105.493850251953
+Archived NB N-mixture,Adult male,32,-73.0116702269808
+Archived NB N-mixture,Adult male,33,4.92171300288479
+Archived NB N-mixture,Adult male,34,-24.5813504562608
+Archived NB N-mixture,Adult male,35,-23.0481907719134
+Archived NB N-mixture,Adult male,36,-40.1077994989091
+Archived NB N-mixture,Adult male,37,26.8698080714916
+Archived NB N-mixture,Adult male,38,8.56147971085335
+Archived NB N-mixture,Adult male,39,-33.8719799604212
+Archived NB N-mixture,Adult male,40,-35.868090004094
+Archived NB N-mixture,Adult male,41,-34.8422519281706
+Archived NB N-mixture,Adult male,42,-2.99912909018978
+Archived NB N-mixture,Adult male,43,-45.427684859102
+Archived NB N-mixture,Adult male,44,-9.470035580014
+Archived NB N-mixture,Adult male,45,-53.1242600389716
+Archived NB N-mixture,Adult male,46,70.2494826819377
+Archived NB N-mixture,Adult male,47,46.6893907909981
+Archived NB N-mixture,Adult male,48,0.487905891591915
+Archived NB N-mixture,Adult male,49,5.38480838000407
+Archived NB N-mixture,Adult male,50,-49.6943425812537
+Archived NB N-mixture,Adult male,51,-2.81299749550366
+Archived NB N-mixture,Adult male,52,-54.1264890442819
+Archived NB N-mixture,Adult male,53,-17.9241305343279
+Archived NB N-mixture,Adult male,54,-5.20760398208465
+Archived NB N-mixture,Adult male,55,18.9900317494767
+Archived NB N-mixture,Adult male,56,-13.6066403412833
+Archived NB N-mixture,Adult male,57,-11.5508650373382
+Archived NB N-mixture,Adult male,58,-68.494635697486
+Archived NB N-mixture,Adult male,59,12.2701948898514
+Archived NB N-mixture,Adult male,60,-4.71053330297715

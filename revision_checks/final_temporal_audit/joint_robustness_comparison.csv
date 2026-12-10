@@ -1,0 +1,10 @@
+index,predator_effect,tested,nominal_support,robust_all_seven
+archived,Wolf x time,1,0,FALSE
+archived,Jackal x time,1,0,FALSE
+archived,Wolf x jackal x time,7,7,TRUE
+hour_jackal,Wolf x time,1,1,FALSE
+hour_jackal,Jackal x time,1,1,FALSE
+hour_jackal,Wolf x jackal x time,1,0,FALSE
+hour_both,Wolf x time,1,0,FALSE
+hour_both,Jackal x time,1,1,FALSE
+hour_both,Wolf x jackal x time,1,0,FALSE

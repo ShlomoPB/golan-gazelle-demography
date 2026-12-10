@@ -1,0 +1,55 @@
+window,group,solar_bin_start_hour,encounters
+Exact timestamp,Juvenile labels only,0,3
+Exact timestamp,Juvenile labels only,4,15
+Exact timestamp,Juvenile labels only,8,35
+Exact timestamp,Juvenile labels only,12,19
+Exact timestamp,Juvenile labels only,16,20
+Exact timestamp,Juvenile labels only,20,1
+Within 5 min,Other or unresolved co-detection,0,0
+Within 5 min,Other or unresolved co-detection,4,4
+Within 5 min,Other or unresolved co-detection,8,4
+Within 5 min,Other or unresolved co-detection,12,6
+Within 5 min,Other or unresolved co-detection,16,2
+Within 5 min,Other or unresolved co-detection,20,0
+Same 30-min-gap encounter,Other or unresolved co-detection,0,0
+Same 30-min-gap encounter,Other or unresolved co-detection,4,4
+Same 30-min-gap encounter,Other or unresolved co-detection,8,5
+Same 30-min-gap encounter,Other or unresolved co-detection,12,7
+Same 30-min-gap encounter,Other or unresolved co-detection,16,3
+Same 30-min-gap encounter,Other or unresolved co-detection,20,0
+Within 5 min,Juvenile labels only,0,3
+Within 5 min,Juvenile labels only,4,9
+Within 5 min,Juvenile labels only,8,21
+Within 5 min,Juvenile labels only,12,14
+Within 5 min,Juvenile labels only,16,16
+Within 5 min,Juvenile labels only,20,0
+Same 30-min-gap encounter,Juvenile labels only,0,2
+Same 30-min-gap encounter,Juvenile labels only,4,6
+Same 30-min-gap encounter,Juvenile labels only,8,18
+Same 30-min-gap encounter,Juvenile labels only,12,12
+Same 30-min-gap encounter,Juvenile labels only,16,12
+Same 30-min-gap encounter,Juvenile labels only,20,0
+Within 5 min,Adult female co-detected,0,2
+Within 5 min,Adult female co-detected,4,15
+Within 5 min,Adult female co-detected,8,39
+Within 5 min,Adult female co-detected,12,25
+Within 5 min,Adult female co-detected,16,17
+Within 5 min,Adult female co-detected,20,2
+Same 30-min-gap encounter,Adult female co-detected,0,3
+Same 30-min-gap encounter,Adult female co-detected,4,18
+Same 30-min-gap encounter,Adult female co-detected,8,41
+Same 30-min-gap encounter,Adult female co-detected,12,26
+Same 30-min-gap encounter,Adult female co-detected,16,20
+Same 30-min-gap encounter,Adult female co-detected,20,2
+Exact timestamp,Other or unresolved co-detection,0,1
+Exact timestamp,Other or unresolved co-detection,4,2
+Exact timestamp,Other or unresolved co-detection,8,2
+Exact timestamp,Other or unresolved co-detection,12,5
+Exact timestamp,Other or unresolved co-detection,16,1
+Exact timestamp,Other or unresolved co-detection,20,0
+Exact timestamp,Adult female co-detected,0,1
+Exact timestamp,Adult female co-detected,4,11
+Exact timestamp,Adult female co-detected,8,27
+Exact timestamp,Adult female co-detected,12,21
+Exact timestamp,Adult female co-detected,16,14
+Exact timestamp,Adult female co-detected,20,1

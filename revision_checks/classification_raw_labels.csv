@@ -1,0 +1,56 @@
+row_light,class,reason,sex,stage,attention,rows
+Day,Adult male,Demographic category recorded,Male,Adult,FALSE,9584
+Day,Juvenile,Demographic category recorded,,Juvenile,FALSE,199
+Day,Adult female,Demographic category recorded,Female,Adult,FALSE,11325
+Night,Adult male,Demographic category recorded,Male,Adult,FALSE,7666
+Night,Adult female,Demographic category recorded,Female,Adult,FALSE,10635
+Night,Juvenile,Demographic category recorded,Female,Juvenile,FALSE,22
+Night,Juvenile,Demographic category recorded,Male,Juvenile,FALSE,159
+Night,Unresolved,Too far,Unidentifiable,Too far,FALSE,702
+Night,Unresolved,Too far,Not Adult Male,Too far,FALSE,84
+Day,Juvenile,Demographic category recorded,Female,Juvenile,FALSE,457
+Day,Juvenile,Demographic category recorded,Unidentifiable,Juvenile,FALSE,504
+Day,Unresolved,Too far,Not Adult Male,Too far,FALSE,176
+Day,Unresolved,Life stage unidentifiable,Unidentifiable,Unidentifiable,FALSE,98
+Day,Unresolved,Too far,Unidentifiable,Too far,FALSE,608
+Night,Unresolved,Life stage missing,,,FALSE,105
+Day,Unresolved,Life stage missing,Not Adult Male,,FALSE,21
+Day,Adult female,Demographic category recorded,Female,Adult,TRUE,64
+Night,Unresolved,Life stage unidentifiable,Unidentifiable,Unidentifiable,FALSE,84
+Day,Juvenile,Demographic category recorded,Unidentifiable,Juvenile,TRUE,11
+Day,Unresolved,Too far,Unidentifiable,Too far,TRUE,8
+Day,Juvenile,Demographic category recorded,Male,Juvenile,FALSE,407
+Day,Unresolved,Too far,,Too far,FALSE,9
+Day,Unresolved,"Adult, sex unresolved",,Adult,FALSE,44
+Night,Unresolved,Life stage missing,Not Adult Male,,FALSE,14
+Day,Unresolved,Too far,Male,Too far,FALSE,2
+Night,Juvenile,Demographic category recorded,Unidentifiable,Juvenile,FALSE,78
+Night,Unresolved,Life stage unidentifiable,Unidentifiable,Unidentifiable,TRUE,33
+Day,Unresolved,Life stage unidentifiable,Female,Unidentifiable,FALSE,8
+Day,Unresolved,Life stage missing,,,FALSE,89
+Night,Unresolved,"Adult, sex unresolved",Unidentifiable,Adult,FALSE,14
+Night,Unresolved,Life stage missing,,,TRUE,29
+Night,Juvenile,Demographic category recorded,,Juvenile,FALSE,6
+Night,Unresolved,Life stage unidentifiable,Female,Unidentifiable,TRUE,12
+Day,Juvenile,Demographic category recorded,Not Adult Male,Juvenile,FALSE,8
+Day,Juvenile,Demographic category recorded,Male,Juvenile,TRUE,14
+Day,Sub-adult,Demographic category recorded,Male,Sub-adult,FALSE,12
+Night,Juvenile,Demographic category recorded,,Juvenile,TRUE,6
+Night,Sub-adult,Demographic category recorded,Male,Sub-adult,FALSE,9
+Day,Unresolved,Too far,Female,Too far,FALSE,5
+Night,Unresolved,Too far,Male,Too far,FALSE,9
+Day,Unresolved,"Adult, sex unresolved",Unidentifiable,Adult,TRUE,7
+Night,Unresolved,"Adult, sex unresolved",,Adult,FALSE,39
+Day,Unresolved,Life stage unidentifiable,Female,Unidentifiable,TRUE,3
+Night,Unresolved,Too far,Female,Too far,FALSE,3
+Day,Unresolved,Life stage unidentifiable,Unidentifiable,Unidentifiable,TRUE,13
+Night,Unresolved,Too far,Not Adult Male,Too far,TRUE,8
+Night,Unresolved,Too far,,Too far,FALSE,6
+Night,Unresolved,Life stage unidentifiable,Female,Unidentifiable,FALSE,16
+Day,Adult male,Demographic category recorded,Male,Adult,TRUE,5
+Day,Sub-adult,Demographic category recorded,,Sub-adult,FALSE,1
+Night,Unresolved,Life stage unidentifiable,Male,Unidentifiable,FALSE,8
+Day,Juvenile,Demographic category recorded,Female,Juvenile,TRUE,1
+Night,Adult male,Demographic category recorded,Male,Adult,TRUE,1
+Day,Juvenile,Demographic category recorded,,Juvenile,TRUE,1
+Night,Adult female,Demographic category recorded,Female,Adult,TRUE,1

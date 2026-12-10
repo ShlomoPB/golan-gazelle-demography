@@ -1,0 +1,4 @@
+index,contrast,raw_sup_P,max_abs_difference,any_curve_band_excludes_zero,Holm_across_pairs
+hour_jackal,Juvenile - Adult female,0.00319936012797441,1.37835185364821,TRUE,0.00639872025594881
+hour_jackal,Juvenile - Adult male,0.0001999600079984,1.61060798830051,TRUE,0.000599880023995201
+hour_jackal,Adult female - Adult male,0.0349930013997201,0.571898600666708,TRUE,0.0349930013997201

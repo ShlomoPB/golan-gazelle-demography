@@ -1,0 +1,4 @@
+scope,predator_effect,term,EDF,reference_df,statistic,raw_P,index,valid_P,holm_P
+All three classes,Wolf x time,"s(demographic_class,Time):wolf_z",1.00655449648941,30,2.08050295264511,0.0777866427860637,archived,0.0777866427860637,0.155573285572127
+All three classes,Jackal x time,"s(demographic_class,Time):jackal_z",0.00041414980053344,30,0.000159885373551734,0.70656484831143,archived,0.70656484831143,0.70656484831143
+All three classes,Wolf x jackal x time,"s(demographic_class,Time):wolf_jackal",1.5754683630298,30,6.10990923643028,0.00596393847450216,archived,0.00596393847450216,0.0178918154235065

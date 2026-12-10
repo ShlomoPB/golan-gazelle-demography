@@ -1,0 +1,9 @@
+taxon,stage,n
+jackal,Raw annotations,65030
+wolf,Raw annotations,5653
+jackal,Annotations matched to round,65010
+wolf,Annotations matched to round,5653
+jackal,Interior annotations in dated deployments,61189
+wolf,Interior annotations in dated deployments,5452
+jackal,Interior unique timestamps,13563
+wolf,Interior unique timestamps,1073

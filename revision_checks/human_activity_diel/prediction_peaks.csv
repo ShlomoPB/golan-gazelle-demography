@@ -1,0 +1,29 @@
+response_class,model_id,hierarchy,model,wolf_z,jackal_z,human_z,peak_hour
+Juvenile,E,camera_round,Without human,-1,-1,0,8.5
+Juvenile,E,camera_round,Without human,-1,1,0,16.5
+Juvenile,E,camera_round,Without human,1,-1,0,16.5
+Juvenile,E,camera_round,Without human,1,1,0,8.5
+Juvenile,E,camera_round,With human,-1,-1,0,8.5
+Juvenile,E,camera_round,With human,-1,1,0,16.5
+Juvenile,E,camera_round,With human,1,-1,0,16.5
+Juvenile,E,camera_round,With human,1,1,0,8.5
+Adult female,E,site_shape,Without human,-1,-1,0,17.5
+Adult female,E,site_shape,Without human,-1,1,0,17.5
+Adult female,E,site_shape,Without human,1,-1,0,17.5
+Adult female,E,site_shape,Without human,1,1,0,17.5
+Adult female,E,site_shape,With human,-1,-1,0,17.5
+Adult female,E,site_shape,With human,-1,1,0,17.5
+Adult female,E,site_shape,With human,1,-1,0,17.5
+Adult female,E,site_shape,With human,1,1,0,17.5
+Adult male,E,site_shape,Without human,-1,-1,0,17.5
+Adult male,E,site_shape,Without human,-1,1,0,17.5
+Adult male,E,site_shape,Without human,1,-1,0,17.5
+Adult male,E,site_shape,Without human,1,1,0,17.5
+Adult male,E,site_shape,With human,-1,-1,0,17.5
+Adult male,E,site_shape,With human,-1,1,0,17.5
+Adult male,E,site_shape,With human,1,-1,0,17.5
+Adult male,E,site_shape,With human,1,1,0,17.5
+Pooled species,B,site_shape,Without human,-1,0,0,17.5
+Pooled species,B,site_shape,Without human,1,0,0,17.5
+Pooled species,B,site_shape,With human,-1,0,0,17.5
+Pooled species,B,site_shape,With human,1,0,0,17.5

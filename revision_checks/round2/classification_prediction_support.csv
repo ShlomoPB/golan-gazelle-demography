@@ -1,0 +1,6 @@
+corner,wolf_z,jackal_z,inside_hull,nearby_stations,nearby_polygons,nearest_distance
+Mean indices,0,0,TRUE,8,7,0.117439436976474
+Low / low,-0.4,-0.4,TRUE,7,5,0.0573044928615143
+Low / high,-0.4,0.4,TRUE,6,5,0.243803394653564
+High / low,0.4,-0.4,TRUE,3,3,0.202408397474858
+High / high,0.4,0.4,TRUE,6,5,0.138002670743399

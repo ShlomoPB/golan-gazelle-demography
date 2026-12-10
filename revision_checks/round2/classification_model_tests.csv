@@ -1,0 +1,4 @@
+outcome,comparison,lr,df,p
+all_unresolved,day_night vs additive,1.63254086232837,2,0.442077341623062
+any_unresolved,day_night vs additive,4.6971135818344,2,0.095506899224422
+any_unresolved,joint_context vs day_night,0.78260982780921,2,0.676173949764092

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Sex- and age-specific spatiotemporal responses of endangered mountain gazelles to interacting wolf and golden jackal activity"
+message: "Cite this replication package and the accompanying paper. A version DOI will be added when the Zenodo record is published."
+type: software
+version: "1.0-revision1"
+repository-code: "https://github.com/ShlomoPB/Golan_Gazelles"
+license: MIT
+# doi: TO_BE_ASSIGNED_BY_ZENODO
+authors:
+  - family-names: Preiss-Bloom
+    given-names: Shlomo
+  - family-names: Shamon
+    given-names: Hila
+  - family-names: Melamed
+    given-names: Dana
+  - family-names: Ben-Ami
+    given-names: Dror
+  - family-names: Dayan
+    given-names: Tamar

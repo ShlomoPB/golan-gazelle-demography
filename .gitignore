@@ -1,0 +1,11 @@
+/.Rhistory
+/.RData
+/Rplots.pdf
+/release_tables/
+/zenodo_deposit/
+/data/restricted/
+/data/raw/
+/archive/
+*.rds
+*.docx
+*.xlsx
