@@ -7,8 +7,10 @@ fit any models. Table and panel labels below follow the revised numbering.
 
 | Main item | Source | Reproduction and scope |
 |---|---|---|
-| Table 1 | `publication_primary_spabundance_coefficients.csv`, `data/spatial_posterior_slopes.csv` | `Rscript R/verify_publication_results.R`; original fit: `Rscript analyze_wolf_jackal_interaction_nmix.R` with prepared inputs. |
+| Table 1, Panel A: encounter-count NB GLMMs | `revision_checks/round3/spatial/spatial_refits.csv` (`variant == "Nonspatial"`) | From the saved, unrounded coefficients and Wald interval bounds, calculate `SE = (upper - lower) / (2 * 1.959964)`, `z = estimate / SE`, and the two-sided Wald P value `2 * pnorm(-abs(z))`. No refit required. |
+| Table 1, Panel B: spAbundance coefficients | `publication_primary_spabundance_coefficients.csv`, `data/spatial_posterior_slopes.csv` | `Rscript R/verify_publication_results.R`; original fit: `Rscript analyze_wolf_jackal_interaction_nmix.R` with prepared inputs. |
 | Table 2 | S2, S4, S11, S15, S18 and S20 below | `Rscript R/generate_release_tables.R` creates `table_02_numeric_crosswalk.csv`; not a facsimile of the Word table. |
+| Table 2, encounter-count NB GLMM row | `revision_checks/round3/spatial/spatial_refits.csv`, `revision_checks/round2/spatial_glmm_diagnostics.csv`, and Table S12 below | Use the saved class-specific estimates and fit diagnostics, and Table S12 for the joint encounter-model class contrasts. |
 | Figure 1 | `data/display/camera_grid_0p05deg.csv` | `Rscript R/plot_display_station_grid.R` draws a display-only overview. Original land-cover/inset composition not regenerated. |
 | Figure 2 | Camera-trap photographs | Not distributed or regenerated; photo release not approved. |
 | Figure 3 | `publication_spabundance_wolf_jackal_relative_heatmap.*`, `publication_spabundance_wolf_jackal_relative_prediction_grid.csv` | View the saved plot; `Rscript make_spabundance_relative_wolf_jackal_figure.R` needs the archived spatial fit. |
